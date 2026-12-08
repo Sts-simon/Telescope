@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0f14">
+<meta name="description" content="Pilotage local du télescope GoTo : pointage, suivi et acquisition.">
+<title>Télescope — pilotage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript><p class="noscript">Cette interface nécessite JavaScript pour piloter le télescope.</p></noscript>
+
+<header class="topbar">
+  <div class="topbar-main">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◑</span>
+      <span class="brand-text">
+        <strong>Télescope GoTo</strong>
+        <span class="brand-sub">Newton 200 mm · fourche équatoriale</span>
+      </span>
+    </div>
+    <span id="stateBadge" class="badge" data-state="BOOT">Connexion…</span>
+  </div>
+  <p id="stateMessage" class="state-message">En attente du calculateur CM4.</p>
+  <dl class="statline">
+    <div class="stat"><dt>UTC</dt><dd id="clockUtc">—</dd></div>
+    <div class="stat"><dt>Local</dt><dd id="clockLocal">—</dd></div>
+    <div class="stat"><dt>Site</dt><dd id="siteInfo">—</dd></div>
+    <div class="stat"><dt>Liaison moteur</dt><dd id="linkInfo">—</dd></div>
+    <div class="stat"><dt>Soleil</dt><dd id="sunInfo">—</dd></div>
+  </dl>
+</header>
+
+<div class="safety-bar">
+  <div class="safety-bar-inner">
+    <span id="estopStatus" class="safety-state">Sécurité : arrêt d’urgence au repos</span>
+    <div class="safety-actions">
+      <button type="button" id="btnEstop" class="btn btn-danger">Arrêt d’urgence</button>
+      <button type="button" id="btnEstopClear" class="btn btn-ghost">Relâcher</button>
+    </div>
+  </div>
+</div>
+
+<div id="bannerLink" class="banner banner-err" role="alert" hidden></div>
+<div id="bannerSession" class="banner banner-warn" role="status" hidden></div>
+<div id="msgArea" class="message" role="status" aria-live="polite" hidden></div>
+
+<main class="layout">
+  <div class="column">
+
+    <section class="panel" aria-labelledby="title-search">
+      <h2 id="title-search">Catalogue</h2>
+      <div class="field">
+        <label for="searchInput">Rechercher un objet</label>
+        <input id="searchInput" type="search" inputmode="search" autocomplete="off"
+               spellcheck="false" placeholder="Nom, identifiant (M42, NGC 7000…)">
+      </div>
+      <div class="field">
+        <label for="categorySelect">Catégorie</label>
+        <select id="categorySelect">
+          <option value="">Toutes les catégories</option>
+        </select>
+      </div>
+      <p id="resultsCount" class="hint" aria-live="polite">—</p>
+      <ul id="resultsList" class="results" aria-label="Résultats de recherche"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="title-object">
+      <h2 id="title-object">Objet sélectionné</h2>
+      <p id="objEmpty" class="empty">Aucun objet sélectionné. Choisissez un objet dans le catalogue.</p>
+      <div id="objCard" hidden>
+        <div class="object-head">
+          <div>
+            <p id="objId" class="object-id">—</p>
+            <h3 id="objName" class="object-name">—</h3>
+          </div>
+          <p id="objMag" class="object-mag">mag —</p>
+        </div>
+        <dl class="grid-dl">
+          <div><dt>Type</dt><dd id="objType">—</dd></div>
+          <div><dt>AD</dt><dd id="objRa">—</dd></div>
+          <div><dt>Déclinaison</dt><dd id="objDec">—</dd></div>
+          <div><dt>Altitude</dt><dd id="objAlt">—</dd></div>
+          <div><dt>Azimut</dt><dd id="objAz">—</dd></div>
+          <div><dt>Sous l’horizon dans</dt><dd id="objHorizon">—</dd></div>
+        </dl>
+        <p id="objVisible" class="avail">—</p>
+        <p id="objReason" class="reason" hidden></p>
+      </div>
+      <div class="actions">
+        <button type="button" id="btnGoto" class="btn btn-primary" disabled>Pointer</button>
+        <button type="button" id="btnAbort" class="btn btn-ghost" disabled>Arrêter</button>
+        <button type="button" id="btnHoming" class="btn btn-ghost">Référencer</button>
+      </div>
+      <dl class="grid-dl compact">
+        <div><dt>Monture</dt><dd id="mountStateValue">—</dd></div>
+        <div><dt>Suivi</dt><dd id="mountTrack">—</dd></div>
+        <div><dt>AD mécanique</dt><dd id="mountAd">—</dd></div>
+        <div><dt>DEC mécanique</dt><dd id="mountDec">—</dd></div>
+        <div><dt>Champ pointé</dt><dd id="pointErr">—</dd></div>
+        <div><dt>Source</dt><dd id="pointSource">—</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <div class="column">
+
+    <section class="panel" aria-labelledby="title-session">
+      <h2 id="title-session">Acquisition</h2>
+      <dl class="grid-dl">
+        <div><dt>Cible</dt><dd id="sessionTarget">—</dd></div>
+        <div><dt>Pose</dt><dd id="sessionExposure">—</dd></div>
+        <div><dt>Images</dt><dd id="sessionFrames">—</dd></div>
+        <div><dt>Stockage libre</dt><dd id="sessionStorage">—</dd></div>
+      </dl>
+      <p id="sessionLastFrame" class="hint">Dernière image : —</p>
+      <p id="sessionPaused" class="reason" hidden></p>
+      <div class="actions">
+        <button type="button" id="btnSessionStart" class="btn btn-primary" disabled>Démarrer</button>
+        <button type="button" id="btnSessionStop" class="btn btn-ghost" disabled>Arrêter</button>
+      </div>
+      <h3 class="subhead">Images récentes</h3>
+      <ul id="framesList" class="frames"><li class="empty">Aucune image enregistrée.</li></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="title-align">
+      <h2 id="title-align">Alignement</h2>
+      <p id="alignProgress" class="hint">Alignement non démarré.</p>
+      <div class="field">
+        <label for="alignStars">Nombre d’étoiles</label>
+        <select id="alignStars">
+          <option value="1">1 étoile</option>
+          <option value="2" selected>2 étoiles</option>
+          <option value="3">3 étoiles</option>
+        </select>
+      </div>
+      <p id="alignStar" class="align-star" hidden>—</p>
+      <p id="alignStatus" class="hint">—</p>
+      <div class="actions">
+        <button type="button" id="btnAlignStart" class="btn btn-ghost">Commencer</button>
+        <button type="button" id="btnAlignPoint" class="btn btn-primary" disabled>Étoile centrée</button>
+        <button type="button" id="btnAlignCancel" class="btn btn-ghost" disabled>Annuler</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="title-site">
+      <h2 id="title-site">Site d’observation</h2>
+      <dl class="grid-dl">
+        <div><dt>Latitude</dt><dd id="siteLatValue">—</dd></div>
+        <div><dt>Longitude</dt><dd id="siteLonValue">—</dd></div>
+        <div><dt>Statut</dt><dd id="siteValidValue">—</dd></div>
+        <div><dt>Heure locale</dt><dd id="siteTimeValue">—</dd></div>
+      </dl>
+      <p id="siteSourceValue" class="hint">Source : —</p>
+      <button type="button" id="btnUseSite" class="btn btn-primary">Utiliser la position du téléphone</button>
+      <p id="siteHint" class="hint">La géolocalisation du navigateur n’est autorisée qu’en HTTPS ou sur localhost. Sans elle, saisissez les coordonnées côté CM4.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="title-diag">
+      <h2 id="title-diag">Diagnostic</h2>
+      <ul id="errorsList" class="errors"><li class="empty">Aucune erreur signalée.</li></ul>
+      <dl class="grid-dl compact">
+        <div><dt>Version CM4</dt><dd id="versionValue">—</dd></div>
+        <div><dt>Firmware moteur</dt><dd id="motorFwValue">—</dd></div>
+        <div><dt>Solveur</dt><dd id="solverValue">—</dd></div>
+      </dl>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <span>Interface locale — fonctionne sans Internet.</span>
+  <span id="footerClock">—</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "tmc2209.c"
+        "core/axis.c"
+        "core/planner.c"
+        "core/motor_proto.c"
+        "../common/tsp1.c"
+    INCLUDE_DIRS
+        "."
+        "core"
+        "../common"
+    REQUIRES
+        driver
+        esp_common
+)

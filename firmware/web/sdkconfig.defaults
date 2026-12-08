@@ -1,0 +1,29 @@
+# Configuration par défaut du nœud web (ESP32 n°1).
+# Ne contient aucun secret : le mot de passe du point d'accès se règle dans
+# menuconfig (menu « Web node ») et reste dans sdkconfig, non versionné.
+
+CONFIG_IDF_TARGET="esp32"
+
+# Fréquence et horloge système
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=4096
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=2304
+CONFIG_ESP_TIMER_TASK_STACK_SIZE=3072
+
+# Wi-Fi point d'accès
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y
+CONFIG_LWIP_MAX_SOCKETS=10
+CONFIG_LWIP_SO_REUSE=y
+
+# Serveur HTTP : 64 Kio de réponse JSON + en-têtes
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=512
+CONFIG_HTTPD_QUEUE_WORK_WHEN_SOCKET_RECV=n
+
+# Flash et partitions
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# Journaux
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

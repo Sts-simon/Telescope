@@ -1,0 +1,5181 @@
+{
+ "version": 1,
+ "source": "OpenNGC (CC-BY-SA-4.0) + étoiles d'alignement + corps du système solaire",
+ "epoch": "J2000.0",
+ "categories": [
+  {
+   "id": "messier",
+   "label": "Messier",
+   "count": 109
+  },
+  {
+   "id": "ngc",
+   "label": "NGC / IC lumineux",
+   "count": 194
+  },
+  {
+   "id": "star",
+   "label": "Étoiles de référence",
+   "count": 37
+  },
+  {
+   "id": "planet",
+   "label": "Planètes",
+   "count": 7
+  },
+  {
+   "id": "moon",
+   "label": "Lune",
+   "count": 1
+  }
+ ],
+ "objects": [
+  {
+   "id": "Albireo",
+   "name": "Albireo",
+   "aliases": [
+    "Albireo",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 3.08,
+   "ra": 19.51203,
+   "dec": 27.95968
+  },
+  {
+   "id": "Aldebaran",
+   "name": "Aldébaran (Aldebaran)",
+   "aliases": [
+    "Aldebaran",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.85,
+   "ra": 4.59868,
+   "dec": 16.5093
+  },
+  {
+   "id": "Algol",
+   "name": "Algol",
+   "aliases": [
+    "Algol",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.12,
+   "ra": 3.13615,
+   "dec": 40.95565
+  },
+  {
+   "id": "Alioth",
+   "name": "Alioth",
+   "aliases": [
+    "Alioth",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.77,
+   "ra": 12.90049,
+   "dec": 55.95982
+  },
+  {
+   "id": "Alkaid",
+   "name": "Alkaïd (Alkaid)",
+   "aliases": [
+    "Alkaid",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.86,
+   "ra": 13.79234,
+   "dec": 49.3133
+  },
+  {
+   "id": "Alnair",
+   "name": "Alnair",
+   "aliases": [
+    "Alnair",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.74,
+   "ra": 22.13722,
+   "dec": -46.96097
+  },
+  {
+   "id": "Alphard",
+   "name": "Alphard",
+   "aliases": [
+    "Alphard",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.0,
+   "ra": 9.45979,
+   "dec": -8.6586
+  },
+  {
+   "id": "Alpheratz",
+   "name": "Alphératz (Alpheratz)",
+   "aliases": [
+    "Alpheratz",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.06,
+   "ra": 0.13979,
+   "dec": 29.09043
+  },
+  {
+   "id": "Altair",
+   "name": "Altaïr (Altair)",
+   "aliases": [
+    "Altair",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.77,
+   "ra": 19.84639,
+   "dec": 8.86832
+  },
+  {
+   "id": "Antares",
+   "name": "Antarès (Antares)",
+   "aliases": [
+    "Antares",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.06,
+   "ra": 16.49013,
+   "dec": -26.432
+  },
+  {
+   "id": "Arcturus",
+   "name": "Arcturus",
+   "aliases": [
+    "Arcturus",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": -0.05,
+   "ra": 14.26103,
+   "dec": 19.18241
+  },
+  {
+   "id": "Betelgeuse",
+   "name": "Bételgeuse (Betelgeuse)",
+   "aliases": [
+    "Betelgeuse",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.5,
+   "ra": 5.91953,
+   "dec": 7.40706
+  },
+  {
+   "id": "Capella",
+   "name": "Capella",
+   "aliases": [
+    "Capella",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.08,
+   "ra": 5.27816,
+   "dec": 45.99799
+  },
+  {
+   "id": "Deneb",
+   "name": "Deneb",
+   "aliases": [
+    "Deneb",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.25,
+   "ra": 20.69053,
+   "dec": 45.28034
+  },
+  {
+   "id": "Diphda",
+   "name": "Diphda",
+   "aliases": [
+    "Diphda",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.04,
+   "ra": 0.72649,
+   "dec": -17.98661
+  },
+  {
+   "id": "Dubhe",
+   "name": "Dubhe",
+   "aliases": [
+    "Dubhe",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.79,
+   "ra": 11.06213,
+   "dec": 61.75084
+  },
+  {
+   "id": "Enif",
+   "name": "Enif",
+   "aliases": [
+    "Enif",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.39,
+   "ra": 21.73643,
+   "dec": 9.87501
+  },
+  {
+   "id": "Fomalhaut",
+   "name": "Fomalhaut",
+   "aliases": [
+    "Fomalhaut",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.16,
+   "ra": 22.96084,
+   "dec": -29.62224
+  },
+  {
+   "id": "Hamal",
+   "name": "Hamal",
+   "aliases": [
+    "Hamal",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.0,
+   "ra": 2.11956,
+   "dec": 23.46242
+  },
+  {
+   "id": "IC0104",
+   "name": "IC0104",
+   "aliases": [
+    "IC0104"
+   ],
+   "type": "star",
+   "type_label": "Étoile double",
+   "category": "ngc",
+   "magnitude": 8.79,
+   "ra": 21.14,
+   "dec": -1.45672
+  },
+  {
+   "id": "IC0444",
+   "name": "IC0444",
+   "aliases": [
+    "IC0444",
+    "LBN 840"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 7.03,
+   "ra": 94.64167,
+   "dec": 23.31333
+  },
+  {
+   "id": "IC0447",
+   "name": "IC0447",
+   "aliases": [
+    "IC0447",
+    "LBN 903"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 97.75133,
+   "dec": 9.89744
+  },
+  {
+   "id": "IC1284",
+   "name": "IC1284",
+   "aliases": [
+    "IC1284"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 274.41512,
+   "dec": -19.67203
+  },
+  {
+   "id": "IC1287",
+   "name": "IC1287",
+   "aliases": [
+    "IC1287",
+    "BD -10 4713",
+    "HD 170740",
+    "HIP 090804",
+    "LBN 75"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 6.1,
+   "ra": 277.85704,
+   "dec": -10.79581
+  },
+  {
+   "id": "IC1318",
+   "name": "gam Cyg (IC1318)",
+   "aliases": [
+    "IC1318",
+    "BD +39 4159",
+    "HD 194093",
+    "HIP 100453"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 2.23,
+   "ra": 305.55704,
+   "dec": 40.25669
+  },
+  {
+   "id": "IC1369",
+   "name": "IC1369",
+   "aliases": [
+    "IC1369",
+    "MWSC 3481"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.8,
+   "ra": 318.03767,
+   "dec": 47.7685
+  },
+  {
+   "id": "IC1434",
+   "name": "IC1434",
+   "aliases": [
+    "IC1434",
+    "MWSC 3592"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 9.0,
+   "ra": 332.67567,
+   "dec": 52.85008
+  },
+  {
+   "id": "IC1805",
+   "name": "IC1805",
+   "aliases": [
+    "IC1805",
+    "LBN 654",
+    "MWSC 0209"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 38.17296,
+   "dec": 61.45689
+  },
+  {
+   "id": "IC1848",
+   "name": "IC1848",
+   "aliases": [
+    "IC1848",
+    "LBN 667",
+    "MWSC 0236"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 42.79413,
+   "dec": 60.40247
+  },
+  {
+   "id": "IC1851",
+   "name": "IC1851",
+   "aliases": [
+    "IC1851",
+    "2MASS J02514588+5818514",
+    "BD +57 0651",
+    "HD 017581",
+    "HIP 013347",
+    "IDS 02443+5754 A"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 6.44,
+   "ra": 42.94133,
+   "dec": 58.31431
+  },
+  {
+   "id": "IC2157",
+   "name": "IC2157",
+   "aliases": [
+    "IC2157",
+    "MWSC 0722"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 91.19825,
+   "dec": 24.07103
+  },
+  {
+   "id": "IC3123",
+   "name": "IC3123",
+   "aliases": [
+    "IC3123",
+    "BD +08 2586",
+    "HD 107035",
+    "HIP 060013",
+    "SDSS J121827.59+080353.7",
+    "TYC 873-87-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 7.26,
+   "ra": 184.61496,
+   "dec": 8.06492
+  },
+  {
+   "id": "IC4592",
+   "name": "IC4592",
+   "aliases": [
+    "IC4592",
+    "LBN 1113"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 3.9,
+   "ra": 242.99446,
+   "dec": -19.45467
+  },
+  {
+   "id": "IC4604",
+   "name": "rho Oph Nebula (IC4604)",
+   "aliases": [
+    "IC4604",
+    "LBN 1111"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 5.1,
+   "ra": 246.37988,
+   "dec": -23.43658
+  },
+  {
+   "id": "IC4605",
+   "name": "IC4605",
+   "aliases": [
+    "IC4605",
+    "HD 148605",
+    "HIP 080815",
+    "LBN 1110"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 4.7,
+   "ra": 247.552,
+   "dec": -25.11517
+  },
+  {
+   "id": "IC4665",
+   "name": "IC4665",
+   "aliases": [
+    "IC4665",
+    "MWSC 2689"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 4.2,
+   "ra": 266.61325,
+   "dec": 5.64872
+  },
+  {
+   "id": "IC4703",
+   "name": "Eagle Nebula (IC4703)",
+   "aliases": [
+    "IC4703"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 6.0,
+   "ra": 274.73425,
+   "dec": -13.84539
+  },
+  {
+   "id": "IC4756",
+   "name": "IC4756",
+   "aliases": [
+    "IC4756",
+    "MWSC 2967"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 4.6,
+   "ra": 279.71462,
+   "dec": 5.46217
+  },
+  {
+   "id": "IC4996",
+   "name": "IC4996",
+   "aliases": [
+    "IC4996",
+    "MWSC 3297"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 304.13862,
+   "dec": 37.55528
+  },
+  {
+   "id": "IC5070",
+   "name": "Pelican Nebula (IC5070)",
+   "aliases": [
+    "IC5070",
+    "LBN 350"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 312.753,
+   "dec": 44.4015
+  },
+  {
+   "id": "IC5146",
+   "name": "Cocoon Nebula (IC5146)",
+   "aliases": [
+    "IC5146",
+    "C 019",
+    "LBN 424",
+    "MWSC 3571"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 328.36983,
+   "dec": 47.26692
+  },
+  {
+   "id": "JUPITER",
+   "name": "Jupiter",
+   "aliases": [
+    "Jupiter",
+    "jupiter"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": -2.0,
+   "ra": null,
+   "dec": null,
+   "body": "jupiter"
+  },
+  {
+   "id": "Kochab",
+   "name": "Kochab",
+   "aliases": [
+    "Kochab",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.08,
+   "ra": 14.84509,
+   "dec": 74.1555
+  },
+  {
+   "id": "M001",
+   "name": "M1 — Crab Nebula",
+   "aliases": [
+    "NGC1952",
+    "IRAS 05315+2158",
+    "LBN 833"
+   ],
+   "type": "nebula",
+   "type_label": "Rémanent de supernova",
+   "category": "messier",
+   "magnitude": 8.4,
+   "ra": 83.63321,
+   "dec": 22.01447
+  },
+  {
+   "id": "M002",
+   "name": "M2 — NGC7089",
+   "aliases": [
+    "NGC7089",
+    "MWSC 3526"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.25,
+   "ra": 323.36254,
+   "dec": -0.82331
+  },
+  {
+   "id": "M003",
+   "name": "M3 — NGC5272",
+   "aliases": [
+    "NGC5272",
+    "MWSC 2152"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.39,
+   "ra": 205.54679,
+   "dec": 28.37544
+  },
+  {
+   "id": "M004",
+   "name": "M4 — NGC6121",
+   "aliases": [
+    "NGC6121",
+    "MWSC 2396"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 5.4,
+   "ra": 245.8975,
+   "dec": -26.52553
+  },
+  {
+   "id": "M005",
+   "name": "M5 — NGC5904",
+   "aliases": [
+    "NGC5904",
+    "MWSC 2286"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 5.95,
+   "ra": 229.64063,
+   "dec": 2.08269
+  },
+  {
+   "id": "M006",
+   "name": "M6 — Butterfly Cluster",
+   "aliases": [
+    "NGC6405",
+    "MWSC 2661"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 4.2,
+   "ra": 265.08646,
+   "dec": -32.25417
+  },
+  {
+   "id": "M007",
+   "name": "M7 — Ptolemy's Cluster",
+   "aliases": [
+    "NGC6475",
+    "MWSC 2739"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 3.3,
+   "ra": 268.46325,
+   "dec": -34.79283
+  },
+  {
+   "id": "M008",
+   "name": "M8 — Lagoon Nebula",
+   "aliases": [
+    "NGC6523",
+    "LBN 25"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "messier",
+   "magnitude": 5.8,
+   "ra": 270.92196,
+   "dec": -24.38017
+  },
+  {
+   "id": "M009",
+   "name": "M9 — NGC6333",
+   "aliases": [
+    "NGC6333",
+    "MWSC 2567"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 8.42,
+   "ra": 259.79908,
+   "dec": -18.51625
+  },
+  {
+   "id": "M010",
+   "name": "M10 — NGC6254",
+   "aliases": [
+    "NGC6254",
+    "MWSC 2498"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 4.98,
+   "ra": 254.28746,
+   "dec": -4.09933
+  },
+  {
+   "id": "M011",
+   "name": "M11 — Amas de l'Ecu de Sobieski",
+   "aliases": [
+    "NGC6705",
+    "MWSC 3008"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.8,
+   "ra": 282.77496,
+   "dec": -6.27003
+  },
+  {
+   "id": "M012",
+   "name": "M12 — NGC6218",
+   "aliases": [
+    "NGC6218",
+    "MWSC 2464"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.07,
+   "ra": 251.8105,
+   "dec": -1.94783
+  },
+  {
+   "id": "M013",
+   "name": "M13 — Hercules Globular Cluster",
+   "aliases": [
+    "NGC6205",
+    "2MASX J16414163+3627407",
+    "MWSC 2445"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 5.8,
+   "ra": 250.42346,
+   "dec": 36.46131
+  },
+  {
+   "id": "M014",
+   "name": "M14 — NGC6402",
+   "aliases": [
+    "NGC6402",
+    "MWSC 2643"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 5.73,
+   "ra": 264.40067,
+   "dec": -3.24592
+  },
+  {
+   "id": "M015",
+   "name": "M15 — NGC7078",
+   "aliases": [
+    "NGC7078",
+    "IRAS 21274+1156",
+    "MWSC 3518",
+    "PN G065.0-27.3"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.3,
+   "ra": 322.49325,
+   "dec": 12.16683
+  },
+  {
+   "id": "M016",
+   "name": "M16 — Eagle Nebula",
+   "aliases": [
+    "NGC6611",
+    "LBN 67",
+    "MWSC 2886"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "messier",
+   "magnitude": 6.0,
+   "ra": 274.70071,
+   "dec": -13.80722
+  },
+  {
+   "id": "M017",
+   "name": "M17 — Checkmark Nebula",
+   "aliases": [
+    "NGC6618",
+    "LBN 60",
+    "MWSC 2896"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "messier",
+   "magnitude": 7.0,
+   "ra": 275.19629,
+   "dec": -16.17153
+  },
+  {
+   "id": "M018",
+   "name": "M18 — NGC6613",
+   "aliases": [
+    "NGC6613",
+    "MWSC 2892"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.9,
+   "ra": 274.99371,
+   "dec": -17.10197
+  },
+  {
+   "id": "M019",
+   "name": "M19 — NGC6273",
+   "aliases": [
+    "NGC6273",
+    "MWSC 2519"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 5.57,
+   "ra": 255.657,
+   "dec": -26.26794
+  },
+  {
+   "id": "M020",
+   "name": "M20 — Trifid Nebula",
+   "aliases": [
+    "NGC6514",
+    "LBN 27",
+    "MWSC 2789"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "messier",
+   "magnitude": 8.5,
+   "ra": 270.67546,
+   "dec": -22.97189
+  },
+  {
+   "id": "M021",
+   "name": "M21 — NGC6531",
+   "aliases": [
+    "NGC6531",
+    "MWSC 2796"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.9,
+   "ra": 271.05604,
+   "dec": -22.49006
+  },
+  {
+   "id": "M022",
+   "name": "M22 — NGC6656",
+   "aliases": [
+    "NGC6656",
+    "MWSC 2961"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 279.10083,
+   "dec": -23.90342
+  },
+  {
+   "id": "M023",
+   "name": "M23 — NGC6494",
+   "aliases": [
+    "NGC6494",
+    "MWSC 2757"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.5,
+   "ra": 269.26988,
+   "dec": -18.98533
+  },
+  {
+   "id": "M024",
+   "name": "M24 — Small Sgr Star Cloud",
+   "aliases": [
+    "IC4715"
+   ],
+   "type": "cluster",
+   "type_label": "Association stellaire",
+   "category": "messier",
+   "magnitude": 4.5,
+   "ra": 274.23383,
+   "dec": -18.51456
+  },
+  {
+   "id": "M025",
+   "name": "M25 — IC4725",
+   "aliases": [
+    "IC4725",
+    "MWSC 2940"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 4.6,
+   "ra": 277.94488,
+   "dec": -19.11494
+  },
+  {
+   "id": "M026",
+   "name": "M26 — NGC6694",
+   "aliases": [
+    "NGC6694",
+    "MWSC 2987"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 8.87,
+   "ra": 281.32775,
+   "dec": -9.38361
+  },
+  {
+   "id": "M027",
+   "name": "M27 — Dumbbell Nebula",
+   "aliases": [
+    "NGC6853",
+    "2MASX J19593637+2243157",
+    "PN G060.8-03.6"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "messier",
+   "magnitude": 7.4,
+   "ra": 299.90158,
+   "dec": 22.72103
+  },
+  {
+   "id": "M028",
+   "name": "M28 — NGC6626",
+   "aliases": [
+    "NGC6626",
+    "MWSC 2908"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.9,
+   "ra": 276.13704,
+   "dec": -24.86983
+  },
+  {
+   "id": "M029",
+   "name": "M29 — NGC6913",
+   "aliases": [
+    "NGC6913",
+    "MWSC 3329"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.6,
+   "ra": 305.99071,
+   "dec": 38.50767
+  },
+  {
+   "id": "M030",
+   "name": "M30 — NGC7099",
+   "aliases": [
+    "NGC7099",
+    "MWSC 3543"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 7.1,
+   "ra": 325.09175,
+   "dec": -23.17908
+  },
+  {
+   "id": "M031",
+   "name": "M31 — Andromeda Galaxy",
+   "aliases": [
+    "NGC0224",
+    "2MASX J00424433+4116074",
+    "IRAS 00400+4059",
+    "MCG +07-02-016",
+    "PGC 002557",
+    "UGC 00454"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 3.44,
+   "ra": 10.68479,
+   "dec": 41.26906
+  },
+  {
+   "id": "M032",
+   "name": "M32 — NGC0221",
+   "aliases": [
+    "NGC0221",
+    "2MASX J00424182+4051546",
+    "IRAS 00399+4035",
+    "MCG +07-02-015",
+    "PGC 002555",
+    "UGC 00452"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.13,
+   "ra": 10.67429,
+   "dec": 40.86528
+  },
+  {
+   "id": "M033",
+   "name": "M33 — Triangulum Galaxy",
+   "aliases": [
+    "NGC0598",
+    "2MASX J01335090+3039357",
+    "IRAS 01310+3024",
+    "MCG +05-04-069",
+    "PGC 005818",
+    "UGC 01117"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 5.79,
+   "ra": 23.46204,
+   "dec": 30.66022
+  },
+  {
+   "id": "M034",
+   "name": "M34 — NGC1039",
+   "aliases": [
+    "NGC1039",
+    "MWSC 0223"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.2,
+   "ra": 40.53083,
+   "dec": 42.74614
+  },
+  {
+   "id": "M035",
+   "name": "M35 — NGC2168",
+   "aliases": [
+    "NGC2168",
+    "MWSC 0754"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 92.27108,
+   "dec": 24.33864
+  },
+  {
+   "id": "M036",
+   "name": "M36 — NGC1960",
+   "aliases": [
+    "NGC1960",
+    "MWSC 0594"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.0,
+   "ra": 84.07392,
+   "dec": 34.14075
+  },
+  {
+   "id": "M037",
+   "name": "M37 — NGC2099",
+   "aliases": [
+    "NGC2099",
+    "MWSC 0689"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.6,
+   "ra": 88.07646,
+   "dec": 32.553
+  },
+  {
+   "id": "M038",
+   "name": "M38 — NGC1912",
+   "aliases": [
+    "NGC1912",
+    "MWSC 0557"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.4,
+   "ra": 82.17704,
+   "dec": 35.85492
+  },
+  {
+   "id": "M039",
+   "name": "M39 — NGC7092",
+   "aliases": [
+    "NGC7092",
+    "MWSC 3521"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 4.6,
+   "ra": 322.95133,
+   "dec": 48.43817
+  },
+  {
+   "id": "M040",
+   "name": "M40 — Winnecke 4",
+   "aliases": [
+    "Winnecke 4"
+   ],
+   "type": "star",
+   "type_label": "Étoile double",
+   "category": "messier",
+   "magnitude": 8.4,
+   "ra": 185.5383,
+   "dec": 58.0833
+  },
+  {
+   "id": "M041",
+   "name": "M41 — NGC2287",
+   "aliases": [
+    "NGC2287",
+    "MWSC 0978"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 4.5,
+   "ra": 101.49975,
+   "dec": -20.75422
+  },
+  {
+   "id": "M042",
+   "name": "M42 — Great Orion Nebula",
+   "aliases": [
+    "NGC1976",
+    "LBN 974",
+    "MWSC 0582"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "messier",
+   "magnitude": 4.0,
+   "ra": 83.81867,
+   "dec": -5.38967
+  },
+  {
+   "id": "M043",
+   "name": "M43 — Mairan's Nebula",
+   "aliases": [
+    "NGC1982",
+    "2MASS J05353135-0516026"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "messier",
+   "magnitude": 9.0,
+   "ra": 83.88075,
+   "dec": -5.26747
+  },
+  {
+   "id": "M044",
+   "name": "M44 — Beehive",
+   "aliases": [
+    "NGC2632",
+    "MWSC 1527"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 3.1,
+   "ra": 130.0925,
+   "dec": 19.67206
+  },
+  {
+   "id": "M045",
+   "name": "M45 — Les Pléiades",
+   "aliases": [
+    "Pleiades",
+    "Pléiades"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 1.6,
+   "ra": 56.75,
+   "dec": 24.1167
+  },
+  {
+   "id": "M046",
+   "name": "M46 — NGC2437",
+   "aliases": [
+    "NGC2437",
+    "MWSC 1313"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.1,
+   "ra": 115.44508,
+   "dec": -14.81
+  },
+  {
+   "id": "M047",
+   "name": "M47 — NGC2422",
+   "aliases": [
+    "NGC2422",
+    "MWSC 1278"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 4.4,
+   "ra": 114.14592,
+   "dec": -14.48261
+  },
+  {
+   "id": "M048",
+   "name": "M48 — NGC2548",
+   "aliases": [
+    "NGC2548",
+    "MWSC 1454"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.8,
+   "ra": 123.42992,
+   "dec": -5.75044
+  },
+  {
+   "id": "M049",
+   "name": "M49 — NGC4472",
+   "aliases": [
+    "NGC4472",
+    "2MASX J12294679+0800014",
+    "MCG +01-32-083",
+    "PGC 041220",
+    "SDSS J122946.76+080001.7",
+    "UGC 07629"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.28,
+   "ra": 187.44483,
+   "dec": 8.00047
+  },
+  {
+   "id": "M050",
+   "name": "M50 — NGC2323",
+   "aliases": [
+    "NGC2323",
+    "MWSC 1072"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 5.9,
+   "ra": 105.66863,
+   "dec": -8.36403
+  },
+  {
+   "id": "M051",
+   "name": "M51 — Whirlpool Galaxy",
+   "aliases": [
+    "NGC5194",
+    "2MASX J13295269+4711429",
+    "IRAS 13277+4727",
+    "MCG +08-25-012",
+    "PGC 047404",
+    "UGC 08493"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.36,
+   "ra": 202.46962,
+   "dec": 47.19517
+  },
+  {
+   "id": "M052",
+   "name": "M52 — NGC7654",
+   "aliases": [
+    "NGC7654",
+    "MWSC 3725"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.9,
+   "ra": 351.20167,
+   "dec": 61.59317
+  },
+  {
+   "id": "M053",
+   "name": "M53 — NGC5024",
+   "aliases": [
+    "NGC5024",
+    "MWSC 2094"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 7.79,
+   "ra": 198.23012,
+   "dec": 18.16911
+  },
+  {
+   "id": "M054",
+   "name": "M54 — NGC6715",
+   "aliases": [
+    "NGC6715",
+    "MWSC 3023"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 7.7,
+   "ra": 283.76363,
+   "dec": -30.4785
+  },
+  {
+   "id": "M055",
+   "name": "M55 — NGC6809",
+   "aliases": [
+    "NGC6809",
+    "MWSC 3150"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.49,
+   "ra": 294.9975,
+   "dec": -30.96208
+  },
+  {
+   "id": "M056",
+   "name": "M56 — NGC6779",
+   "aliases": [
+    "NGC6779",
+    "MWSC 3077"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 8.4,
+   "ra": 289.14796,
+   "dec": 30.1845
+  },
+  {
+   "id": "M057",
+   "name": "M57 — Ring Nebula",
+   "aliases": [
+    "NGC6720",
+    "IRAS 18517+3257",
+    "PN G063.1+13.9"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "messier",
+   "magnitude": 8.8,
+   "ra": 283.39587,
+   "dec": 33.02858
+  },
+  {
+   "id": "M058",
+   "name": "M58 — NGC4579",
+   "aliases": [
+    "NGC4579",
+    "2MASX J12374359+1149051",
+    "IRAS 12351+1205",
+    "MCG +02-32-160",
+    "PGC 042168",
+    "SDSS J123743.52+114905.4"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.3,
+   "ra": 189.43133,
+   "dec": 11.81819
+  },
+  {
+   "id": "M059",
+   "name": "M59 — NGC4621",
+   "aliases": [
+    "NGC4621",
+    "2MASX J12420232+1138489",
+    "MCG +02-32-183",
+    "PGC 042628",
+    "SDSS J124202.25+113848.8",
+    "UGC 07858"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.56,
+   "ra": 190.50933,
+   "dec": 11.64703
+  },
+  {
+   "id": "M060",
+   "name": "M60 — NGC4649",
+   "aliases": [
+    "NGC4649",
+    "2MASS J12434000+1133099",
+    "2MASX J12434000+1133093",
+    "MCG +02-33-002",
+    "PGC 042831",
+    "SDSS J124339.97+113309.7"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.79,
+   "ra": 190.91658,
+   "dec": 11.55269
+  },
+  {
+   "id": "M061",
+   "name": "M61 — NGC4303",
+   "aliases": [
+    "NGC4303",
+    "2MASX J12215494+0428249",
+    "IRAS 12194+0444",
+    "MCG +01-32-022",
+    "PGC 040001",
+    "SDSS J122154.92+042825.6"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.25,
+   "ra": 185.47875,
+   "dec": 4.47364
+  },
+  {
+   "id": "M062",
+   "name": "M62 — NGC6266",
+   "aliases": [
+    "NGC6266",
+    "MWSC 2512"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 255.3025,
+   "dec": -30.11236
+  },
+  {
+   "id": "M063",
+   "name": "M63 — Sunflower Galaxy",
+   "aliases": [
+    "NGC5055",
+    "2MASX J13154932+4201454",
+    "IRAS 13135+4217",
+    "MCG +07-27-054",
+    "PGC 046153",
+    "SDSS J131549.26+420145.8"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.61,
+   "ra": 198.95554,
+   "dec": 42.02928
+  },
+  {
+   "id": "M064",
+   "name": "M64 — Black Eye Galaxy",
+   "aliases": [
+    "NGC4826",
+    "2MASX J12564369+2140575",
+    "IRAS 12542+2157",
+    "MCG +04-31-001",
+    "PGC 044182",
+    "UGC 08062"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.52,
+   "ra": 194.18183,
+   "dec": 21.68297
+  },
+  {
+   "id": "M065",
+   "name": "M65 — NGC3623",
+   "aliases": [
+    "NGC3623",
+    "2MASX J11185595+1305319",
+    "IRAS 11163+1322",
+    "MCG +02-29-018",
+    "PGC 034612",
+    "UGC 06328"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.32,
+   "ra": 169.733,
+   "dec": 13.09236
+  },
+  {
+   "id": "M066",
+   "name": "M66 — NGC3627",
+   "aliases": [
+    "NGC3627",
+    "2MASX J11201502+1259286",
+    "IRAS 11176+1315",
+    "MCG +02-29-019",
+    "PGC 034695",
+    "SDSS J112014.98+125929.4"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.92,
+   "ra": 170.06233,
+   "dec": 12.99153
+  },
+  {
+   "id": "M067",
+   "name": "M67 — NGC2682",
+   "aliases": [
+    "NGC2682",
+    "MWSC 1585"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.9,
+   "ra": 132.83388,
+   "dec": 11.81194
+  },
+  {
+   "id": "M068",
+   "name": "M68 — NGC4590",
+   "aliases": [
+    "NGC4590",
+    "MWSC 2059"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 7.96,
+   "ra": 189.86671,
+   "dec": -26.74303
+  },
+  {
+   "id": "M069",
+   "name": "M69 — NGC6637",
+   "aliases": [
+    "NGC6637",
+    "MWSC 2936"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 277.84679,
+   "dec": -32.34797
+  },
+  {
+   "id": "M070",
+   "name": "M70 — NGC6681",
+   "aliases": [
+    "NGC6681",
+    "MWSC 2981"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 280.80267,
+   "dec": -32.29189
+  },
+  {
+   "id": "M071",
+   "name": "M71 — NGC6838",
+   "aliases": [
+    "NGC6838",
+    "MWSC 3200"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 298.44212,
+   "dec": 18.77839
+  },
+  {
+   "id": "M072",
+   "name": "M72 — NGC6981",
+   "aliases": [
+    "NGC6981",
+    "MWSC 3419"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 8.96,
+   "ra": 313.36629,
+   "dec": -12.53706
+  },
+  {
+   "id": "M073",
+   "name": "M73 — NGC6994",
+   "aliases": [
+    "NGC6994"
+   ],
+   "type": "other",
+   "type_label": "Objet",
+   "category": "messier",
+   "magnitude": 8.9,
+   "ra": 314.73321,
+   "dec": -12.6355
+  },
+  {
+   "id": "M074",
+   "name": "M74 — NGC0628",
+   "aliases": [
+    "NGC0628",
+    "2MASX J01364177+1547004",
+    "IRAS 01340+1532",
+    "MCG +03-05-011",
+    "PGC 005974",
+    "UGC 01149"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.31,
+   "ra": 24.17396,
+   "dec": 15.78367
+  },
+  {
+   "id": "M075",
+   "name": "M75 — NGC6864",
+   "aliases": [
+    "NGC6864",
+    "2MASX J20060484-2155201",
+    "MWSC 3254"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 8.26,
+   "ra": 301.52017,
+   "dec": -21.92222
+  },
+  {
+   "id": "M076",
+   "name": "M76 — Barbell Nebula",
+   "aliases": [
+    "NGC0650",
+    "2MASX J01421808+5134243",
+    "IRAS 01391+5119",
+    "PN G130.9-10.5"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "messier",
+   "magnitude": 10.1,
+   "ra": 25.58204,
+   "dec": 51.57547
+  },
+  {
+   "id": "M077",
+   "name": "M77 — NGC1068",
+   "aliases": [
+    "NGC1068",
+    "2MASX J02424077-0000478",
+    "IRAS 02401-0013",
+    "MCG +00-07-083",
+    "PGC 010266",
+    "UGC 02188"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.29,
+   "ra": 40.66963,
+   "dec": -0.01328
+  },
+  {
+   "id": "M078",
+   "name": "M78 — NGC2068",
+   "aliases": [
+    "NGC2068",
+    "MWSC 0664"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "messier",
+   "magnitude": 8.0,
+   "ra": 86.69092,
+   "dec": 0.07931
+  },
+  {
+   "id": "M079",
+   "name": "M79 — NGC1904",
+   "aliases": [
+    "NGC1904",
+    "MWSC 0528"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 8.16,
+   "ra": 81.04413,
+   "dec": -24.52422
+  },
+  {
+   "id": "M080",
+   "name": "M80 — NGC6093",
+   "aliases": [
+    "NGC6093",
+    "MWSC 2376"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 7.3,
+   "ra": 244.26046,
+   "dec": -22.97511
+  },
+  {
+   "id": "M081",
+   "name": "M81 — Bode's Galaxy",
+   "aliases": [
+    "NGC3031",
+    "2MASX J09553318+6903549",
+    "IRAS 09514+6918",
+    "MCG +12-10-010",
+    "PGC 028630",
+    "SDSS J095533.16+690355.1"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 6.92,
+   "ra": 148.88821,
+   "dec": 69.06531
+  },
+  {
+   "id": "M082",
+   "name": "M82 — Cigar Galaxy",
+   "aliases": [
+    "NGC3034",
+    "2MASX J09555243+6940469",
+    "IRAS 09517+6954",
+    "MCG +12-10-011",
+    "PGC 028655",
+    "SDSS J095551.73+694048.6"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.3,
+   "ra": 148.96971,
+   "dec": 69.67939
+  },
+  {
+   "id": "M083",
+   "name": "M83 — Southern Pinwheel Galaxy",
+   "aliases": [
+    "NGC5236",
+    "2MASX J13370091-2951567",
+    "ESO 444-081",
+    "ESO-LV 444-0810",
+    "IRAS 13341-2936",
+    "MCG -05-32-050"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 7.21,
+   "ra": 204.25396,
+   "dec": -29.86542
+  },
+  {
+   "id": "M084",
+   "name": "M84 — NGC4374",
+   "aliases": [
+    "NGC4374",
+    "2MASX J12250377+1253130",
+    "IRAS 12224+1309",
+    "MCG +02-32-034",
+    "PGC 040455",
+    "SDSS J122503.74+125312.8"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.79,
+   "ra": 186.26558,
+   "dec": 12.88697
+  },
+  {
+   "id": "M085",
+   "name": "M85 — NGC4382",
+   "aliases": [
+    "NGC4382",
+    "2MASX J12252405+1811278",
+    "MCG +03-32-029",
+    "PGC 040515",
+    "SDSS J122524.06+181127.7",
+    "UGC 07508"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.05,
+   "ra": 186.35046,
+   "dec": 18.1915
+  },
+  {
+   "id": "M086",
+   "name": "M86 — NGC4406",
+   "aliases": [
+    "NGC4406",
+    "2MASX J12261181+1256454",
+    "MCG +02-32-046",
+    "PGC 040653",
+    "SDSS J122611.75+125646.3",
+    "UGC 07532"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.86,
+   "ra": 186.54892,
+   "dec": 12.94622
+  },
+  {
+   "id": "M087",
+   "name": "M87 — Virgo Galaxy",
+   "aliases": [
+    "NGC4486",
+    "2MASX J12304942+1223279",
+    "IRAS 12282+1240",
+    "MCG +02-32-105",
+    "PGC 041361",
+    "SDSS J123049.41+122328.1"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.0,
+   "ra": 187.70592,
+   "dec": 12.39111
+  },
+  {
+   "id": "M088",
+   "name": "M88 — NGC4501",
+   "aliases": [
+    "NGC4501",
+    "2MASX J12315921+1425134",
+    "IRAS 12294+1441",
+    "MCG +03-32-059",
+    "PGC 041517",
+    "UGC 07675"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.33,
+   "ra": 187.9965,
+   "dec": 14.42039
+  },
+  {
+   "id": "M089",
+   "name": "M89 — NGC4552",
+   "aliases": [
+    "NGC4552",
+    "2MASX J12353988+1233217",
+    "MCG +02-32-149",
+    "PGC 041968",
+    "SDSS J123539.80+123322.8",
+    "UGC 07760"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.08,
+   "ra": 188.91587,
+   "dec": 12.55633
+  },
+  {
+   "id": "M090",
+   "name": "M90 — NGC4569",
+   "aliases": [
+    "NGC4569",
+    "2MASX J12364981+1309463",
+    "IRAS 12343+1326",
+    "MCG +02-32-155",
+    "PGC 042089",
+    "SDSS J123649.79+130946.5"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.54,
+   "ra": 189.20746,
+   "dec": 13.16294
+  },
+  {
+   "id": "M091",
+   "name": "M91 — NGC4548",
+   "aliases": [
+    "NGC4548",
+    "2MASX J12352642+1429467",
+    "IRAS 12328+1446",
+    "MCG +03-32-075",
+    "PGC 041934",
+    "SDSS J123526.45+142946.8"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.96,
+   "ra": 188.86021,
+   "dec": 14.49633
+  },
+  {
+   "id": "M092",
+   "name": "M92 — NGC6341",
+   "aliases": [
+    "NGC6341",
+    "MWSC 2557"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": 6.52,
+   "ra": 259.28029,
+   "dec": 43.13653
+  },
+  {
+   "id": "M093",
+   "name": "M93 — NGC2447",
+   "aliases": [
+    "NGC2447",
+    "MWSC 1324"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 6.2,
+   "ra": 116.12179,
+   "dec": -23.85308
+  },
+  {
+   "id": "M094",
+   "name": "M94 — NGC4736",
+   "aliases": [
+    "NGC4736",
+    "2MASX J12505314+4107125",
+    "IRAS 12485+4123",
+    "MCG +07-26-058",
+    "PGC 043495",
+    "UGC 07996"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.24,
+   "ra": 192.72108,
+   "dec": 41.12044
+  },
+  {
+   "id": "M095",
+   "name": "M95 — NGC3351",
+   "aliases": [
+    "NGC3351",
+    "2MASX J10435773+1142129",
+    "IRAS 10413+1158",
+    "MCG +02-28-001",
+    "PGC 032007",
+    "SDSS J104357.69+114213.6"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.77,
+   "ra": 160.99042,
+   "dec": 11.70381
+  },
+  {
+   "id": "M096",
+   "name": "M96 — NGC3368",
+   "aliases": [
+    "NGC3368",
+    "2MASX J10464574+1149117",
+    "IRAS 10441+1205",
+    "MCG +02-28-006",
+    "PGC 032192",
+    "SDSS J104645.67+114911.8"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.21,
+   "ra": 161.69058,
+   "dec": 11.81994
+  },
+  {
+   "id": "M097",
+   "name": "M97 — Owl Nebula",
+   "aliases": [
+    "NGC3587",
+    "IRAS 11119+5517",
+    "PN G148.4+57.0",
+    "SDSS J111447.71+550108.5"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "messier",
+   "magnitude": 9.9,
+   "ra": 168.69879,
+   "dec": 55.01903
+  },
+  {
+   "id": "M098",
+   "name": "M98 — NGC4192",
+   "aliases": [
+    "NGC4192",
+    "2MASX J12134829+1454016",
+    "IRAS 12112+1510",
+    "MCG +03-31-079",
+    "PGC 039028",
+    "SDSS J121348.28+145401.6"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.84,
+   "ra": 183.45121,
+   "dec": 14.90033
+  },
+  {
+   "id": "M099",
+   "name": "M99 — Coma Pinwheel",
+   "aliases": [
+    "NGC4254",
+    "2MASX J12184962+1424593",
+    "IRAS 12162+1441",
+    "MCG +03-31-099",
+    "PGC 039578",
+    "SDSS J121849.60+142459.4"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.84,
+   "ra": 184.70667,
+   "dec": 14.4165
+  },
+  {
+   "id": "M100",
+   "name": "M100 — NGC4321",
+   "aliases": [
+    "NGC4321",
+    "2MASX J12225489+1549205",
+    "IRAS 12204+1605",
+    "MCG +03-32-015",
+    "PGC 040153",
+    "SDSS J122254.91+154920.2"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.47,
+   "ra": 185.72846,
+   "dec": 15.82181
+  },
+  {
+   "id": "M101",
+   "name": "M101 — NGC5457",
+   "aliases": [
+    "NGC5457",
+    "IRAS 14013+5435",
+    "MCG +09-23-028",
+    "PGC 050063",
+    "SDSS J140312.52+542056.2",
+    "UGC 08981"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 7.9,
+   "ra": 210.80225,
+   "dec": 54.34894
+  },
+  {
+   "id": "M103",
+   "name": "M103 — NGC0581",
+   "aliases": [
+    "NGC0581",
+    "MWSC 0124"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "messier",
+   "magnitude": 7.4,
+   "ra": 23.34088,
+   "dec": 60.658
+  },
+  {
+   "id": "M104",
+   "name": "M104 — Sombrero Galaxy",
+   "aliases": [
+    "NGC4594",
+    "2MASX J12395949-1137230",
+    "IRAS 12373-1120",
+    "MCG -02-32-020",
+    "PGC 042407",
+    "UGCA 293"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.59,
+   "ra": 189.99762,
+   "dec": -11.62306
+  },
+  {
+   "id": "M105",
+   "name": "M105 — NGC3379",
+   "aliases": [
+    "NGC3379",
+    "2MASX J10474959+1234538",
+    "MCG +02-28-011",
+    "PGC 032256",
+    "UGC 05902"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.27,
+   "ra": 161.95663,
+   "dec": 12.58161
+  },
+  {
+   "id": "M106",
+   "name": "M106 — NGC4258",
+   "aliases": [
+    "NGC4258",
+    "2MASX J12185761+4718133",
+    "MCG +08-22-104",
+    "PGC 039600",
+    "SDSS J121857.50+471814.2",
+    "UGC 07353"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.29,
+   "ra": 184.73958,
+   "dec": 47.30397
+  },
+  {
+   "id": "M107",
+   "name": "M107 — NGC6171",
+   "aliases": [
+    "NGC6171",
+    "MWSC 2422"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "messier",
+   "magnitude": null,
+   "ra": 248.133,
+   "dec": -13.05364
+  },
+  {
+   "id": "M108",
+   "name": "M108 — NGC3556",
+   "aliases": [
+    "NGC3556",
+    "2MASX J11113096+5540268",
+    "IRAS 11085+5556",
+    "MCG +09-18-098",
+    "PGC 034030",
+    "SDSS J111131.06+554027.4"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 10.05,
+   "ra": 167.87904,
+   "dec": 55.67411
+  },
+  {
+   "id": "M109",
+   "name": "M109 — NGC3992",
+   "aliases": [
+    "NGC3992",
+    "2MASX J11573598+5322282",
+    "IRAS 11549+5339",
+    "MCG +09-20-044",
+    "PGC 037617",
+    "SDSS J115735.96+532228.9"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 9.88,
+   "ra": 179.39992,
+   "dec": 53.37453
+  },
+  {
+   "id": "M110",
+   "name": "M110 — NGC0205",
+   "aliases": [
+    "NGC0205",
+    "2MASX J00402207+4141070",
+    "IRAS 00376+4124",
+    "MCG +07-02-014",
+    "PGC 002429",
+    "UGC 00426"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "messier",
+   "magnitude": 8.15,
+   "ra": 10.092,
+   "dec": 41.68531
+  },
+  {
+   "id": "MARS",
+   "name": "Mars",
+   "aliases": [
+    "Mars",
+    "mars"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": 1.0,
+   "ra": null,
+   "dec": null,
+   "body": "mars"
+  },
+  {
+   "id": "MERCURY",
+   "name": "Mercure",
+   "aliases": [
+    "Mercure",
+    "mercury"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": -0.5,
+   "ra": null,
+   "dec": null,
+   "body": "mercury"
+  },
+  {
+   "id": "MOON",
+   "name": "Lune",
+   "aliases": [
+    "Lune",
+    "moon"
+   ],
+   "type": "moon",
+   "type_label": "Lune",
+   "category": "moon",
+   "magnitude": 0.0,
+   "ra": null,
+   "dec": null,
+   "body": "moon"
+  },
+  {
+   "id": "Markab",
+   "name": "Markab",
+   "aliases": [
+    "Markab",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.49,
+   "ra": 23.07935,
+   "dec": 15.20526
+  },
+  {
+   "id": "Megrez",
+   "name": "Megrez",
+   "aliases": [
+    "Megrez",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 3.31,
+   "ra": 12.2571,
+   "dec": 57.03261
+  },
+  {
+   "id": "Merak",
+   "name": "Merak",
+   "aliases": [
+    "Merak",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.37,
+   "ra": 11.03069,
+   "dec": 56.38243
+  },
+  {
+   "id": "Mirfak",
+   "name": "Mirfak",
+   "aliases": [
+    "Mirfak",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.79,
+   "ra": 3.40538,
+   "dec": 49.86118
+  },
+  {
+   "id": "Mizar",
+   "name": "Mizar",
+   "aliases": [
+    "Mizar",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.23,
+   "ra": 13.39875,
+   "dec": 54.92536
+  },
+  {
+   "id": "NEPTUNE",
+   "name": "Neptune",
+   "aliases": [
+    "Neptune",
+    "neptune"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": 7.9,
+   "ra": null,
+   "dec": null,
+   "body": "neptune"
+  },
+  {
+   "id": "NGC0129",
+   "name": "NGC0129",
+   "aliases": [
+    "NGC0129",
+    "MWSC 0053"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 7.49246,
+   "dec": 60.21117
+  },
+  {
+   "id": "NGC0188",
+   "name": "NGC0188",
+   "aliases": [
+    "NGC0188",
+    "C 001",
+    "MWSC 0074"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.1,
+   "ra": 11.86471,
+   "dec": 85.26964
+  },
+  {
+   "id": "NGC0189",
+   "name": "NGC0189",
+   "aliases": [
+    "NGC0189",
+    "MWSC 0062"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.8,
+   "ra": 9.89875,
+   "dec": 61.09447
+  },
+  {
+   "id": "NGC0225",
+   "name": "NGC0225",
+   "aliases": [
+    "NGC0225",
+    "MWSC 0068"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 10.90158,
+   "dec": 61.76694
+  },
+  {
+   "id": "NGC0288",
+   "name": "NGC0288",
+   "aliases": [
+    "NGC0288",
+    "MWSC 0084"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "ngc",
+   "magnitude": 8.13,
+   "ra": 13.19771,
+   "dec": -26.58989
+  },
+  {
+   "id": "NGC0436",
+   "name": "NGC0436",
+   "aliases": [
+    "NGC0436",
+    "MWSC 0111"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.8,
+   "ra": 18.99075,
+   "dec": 58.81711
+  },
+  {
+   "id": "NGC0457",
+   "name": "Owl Cluster (NGC0457)",
+   "aliases": [
+    "NGC0457",
+    "C 013",
+    "MWSC 0114"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.4,
+   "ra": 19.88604,
+   "dec": 58.29069
+  },
+  {
+   "id": "NGC0637",
+   "name": "NGC0637",
+   "aliases": [
+    "NGC0637",
+    "MWSC 0133"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.2,
+   "ra": 25.76296,
+   "dec": 64.03656
+  },
+  {
+   "id": "NGC0654",
+   "name": "NGC0654",
+   "aliases": [
+    "NGC0654",
+    "MWSC 0137"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 25.99763,
+   "dec": 61.88272
+  },
+  {
+   "id": "NGC0659",
+   "name": "NGC0659",
+   "aliases": [
+    "NGC0659",
+    "MWSC 0138"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 26.09579,
+   "dec": 60.66917
+  },
+  {
+   "id": "NGC0663",
+   "name": "NGC0663",
+   "aliases": [
+    "NGC0663",
+    "C 010",
+    "MWSC 0139"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.1,
+   "ra": 26.56687,
+   "dec": 61.21819
+  },
+  {
+   "id": "NGC0744",
+   "name": "NGC0744",
+   "aliases": [
+    "NGC0744",
+    "MWSC 0153"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 29.62467,
+   "dec": 55.47461
+  },
+  {
+   "id": "NGC0752",
+   "name": "NGC0752",
+   "aliases": [
+    "NGC0752",
+    "C 028",
+    "MWSC 0151"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.7,
+   "ra": 29.39508,
+   "dec": 37.83339
+  },
+  {
+   "id": "NGC0771",
+   "name": "NGC0771",
+   "aliases": [
+    "NGC0771",
+    "BD +71 0117",
+    "HD 012216",
+    "HIP 009598",
+    "TYC 4319-1847-1",
+    "50 Cas"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 3.95,
+   "ra": 30.86079,
+   "dec": 72.42089
+  },
+  {
+   "id": "NGC0869",
+   "name": "h Persei Cluster (NGC0869)",
+   "aliases": [
+    "NGC0869",
+    "MWSC 0175"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 3.7,
+   "ra": 34.744,
+   "dec": 57.11725
+  },
+  {
+   "id": "NGC0884",
+   "name": "chi Persei Cluster (NGC0884)",
+   "aliases": [
+    "NGC0884",
+    "MWSC 0184"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 3.8,
+   "ra": 35.63375,
+   "dec": 57.14411
+  },
+  {
+   "id": "NGC0956",
+   "name": "NGC0956",
+   "aliases": [
+    "NGC0956",
+    "MWSC 0208"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.9,
+   "ra": 38.12875,
+   "dec": 44.59347
+  },
+  {
+   "id": "NGC0957",
+   "name": "NGC0957",
+   "aliases": [
+    "NGC0957",
+    "MWSC 0211"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 38.32929,
+   "dec": 57.56969
+  },
+  {
+   "id": "NGC1027",
+   "name": "NGC1027",
+   "aliases": [
+    "NGC1027",
+    "MWSC 0225"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 40.64608,
+   "dec": 61.59436
+  },
+  {
+   "id": "NGC1245",
+   "name": "NGC1245",
+   "aliases": [
+    "NGC1245",
+    "MWSC 0264"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 48.67275,
+   "dec": 47.23869
+  },
+  {
+   "id": "NGC1342",
+   "name": "NGC1342",
+   "aliases": [
+    "NGC1342",
+    "MWSC 0283"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 52.91717,
+   "dec": 37.37939
+  },
+  {
+   "id": "NGC1444",
+   "name": "NGC1444",
+   "aliases": [
+    "NGC1444",
+    "MWSC 0308"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.6,
+   "ra": 57.37033,
+   "dec": 52.65533
+  },
+  {
+   "id": "NGC1499",
+   "name": "California Nebula (NGC1499)",
+   "aliases": [
+    "NGC1499",
+    "LBN 756"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 5.0,
+   "ra": 60.81008,
+   "dec": 36.36747
+  },
+  {
+   "id": "NGC1502",
+   "name": "NGC1502",
+   "aliases": [
+    "NGC1502",
+    "MWSC 0343"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.9,
+   "ra": 61.95542,
+   "dec": 62.33153
+  },
+  {
+   "id": "NGC1513",
+   "name": "NGC1513",
+   "aliases": [
+    "NGC1513",
+    "MWSC 0346"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 62.47792,
+   "dec": 49.51728
+  },
+  {
+   "id": "NGC1528",
+   "name": "NGC1528",
+   "aliases": [
+    "NGC1528",
+    "MWSC 0353"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.4,
+   "ra": 63.82863,
+   "dec": 51.21147
+  },
+  {
+   "id": "NGC1545",
+   "name": "NGC1545",
+   "aliases": [
+    "NGC1545",
+    "MWSC 0369"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.2,
+   "ra": 65.23442,
+   "dec": 50.25533
+  },
+  {
+   "id": "NGC1582",
+   "name": "NGC1582",
+   "aliases": [
+    "NGC1582",
+    "MWSC 0388"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 67.94496,
+   "dec": 43.78483
+  },
+  {
+   "id": "NGC1647",
+   "name": "NGC1647",
+   "aliases": [
+    "NGC1647",
+    "MWSC 0416"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.4,
+   "ra": 71.48154,
+   "dec": 19.09511
+  },
+  {
+   "id": "NGC1662",
+   "name": "NGC1662",
+   "aliases": [
+    "NGC1662",
+    "MWSC 0425"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.4,
+   "ra": 72.12062,
+   "dec": 10.93039
+  },
+  {
+   "id": "NGC1664",
+   "name": "NGC1664",
+   "aliases": [
+    "NGC1664",
+    "MWSC 0430"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 72.77263,
+   "dec": 43.67617
+  },
+  {
+   "id": "NGC1746",
+   "name": "NGC1746",
+   "aliases": [
+    "NGC1746",
+    "MWSC 0461"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.1,
+   "ra": 75.95913,
+   "dec": 23.76764
+  },
+  {
+   "id": "NGC1778",
+   "name": "NGC1778",
+   "aliases": [
+    "NGC1778",
+    "MWSC 0472"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 77.02375,
+   "dec": 37.02283
+  },
+  {
+   "id": "NGC1788",
+   "name": "NGC1788",
+   "aliases": [
+    "NGC1788",
+    "IRAS 05044-0325",
+    "LBN 916"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 5.8,
+   "ra": 76.72175,
+   "dec": -3.34097
+  },
+  {
+   "id": "NGC1807",
+   "name": "NGC1807",
+   "aliases": [
+    "NGC1807",
+    "MWSC 0479"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 77.68762,
+   "dec": 16.51275
+  },
+  {
+   "id": "NGC1817",
+   "name": "NGC1817",
+   "aliases": [
+    "NGC1817",
+    "MWSC 0484"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 78.10946,
+   "dec": 16.68408
+  },
+  {
+   "id": "NGC1857",
+   "name": "NGC1857",
+   "aliases": [
+    "NGC1857",
+    "MWSC 0505"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 80.02317,
+   "dec": 39.34361
+  },
+  {
+   "id": "NGC1893",
+   "name": "NGC1893",
+   "aliases": [
+    "NGC1893",
+    "MWSC 0516"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.5,
+   "ra": 80.68392,
+   "dec": 33.41203
+  },
+  {
+   "id": "NGC1907",
+   "name": "NGC1907",
+   "aliases": [
+    "NGC1907",
+    "MWSC 0552"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.2,
+   "ra": 82.01896,
+   "dec": 35.32567
+  },
+  {
+   "id": "NGC1973",
+   "name": "NGC1973",
+   "aliases": [
+    "NGC1973"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 83.76992,
+   "dec": -4.73178
+  },
+  {
+   "id": "NGC1975",
+   "name": "NGC1975",
+   "aliases": [
+    "NGC1975"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 83.8245,
+   "dec": -4.68522
+  },
+  {
+   "id": "NGC1980",
+   "name": "Lower Sword (NGC1980)",
+   "aliases": [
+    "NGC1980",
+    "LBN 977",
+    "MWSC 0586"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 2.5,
+   "ra": 83.85829,
+   "dec": -5.90989
+  },
+  {
+   "id": "NGC1981",
+   "name": "Upper Sword (NGC1981)",
+   "aliases": [
+    "NGC1981",
+    "MWSC 0579"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 4.2,
+   "ra": 83.78996,
+   "dec": -4.42506
+  },
+  {
+   "id": "NGC1990",
+   "name": "Alnilam (NGC1990)",
+   "aliases": [
+    "NGC1990",
+    "BD -01 0969",
+    "HD 037128",
+    "HIP 026311",
+    "IDS 05311-0116 A",
+    "TYC 4766-2450-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 1.69,
+   "ra": 84.05342,
+   "dec": -1.20192
+  },
+  {
+   "id": "NGC2045",
+   "name": "NGC2045",
+   "aliases": [
+    "NGC2045",
+    "BD +12 0884",
+    "HD 038263",
+    "HIP 027116",
+    "TYC 723-519-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 6.46,
+   "ra": 86.25542,
+   "dec": 12.88836
+  },
+  {
+   "id": "NGC2071",
+   "name": "NGC2071",
+   "aliases": [
+    "NGC2071",
+    "LBN 938",
+    "MWSC 0665"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 86.78025,
+   "dec": 0.29425
+  },
+  {
+   "id": "NGC2129",
+   "name": "NGC2129",
+   "aliases": [
+    "NGC2129",
+    "MWSC 0704"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 90.27725,
+   "dec": 23.32217
+  },
+  {
+   "id": "NGC2142",
+   "name": "NGC2142",
+   "aliases": [
+    "NGC2142",
+    "BD -10 1349",
+    "HD 040967",
+    "HIP 028574",
+    "IDS 05571-1036 AB",
+    "WDS J06018-1036AB"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 4.94,
+   "ra": 90.46012,
+   "dec": -10.59794
+  },
+  {
+   "id": "NGC2158",
+   "name": "NGC2158",
+   "aliases": [
+    "NGC2158",
+    "MWSC 0733"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.6,
+   "ra": 91.85671,
+   "dec": 24.09617
+  },
+  {
+   "id": "NGC2167",
+   "name": "NGC2167",
+   "aliases": [
+    "NGC2167",
+    "BD -06 1412",
+    "HD 041794",
+    "HIP 028985",
+    "TYC 4794-1529-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 6.58,
+   "ra": 91.744,
+   "dec": -6.20264
+  },
+  {
+   "id": "NGC2169",
+   "name": "NGC2169",
+   "aliases": [
+    "NGC2169",
+    "MWSC 0740"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.9,
+   "ra": 92.10146,
+   "dec": 13.96486
+  },
+  {
+   "id": "NGC2175",
+   "name": "NGC2175",
+   "aliases": [
+    "NGC2175",
+    "LBN 854",
+    "MWSC 0764"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 6.8,
+   "ra": 92.41479,
+   "dec": 20.48758
+  },
+  {
+   "id": "NGC2180",
+   "name": "NGC2180",
+   "aliases": [
+    "NGC2180",
+    "MWSC 0765"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 9.0,
+   "ra": 92.40104,
+   "dec": 4.71161
+  },
+  {
+   "id": "NGC2182",
+   "name": "NGC2182",
+   "aliases": [
+    "NGC2182",
+    "IRAS 06070-0619",
+    "LBN 998"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 9.0,
+   "ra": 92.37896,
+   "dec": -6.32644
+  },
+  {
+   "id": "NGC2186",
+   "name": "NGC2186",
+   "aliases": [
+    "NGC2186",
+    "MWSC 0787"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.7,
+   "ra": 93.02971,
+   "dec": 5.45858
+  },
+  {
+   "id": "NGC2194",
+   "name": "NGC2194",
+   "aliases": [
+    "NGC2194",
+    "MWSC 0803"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 93.44129,
+   "dec": 12.80667
+  },
+  {
+   "id": "NGC2204",
+   "name": "NGC2204",
+   "aliases": [
+    "NGC2204",
+    "MWSC 0822"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.6,
+   "ra": 93.88425,
+   "dec": -18.66586
+  },
+  {
+   "id": "NGC2215",
+   "name": "NGC2215",
+   "aliases": [
+    "NGC2215",
+    "MWSC 0843"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.45,
+   "ra": 95.20521,
+   "dec": -7.28378
+  },
+  {
+   "id": "NGC2232",
+   "name": "NGC2232",
+   "aliases": [
+    "NGC2232",
+    "MWSC 0861"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 3.9,
+   "ra": 97.00471,
+   "dec": -4.84744
+  },
+  {
+   "id": "NGC2236",
+   "name": "NGC2236",
+   "aliases": [
+    "NGC2236",
+    "MWSC 0881"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 97.41542,
+   "dec": 6.83069
+  },
+  {
+   "id": "NGC2238",
+   "name": "Rosette Nebula (NGC2238)",
+   "aliases": [
+    "NGC2238",
+    "C 049",
+    "LBN 948"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "ngc",
+   "magnitude": 6.0,
+   "ra": 97.66821,
+   "dec": 5.01306
+  },
+  {
+   "id": "NGC2239",
+   "name": "NGC2239",
+   "aliases": [
+    "NGC2239",
+    "C 050",
+    "MWSC 0896"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 4.8,
+   "ra": 97.9815,
+   "dec": 4.94294
+  },
+  {
+   "id": "NGC2247",
+   "name": "NGC2247",
+   "aliases": [
+    "NGC2247",
+    "BD +10 1172",
+    "HIP 031235",
+    "LBN 901"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse par réflexion",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 98.27167,
+   "dec": 10.32225
+  },
+  {
+   "id": "NGC2250",
+   "name": "NGC2250",
+   "aliases": [
+    "NGC2250",
+    "MWSC 0905"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.9,
+   "ra": 98.45783,
+   "dec": -5.08444
+  },
+  {
+   "id": "NGC2251",
+   "name": "NGC2251",
+   "aliases": [
+    "NGC2251",
+    "MWSC 0916"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 98.66033,
+   "dec": 8.36639
+  },
+  {
+   "id": "NGC2252",
+   "name": "NGC2252",
+   "aliases": [
+    "NGC2252",
+    "MWSC 0911"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 98.67904,
+   "dec": 5.36625
+  },
+  {
+   "id": "NGC2264",
+   "name": "Christmas Tree Cluster (NGC2264)",
+   "aliases": [
+    "NGC2264",
+    "LBN 911",
+    "MWSC 0954"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 3.9,
+   "ra": 100.24271,
+   "dec": 9.89547
+  },
+  {
+   "id": "NGC2281",
+   "name": "NGC2281",
+   "aliases": [
+    "NGC2281",
+    "MWSC 0989"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.4,
+   "ra": 102.07433,
+   "dec": 41.07886
+  },
+  {
+   "id": "NGC2286",
+   "name": "NGC2286",
+   "aliases": [
+    "NGC2286",
+    "MWSC 0987"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.5,
+   "ra": 101.91737,
+   "dec": -3.14767
+  },
+  {
+   "id": "NGC2299",
+   "name": "NGC2299",
+   "aliases": [
+    "NGC2299",
+    "MWSC 1001"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.9,
+   "ra": 102.97367,
+   "dec": -7.08272
+  },
+  {
+   "id": "NGC2301",
+   "name": "Great Bird Cluster (NGC2301)",
+   "aliases": [
+    "NGC2301",
+    "MWSC 1000"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.0,
+   "ra": 102.93875,
+   "dec": 0.45919
+  },
+  {
+   "id": "NGC2324",
+   "name": "NGC2324",
+   "aliases": [
+    "NGC2324",
+    "MWSC 1084"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 106.03317,
+   "dec": 1.04461
+  },
+  {
+   "id": "NGC2331",
+   "name": "NGC2331",
+   "aliases": [
+    "NGC2331",
+    "MWSC 1103"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 106.74929,
+   "dec": 27.26158
+  },
+  {
+   "id": "NGC2335",
+   "name": "NGC2335",
+   "aliases": [
+    "NGC2335",
+    "MWSC 1100"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 106.70604,
+   "dec": -10.02864
+  },
+  {
+   "id": "NGC2343",
+   "name": "NGC2343",
+   "aliases": [
+    "NGC2343",
+    "MWSC 1119"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 107.02833,
+   "dec": -10.61681
+  },
+  {
+   "id": "NGC2345",
+   "name": "NGC2345",
+   "aliases": [
+    "NGC2345",
+    "MWSC 1120"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 107.07829,
+   "dec": -13.19375
+  },
+  {
+   "id": "NGC2353",
+   "name": "NGC2353",
+   "aliases": [
+    "NGC2353",
+    "MWSC 1152"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.1,
+   "ra": 108.62629,
+   "dec": -10.26586
+  },
+  {
+   "id": "NGC2354",
+   "name": "NGC2354",
+   "aliases": [
+    "NGC2354",
+    "MWSC 1148"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 108.52196,
+   "dec": -25.68892
+  },
+  {
+   "id": "NGC2360",
+   "name": "Caroline's Cluster (NGC2360)",
+   "aliases": [
+    "NGC2360",
+    "C 058",
+    "MWSC 1165"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 109.42967,
+   "dec": -15.64131
+  },
+  {
+   "id": "NGC2367",
+   "name": "NGC2367",
+   "aliases": [
+    "NGC2367",
+    "MWSC 1178"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 110.01892,
+   "dec": -21.88408
+  },
+  {
+   "id": "NGC2374",
+   "name": "NGC2374",
+   "aliases": [
+    "NGC2374",
+    "MWSC 1206"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 110.98363,
+   "dec": -13.26336
+  },
+  {
+   "id": "NGC2383",
+   "name": "NGC2383",
+   "aliases": [
+    "NGC2383",
+    "MWSC 1213"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 111.16625,
+   "dec": -20.94764
+  },
+  {
+   "id": "NGC2384",
+   "name": "NGC2384",
+   "aliases": [
+    "NGC2384",
+    "MWSC 1216"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.4,
+   "ra": 111.29096,
+   "dec": -21.01986
+  },
+  {
+   "id": "NGC2395",
+   "name": "NGC2395",
+   "aliases": [
+    "NGC2395",
+    "MWSC 1228"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 111.80354,
+   "dec": 13.60819
+  },
+  {
+   "id": "NGC2396",
+   "name": "NGC2396",
+   "aliases": [
+    "NGC2396",
+    "MWSC 1232"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.4,
+   "ra": 112.01217,
+   "dec": -11.71967
+  },
+  {
+   "id": "NGC2403",
+   "name": "NGC2403",
+   "aliases": [
+    "NGC2403",
+    "2MASX J07365139+6536091",
+    "C 007",
+    "IRAS 07321+6543",
+    "MCG +11-10-007",
+    "PGC 021396"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "ngc",
+   "magnitude": 8.43,
+   "ra": 114.21417,
+   "dec": 65.60256
+  },
+  {
+   "id": "NGC2409",
+   "name": "NGC2409",
+   "aliases": [
+    "NGC2409",
+    "MWSC 1254"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 112.903,
+   "dec": -17.19042
+  },
+  {
+   "id": "NGC2414",
+   "name": "NGC2414",
+   "aliases": [
+    "NGC2414",
+    "MWSC 1263"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 113.30333,
+   "dec": -15.45386
+  },
+  {
+   "id": "NGC2420",
+   "name": "NGC2420",
+   "aliases": [
+    "NGC2420",
+    "MWSC 1292"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 114.59958,
+   "dec": 21.57408
+  },
+  {
+   "id": "NGC2421",
+   "name": "NGC2421",
+   "aliases": [
+    "NGC2421",
+    "MWSC 1277"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 114.04921,
+   "dec": -20.61225
+  },
+  {
+   "id": "NGC2423",
+   "name": "NGC2423",
+   "aliases": [
+    "NGC2423",
+    "MWSC 1283"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 114.27804,
+   "dec": -13.8715
+  },
+  {
+   "id": "NGC2439",
+   "name": "NGC2439",
+   "aliases": [
+    "NGC2439",
+    "MWSC 1306"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.9,
+   "ra": 115.18921,
+   "dec": -31.69242
+  },
+  {
+   "id": "NGC2453",
+   "name": "NGC2453",
+   "aliases": [
+    "NGC2453",
+    "MWSC 1340"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 116.89221,
+   "dec": -27.19481
+  },
+  {
+   "id": "NGC2482",
+   "name": "NGC2482",
+   "aliases": [
+    "NGC2482",
+    "MWSC 1382"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 118.79321,
+   "dec": -24.25464
+  },
+  {
+   "id": "NGC2483",
+   "name": "NGC2483",
+   "aliases": [
+    "NGC2483",
+    "MWSC 1383"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 118.91163,
+   "dec": -27.88683
+  },
+  {
+   "id": "NGC2489",
+   "name": "NGC2489",
+   "aliases": [
+    "NGC2489",
+    "MWSC 1386"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 119.06225,
+   "dec": -30.06083
+  },
+  {
+   "id": "NGC2506",
+   "name": "NGC2506",
+   "aliases": [
+    "NGC2506",
+    "C 054",
+    "MWSC 1406"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 120.00742,
+   "dec": -10.76964
+  },
+  {
+   "id": "NGC2520",
+   "name": "NGC2520",
+   "aliases": [
+    "NGC2520",
+    "MWSC 1428"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 121.24242,
+   "dec": -28.14667
+  },
+  {
+   "id": "NGC2533",
+   "name": "NGC2533",
+   "aliases": [
+    "NGC2533",
+    "MWSC 1432"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 121.76708,
+   "dec": -29.88386
+  },
+  {
+   "id": "NGC2539",
+   "name": "NGC2539",
+   "aliases": [
+    "NGC2539",
+    "MWSC 1439"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.5,
+   "ra": 122.65408,
+   "dec": -12.82067
+  },
+  {
+   "id": "NGC2542",
+   "name": "NGC2542",
+   "aliases": [
+    "NGC2542",
+    "2MASS J08111631-1255371",
+    "BD-12 2385",
+    "HD 68290",
+    "HIP 40084",
+    "IDS 08066-1238 AB"
+   ],
+   "type": "star",
+   "type_label": "Étoile double",
+   "category": "ngc",
+   "magnitude": 4.72,
+   "ra": 122.81829,
+   "dec": -12.92708
+  },
+  {
+   "id": "NGC2567",
+   "name": "NGC2567",
+   "aliases": [
+    "NGC2567",
+    "MWSC 1467"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.4,
+   "ra": 124.64658,
+   "dec": -30.63561
+  },
+  {
+   "id": "NGC2571",
+   "name": "NGC2571",
+   "aliases": [
+    "NGC2571",
+    "MWSC 1469"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 124.73479,
+   "dec": -29.74928
+  },
+  {
+   "id": "NGC2627",
+   "name": "NGC2627",
+   "aliases": [
+    "NGC2627",
+    "ESO 431-020",
+    "MWSC 1514"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 129.31225,
+   "dec": -29.95042
+  },
+  {
+   "id": "NGC2903",
+   "name": "NGC2903",
+   "aliases": [
+    "NGC2903",
+    "2MASX J09321011+2130029",
+    "IRAS 09293+2143",
+    "MCG +04-23-009",
+    "PGC 027077",
+    "UGC 05079"
+   ],
+   "type": "galaxy",
+   "type_label": "Galaxie",
+   "category": "ngc",
+   "magnitude": 8.91,
+   "ra": 143.04212,
+   "dec": 21.50083
+  },
+  {
+   "id": "NGC3148",
+   "name": "NGC3148",
+   "aliases": [
+    "NGC3148",
+    "BD +51 1585",
+    "HD 088512",
+    "HIP 050097",
+    "SAO 27566",
+    "TYC 3440-1180-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 6.63,
+   "ra": 153.43263,
+   "dec": 50.49653
+  },
+  {
+   "id": "NGC3242",
+   "name": "Jupiter's Ghost Nebula (NGC3242)",
+   "aliases": [
+    "NGC3242",
+    "C 059",
+    "ESO 568-005",
+    "IRAS 10223-1823",
+    "PN G261.0+32.0"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 156.192,
+   "dec": -18.64222
+  },
+  {
+   "id": "NGC5856",
+   "name": "NGC5856",
+   "aliases": [
+    "NGC5856",
+    "2MASS J15072035+1826307",
+    "BD+19 2924",
+    "HD 134064",
+    "HIP 74000",
+    "IDS 15028+1850 B"
+   ],
+   "type": "star",
+   "type_label": "Étoile double",
+   "category": "ngc",
+   "magnitude": 6.03,
+   "ra": 226.83429,
+   "dec": 18.44244
+  },
+  {
+   "id": "NGC5897",
+   "name": "NGC5897",
+   "aliases": [
+    "NGC5897",
+    "MWSC 2285"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "ngc",
+   "magnitude": 8.52,
+   "ra": 229.35167,
+   "dec": -21.01011
+  },
+  {
+   "id": "NGC6049",
+   "name": "NGC6049",
+   "aliases": [
+    "NGC6049",
+    "BD +08 3134",
+    "HD 144426",
+    "HIP 078840",
+    "TYC 945-1488-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 6.27,
+   "ra": 241.40804,
+   "dec": 8.09625
+  },
+  {
+   "id": "NGC6235",
+   "name": "NGC6235",
+   "aliases": [
+    "NGC6235",
+    "MWSC 2479"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 253.35567,
+   "dec": -22.17744
+  },
+  {
+   "id": "NGC6284",
+   "name": "NGC6284",
+   "aliases": [
+    "NGC6284",
+    "2MASX J17042874-2445512",
+    "MWSC 2528"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "ngc",
+   "magnitude": 7.43,
+   "ra": 256.11979,
+   "dec": -24.76433
+  },
+  {
+   "id": "NGC6356",
+   "name": "NGC6356",
+   "aliases": [
+    "NGC6356",
+    "MWSC 2585"
+   ],
+   "type": "cluster",
+   "type_label": "Amas globulaire",
+   "category": "ngc",
+   "magnitude": 7.42,
+   "ra": 260.89579,
+   "dec": -17.81303
+  },
+  {
+   "id": "NGC6374",
+   "name": "NGC6374",
+   "aliases": [
+    "NGC6374",
+    "MWSC 2631"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.5,
+   "ra": 263.67725,
+   "dec": -32.58136
+  },
+  {
+   "id": "NGC6425",
+   "name": "NGC6425",
+   "aliases": [
+    "NGC6425",
+    "MWSC 2691"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 266.757,
+   "dec": -31.52939
+  },
+  {
+   "id": "NGC6451",
+   "name": "NGC6451",
+   "aliases": [
+    "NGC6451",
+    "MWSC 2718"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.2,
+   "ra": 267.66933,
+   "dec": -30.21161
+  },
+  {
+   "id": "NGC6469",
+   "name": "NGC6469",
+   "aliases": [
+    "NGC6469",
+    "MWSC 2735"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.2,
+   "ra": 268.30054,
+   "dec": -22.27511
+  },
+  {
+   "id": "NGC6520",
+   "name": "NGC6520",
+   "aliases": [
+    "NGC6520",
+    "MWSC 2790"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 270.85058,
+   "dec": -27.88611
+  },
+  {
+   "id": "NGC6530",
+   "name": "NGC6530",
+   "aliases": [
+    "NGC6530",
+    "MWSC 2798"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 4.6,
+   "ra": 271.12929,
+   "dec": -24.35806
+  },
+  {
+   "id": "NGC6546",
+   "name": "NGC6546",
+   "aliases": [
+    "NGC6546",
+    "MWSC 2812"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 271.84396,
+   "dec": -23.29622
+  },
+  {
+   "id": "NGC6568",
+   "name": "NGC6568",
+   "aliases": [
+    "NGC6568",
+    "MWSC 2841"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.6,
+   "ra": 273.18437,
+   "dec": -21.62803
+  },
+  {
+   "id": "NGC6572",
+   "name": "NGC6572",
+   "aliases": [
+    "NGC6572",
+    "2MASX J18120627+0651129",
+    "IRAS 18096+0650",
+    "PN G034.6+11.8"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 8.1,
+   "ra": 273.02587,
+   "dec": 6.85372
+  },
+  {
+   "id": "NGC6605",
+   "name": "NGC6605",
+   "aliases": [
+    "NGC6605",
+    "MWSC 2882"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.0,
+   "ra": 274.09033,
+   "dec": -15.01519
+  },
+  {
+   "id": "NGC6625",
+   "name": "NGC6625",
+   "aliases": [
+    "NGC6625",
+    "MWSC 2903"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 9.0,
+   "ra": 275.69708,
+   "dec": -11.955
+  },
+  {
+   "id": "NGC6633",
+   "name": "NGC6633",
+   "aliases": [
+    "NGC6633",
+    "MWSC 2917"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 4.6,
+   "ra": 276.81346,
+   "dec": 6.50822
+  },
+  {
+   "id": "NGC6645",
+   "name": "NGC6645",
+   "aliases": [
+    "NGC6645",
+    "MWSC 2946"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 278.15792,
+   "dec": -16.88389
+  },
+  {
+   "id": "NGC6647",
+   "name": "NGC6647",
+   "aliases": [
+    "NGC6647",
+    "MWSC 2939"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 278.20558,
+   "dec": -17.22867
+  },
+  {
+   "id": "NGC6649",
+   "name": "NGC6649",
+   "aliases": [
+    "NGC6649",
+    "MWSC 2949"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.9,
+   "ra": 278.3665,
+   "dec": -10.40281
+  },
+  {
+   "id": "NGC6664",
+   "name": "NGC6664",
+   "aliases": [
+    "NGC6664",
+    "MWSC 2962"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.8,
+   "ra": 279.13896,
+   "dec": -8.22075
+  },
+  {
+   "id": "NGC6709",
+   "name": "NGC6709",
+   "aliases": [
+    "NGC6709",
+    "MWSC 3009"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 282.82892,
+   "dec": 10.31875
+  },
+  {
+   "id": "NGC6716",
+   "name": "NGC6716",
+   "aliases": [
+    "NGC6716",
+    "MWSC 3020"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.5,
+   "ra": 283.64321,
+   "dec": -19.90108
+  },
+  {
+   "id": "NGC6738",
+   "name": "NGC6738",
+   "aliases": [
+    "NGC6738",
+    "MWSC 3035"
+   ],
+   "type": "cluster",
+   "type_label": "Association stellaire",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 285.33983,
+   "dec": 11.61561
+  },
+  {
+   "id": "NGC6743",
+   "name": "NGC6743",
+   "aliases": [
+    "NGC6743",
+    "MWSC 3036"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.2,
+   "ra": 285.33612,
+   "dec": 29.27747
+  },
+  {
+   "id": "NGC6755",
+   "name": "NGC6755",
+   "aliases": [
+    "NGC6755",
+    "MWSC 3051"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.5,
+   "ra": 286.95438,
+   "dec": 4.26642
+  },
+  {
+   "id": "NGC6802",
+   "name": "NGC6802",
+   "aliases": [
+    "NGC6802",
+    "MWSC 3134"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.8,
+   "ra": 292.646,
+   "dec": 20.26097
+  },
+  {
+   "id": "NGC6811",
+   "name": "NGC6811",
+   "aliases": [
+    "NGC6811",
+    "MWSC 3143"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.8,
+   "ra": 294.32463,
+   "dec": 46.38883
+  },
+  {
+   "id": "NGC6819",
+   "name": "Foxhead Cluster (NGC6819)",
+   "aliases": [
+    "NGC6819",
+    "MWSC 3155"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 295.32538,
+   "dec": 40.18675
+  },
+  {
+   "id": "NGC6823",
+   "name": "NGC6823",
+   "aliases": [
+    "NGC6823",
+    "LBN 135",
+    "MWSC 3163"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 7.1,
+   "ra": 295.79121,
+   "dec": 23.29994
+  },
+  {
+   "id": "NGC6830",
+   "name": "NGC6830",
+   "aliases": [
+    "NGC6830",
+    "MWSC 3191"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 297.74825,
+   "dec": 23.10014
+  },
+  {
+   "id": "NGC6834",
+   "name": "NGC6834",
+   "aliases": [
+    "NGC6834",
+    "MWSC 3197"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.8,
+   "ra": 298.05233,
+   "dec": 29.40817
+  },
+  {
+   "id": "NGC6866",
+   "name": "NGC6866",
+   "aliases": [
+    "NGC6866",
+    "MWSC 3239"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 300.97992,
+   "dec": 44.15911
+  },
+  {
+   "id": "NGC6871",
+   "name": "NGC6871",
+   "aliases": [
+    "NGC6871",
+    "MWSC 3253"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.2,
+   "ra": 301.49767,
+   "dec": 35.77725
+  },
+  {
+   "id": "NGC6883",
+   "name": "NGC6883",
+   "aliases": [
+    "NGC6883",
+    "MWSC 3275"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 302.83229,
+   "dec": 35.83219
+  },
+  {
+   "id": "NGC6888",
+   "name": "Crescent Nebula (NGC6888)",
+   "aliases": [
+    "NGC6888",
+    "BD +37 3821",
+    "C 027",
+    "HD 192163",
+    "HIP 099546",
+    "LBN 203"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "ngc",
+   "magnitude": 7.44,
+   "ra": 303.02729,
+   "dec": 38.35494
+  },
+  {
+   "id": "NGC6910",
+   "name": "NGC6910",
+   "aliases": [
+    "NGC6910",
+    "MWSC 3327"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.4,
+   "ra": 305.80021,
+   "dec": 40.77861
+  },
+  {
+   "id": "NGC6939",
+   "name": "NGC6939",
+   "aliases": [
+    "NGC6939",
+    "MWSC 3357"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.8,
+   "ra": 307.87554,
+   "dec": 60.66208
+  },
+  {
+   "id": "NGC6940",
+   "name": "NGC6940",
+   "aliases": [
+    "NGC6940",
+    "MWSC 3370"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.3,
+   "ra": 308.61121,
+   "dec": 28.28272
+  },
+  {
+   "id": "NGC6960",
+   "name": "Veil Nebula (NGC6960)",
+   "aliases": [
+    "NGC6960",
+    "C 034",
+    "LBN 191"
+   ],
+   "type": "nebula",
+   "type_label": "Rémanent de supernova",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 311.49242,
+   "dec": 30.59514
+  },
+  {
+   "id": "NGC6992",
+   "name": "Eastern Veil (NGC6992)",
+   "aliases": [
+    "NGC6992",
+    "C 033"
+   ],
+   "type": "nebula",
+   "type_label": "Rémanent de supernova",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 314.07946,
+   "dec": 31.74275
+  },
+  {
+   "id": "NGC6995",
+   "name": "Eastern Veil (NGC6995)",
+   "aliases": [
+    "NGC6995"
+   ],
+   "type": "nebula",
+   "type_label": "Rémanent de supernova",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 314.29483,
+   "dec": 31.23517
+  },
+  {
+   "id": "NGC7000",
+   "name": "North America Nebula (NGC7000)",
+   "aliases": [
+    "NGC7000",
+    "C 020",
+    "LBN 373"
+   ],
+   "type": "nebula",
+   "type_label": "Région HII",
+   "category": "ngc",
+   "magnitude": 4.0,
+   "ra": 314.82142,
+   "dec": 44.52878
+  },
+  {
+   "id": "NGC7009",
+   "name": "Saturn Nebula (NGC7009)",
+   "aliases": [
+    "NGC7009",
+    "2MASX J21041082-1121481",
+    "C 055",
+    "IRAS 21014-1133",
+    "PN G037.7-34.5"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 8.0,
+   "ra": 316.04496,
+   "dec": -11.36325
+  },
+  {
+   "id": "NGC7023",
+   "name": "Iris Nebula (NGC7023)",
+   "aliases": [
+    "NGC7023",
+    "C 004",
+    "IRAS 21009+6758",
+    "LBN 487"
+   ],
+   "type": "nebula",
+   "type_label": "Nébuleuse",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 315.39842,
+   "dec": 68.16956
+  },
+  {
+   "id": "NGC7027",
+   "name": "NGC7027",
+   "aliases": [
+    "NGC7027",
+    "2MASX J21070267+4214098",
+    "PN G084.9-03.4"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 316.75637,
+   "dec": 42.23653
+  },
+  {
+   "id": "NGC7039",
+   "name": "NGC7039",
+   "aliases": [
+    "NGC7039",
+    "MWSC 3474"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.6,
+   "ra": 317.69917,
+   "dec": 45.62181
+  },
+  {
+   "id": "NGC7062",
+   "name": "NGC7062",
+   "aliases": [
+    "NGC7062",
+    "MWSC 3505"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 320.8645,
+   "dec": 46.37853
+  },
+  {
+   "id": "NGC7063",
+   "name": "NGC7063",
+   "aliases": [
+    "NGC7063",
+    "MWSC 3507"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.0,
+   "ra": 321.09042,
+   "dec": 36.4875
+  },
+  {
+   "id": "NGC7082",
+   "name": "NGC7082",
+   "aliases": [
+    "NGC7082",
+    "MWSC 3517"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 322.32392,
+   "dec": 47.12628
+  },
+  {
+   "id": "NGC7086",
+   "name": "NGC7086",
+   "aliases": [
+    "NGC7086",
+    "MWSC 3520"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 322.61479,
+   "dec": 51.60053
+  },
+  {
+   "id": "NGC7160",
+   "name": "NGC7160",
+   "aliases": [
+    "NGC7160",
+    "MWSC 3572"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.1,
+   "ra": 328.41779,
+   "dec": 62.60331
+  },
+  {
+   "id": "NGC7209",
+   "name": "NGC7209",
+   "aliases": [
+    "NGC7209",
+    "MWSC 3585"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 331.28267,
+   "dec": 46.48353
+  },
+  {
+   "id": "NGC7234",
+   "name": "NGC7234",
+   "aliases": [
+    "NGC7234",
+    "MWSC 3595"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.7,
+   "ra": 333.10425,
+   "dec": 57.27133
+  },
+  {
+   "id": "NGC7243",
+   "name": "NGC7243",
+   "aliases": [
+    "NGC7243",
+    "C 016",
+    "MWSC 3602"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.4,
+   "ra": 333.78575,
+   "dec": 49.8975
+  },
+  {
+   "id": "NGC7261",
+   "name": "NGC7261",
+   "aliases": [
+    "NGC7261",
+    "MWSC 3617"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.4,
+   "ra": 335.02662,
+   "dec": 58.05183
+  },
+  {
+   "id": "NGC7293",
+   "name": "Helix Nebula (NGC7293)",
+   "aliases": [
+    "NGC7293",
+    "C 063",
+    "ESO 602-022",
+    "PN G036.1-57.1"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 7.3,
+   "ra": 337.41071,
+   "dec": -20.83733
+  },
+  {
+   "id": "NGC7380",
+   "name": "NGC7380",
+   "aliases": [
+    "NGC7380",
+    "LBN 511",
+    "MWSC 3659"
+   ],
+   "type": "cluster",
+   "type_label": "Amas avec nébulosité",
+   "category": "ngc",
+   "magnitude": 7.2,
+   "ra": 341.83754,
+   "dec": 58.13242
+  },
+  {
+   "id": "NGC7510",
+   "name": "NGC7510",
+   "aliases": [
+    "NGC7510",
+    "MWSC 3706"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 7.9,
+   "ra": 347.76575,
+   "dec": 60.57089
+  },
+  {
+   "id": "NGC7662",
+   "name": "Copeland's Blue Snowball (NGC7662)",
+   "aliases": [
+    "NGC7662",
+    "2MASX J23255415+4232111",
+    "C 022",
+    "IRAS 23234+4215",
+    "PN G106.5-17.6"
+   ],
+   "type": "planetary",
+   "type_label": "Nébuleuse planétaire",
+   "category": "ngc",
+   "magnitude": 8.3,
+   "ra": 351.47458,
+   "dec": 42.53494
+  },
+  {
+   "id": "NGC7686",
+   "name": "NGC7686",
+   "aliases": [
+    "NGC7686",
+    "MWSC 3734"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 5.6,
+   "ra": 352.53075,
+   "dec": 49.13411
+  },
+  {
+   "id": "NGC7748",
+   "name": "NGC7748",
+   "aliases": [
+    "NGC7748",
+    "BD +68 1393",
+    "HD 222958",
+    "HIP 117146",
+    "TYC 4483-1248-1"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "ngc",
+   "magnitude": 7.15,
+   "ra": 356.23613,
+   "dec": 69.75486
+  },
+  {
+   "id": "NGC7789",
+   "name": "NGC7789",
+   "aliases": [
+    "NGC7789",
+    "MWSC 3779"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 6.7,
+   "ra": 359.35025,
+   "dec": 56.70828
+  },
+  {
+   "id": "NGC7790",
+   "name": "NGC7790",
+   "aliases": [
+    "NGC7790",
+    "MWSC 3781"
+   ],
+   "type": "cluster",
+   "type_label": "Amas ouvert",
+   "category": "ngc",
+   "magnitude": 8.5,
+   "ra": 359.60108,
+   "dec": 61.20831
+  },
+  {
+   "id": "Phecda",
+   "name": "Phecda",
+   "aliases": [
+    "Phecda",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.44,
+   "ra": 11.89718,
+   "dec": 53.69476
+  },
+  {
+   "id": "Polaris",
+   "name": "Polaris",
+   "aliases": [
+    "Polaris",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.98,
+   "ra": 2.53029,
+   "dec": 89.26411
+  },
+  {
+   "id": "Procyon",
+   "name": "Procyon",
+   "aliases": [
+    "Procyon",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.34,
+   "ra": 7.65503,
+   "dec": 5.225
+  },
+  {
+   "id": "Rasalhague",
+   "name": "Rasalhague",
+   "aliases": [
+    "Rasalhague",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.08,
+   "ra": 17.58224,
+   "dec": 12.56004
+  },
+  {
+   "id": "Regulus",
+   "name": "Régulus (Regulus)",
+   "aliases": [
+    "Regulus",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 1.35,
+   "ra": 10.13953,
+   "dec": 11.96721
+  },
+  {
+   "id": "Rigel",
+   "name": "Rigel",
+   "aliases": [
+    "Rigel",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.13,
+   "ra": 5.2423,
+   "dec": -8.20164
+  },
+  {
+   "id": "SATURN",
+   "name": "Saturne",
+   "aliases": [
+    "Saturne",
+    "saturn"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": 0.8,
+   "ra": null,
+   "dec": null,
+   "body": "saturn"
+  },
+  {
+   "id": "Sadr",
+   "name": "Sadr",
+   "aliases": [
+    "Sadr",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.23,
+   "ra": 20.37047,
+   "dec": 40.25668
+  },
+  {
+   "id": "Scheat",
+   "name": "Scheat",
+   "aliases": [
+    "Scheat",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.42,
+   "ra": 23.0629,
+   "dec": 28.08279
+  },
+  {
+   "id": "Schedar",
+   "name": "Schedar",
+   "aliases": [
+    "Schedar",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 2.24,
+   "ra": 0.67511,
+   "dec": 56.53733
+  },
+  {
+   "id": "Sirius",
+   "name": "Sirius",
+   "aliases": [
+    "Sirius",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": -1.46,
+   "ra": 6.75248,
+   "dec": -16.71611
+  },
+  {
+   "id": "Spica",
+   "name": "Spica",
+   "aliases": [
+    "Spica",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.98,
+   "ra": 13.41988,
+   "dec": -11.16132
+  },
+  {
+   "id": "URANUS",
+   "name": "Uranus",
+   "aliases": [
+    "Uranus",
+    "uranus"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": 5.7,
+   "ra": null,
+   "dec": null,
+   "body": "uranus"
+  },
+  {
+   "id": "VENUS",
+   "name": "Vénus",
+   "aliases": [
+    "Vénus",
+    "venus"
+   ],
+   "type": "planet",
+   "type_label": "Planète",
+   "category": "planet",
+   "magnitude": -4.0,
+   "ra": null,
+   "dec": null,
+   "body": "venus"
+  },
+  {
+   "id": "Vega",
+   "name": "Véga (Vega)",
+   "aliases": [
+    "Vega",
+    "étoile d'alignement"
+   ],
+   "type": "star",
+   "type_label": "Étoile",
+   "category": "star",
+   "magnitude": 0.03,
+   "ra": 18.61565,
+   "dec": 38.78369
+  }
+ ]
+}

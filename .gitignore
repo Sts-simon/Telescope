@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+firmware/build/
+build/
+images/
+data/vendor/
+*.raw10
+*.fits
+docs/*.tmp
+.freebuff/
+.cloud-attachments/
+.DS_Store
