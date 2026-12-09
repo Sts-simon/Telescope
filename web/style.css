@@ -377,6 +377,8 @@ button:focus-visible {
   border-radius: 8px;
 }
 
+.plan.bad { color: var(--err); border-color: var(--err); }
+
 .avail { margin: 0 0 4px; font-size: 0.86rem; font-weight: 600; }
 .avail.ok { color: var(--ok); }
 .avail.bad { color: var(--err); }

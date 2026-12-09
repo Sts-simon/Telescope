@@ -141,6 +141,7 @@
 
   function fmtBytes(bytes) {
     if (typeof bytes !== 'number' || !isFinite(bytes)) return '';
+    if (bytes >= 1073741824) return fr(bytes / 1073741824, 1) + ' Go';
     return fr(bytes / 1048576, 1) + ' Mo';
   }
 
@@ -349,12 +350,21 @@
     setHidden('objReason', !reason);
 
     var plan = target.plan;
+    var info = $('planInfo');
     if (plan && plan.patches) {
-      setText('planInfo', 'Zone : ' + plan.cols + ' \u00d7 ' + plan.rows + ' = ' +
+      var text = 'Zone : ' + plan.cols + ' \u00d7 ' + plan.rows + ' = ' +
         plan.patches + ' champ' + (plan.patches > 1 ? 's' : '') + ' \u00b7 ' +
-        fmtSeconds(plan.seconds_per_patch) + ' par champ.');
+        fmtSeconds(plan.seconds_per_patch) + ' par champ \u00b7 ' +
+        fmtBytes(plan.bytes) + '.';
+      if (plan.storage_ok === false) {
+        text += ' Volume trop grand pour le disque : ' +
+          fmtBytes(plan.free_bytes) + ' libres.';
+      }
+      setText('planInfo', text);
+      if (info) info.className = plan.storage_ok === false ? 'plan bad' : 'plan';
     } else {
       setText('planInfo', 'Zone trop grande pour une seule session.');
+      if (info) info.className = 'plan';
     }
     setHidden('planInfo', false);
   }

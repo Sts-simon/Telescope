@@ -122,7 +122,10 @@ aberrante). Réponse : `{"ok": true, "system": {...}}`.
   au-delà, `BAD_REQUEST`.
   La cible (`GET /api/state`, `POST /api/target`) donne `plan` :
   `cols`, `rows`, `patches`, `frames_per_patch`, `seconds_per_patch`, pour
-  afficher le nombre de champs et le temps par champ avant le démarrage.
+  afficher le nombre de champs et le temps par champ avant le démarrage,
+  et `bytes` (volume des images brutes, 10 bits par pixel), `free_bytes`
+  (espace libre du disque) et `storage_ok` (faux si la session ne tient pas
+  dans l'espace libre moins la réserve `storage.free_space_min_mb`).
   L'état (`GET /api/state`) donne dans `mosaic` : `overlap`, `max_patches`,
   `fov_width_deg` et `fov_height_deg` pour afficher le nombre de champs.
   Le CM4 calcule le temps restant avant que la zone passe sous l'horizon

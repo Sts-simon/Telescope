@@ -217,6 +217,17 @@ def test_plan_preview_matches_the_patches(service):
     assert plan["frames_per_patch"] >= 1
 
 
+def test_plan_gives_the_session_volume(service):
+    entry = service.catalog.get("M031")
+    coord = service.catalog.coord(entry, FIXED_TIME, service.observer)
+    plan = service._plan_preview(entry, coord, FIXED_TIME)
+    frame_bytes = service._frame_bytes()
+    assert frame_bytes == 3280 * 2464 * 10 // 8
+    assert plan["bytes"] == plan["frames_per_patch"] * plan["patches"] * frame_bytes
+    assert plan["free_bytes"] > 0
+    assert plan["storage_ok"] is True
+
+
 def test_every_catalog_object_has_a_plan(service):
     for entry in service.catalog.entries.values():
         coord = service.catalog.coord(entry, FIXED_TIME, service.observer)

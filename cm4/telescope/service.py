@@ -551,13 +551,37 @@ class TelescopeService:
         budget_s, _ = self._session_budget(corners, now)
         exposure = max(0.1, float(self.config.camera.exposure_s))
         frames = self._frames_per_patch(budget_s, len(patches), exposure)
+        volume = frames * len(patches) * self._frame_bytes()
+        free_bytes, reserve = self._free_space()
         return {
             "cols": cols,
             "rows": rows,
             "patches": len(patches),
             "frames_per_patch": frames,
             "seconds_per_patch": round(frames * exposure, 1),
+            "bytes": volume,
+            "free_bytes": free_bytes,
+            "storage_ok": free_bytes - reserve >= volume,
         }
+
+    def _frame_bytes(self) -> int:
+        """Taille d'une image brute : 10 bits par pixel, sans compression."""
+        return (
+            self.config.optics.sensor_width_px
+            * self.config.optics.sensor_height_px
+            * 10
+            // 8
+        )
+
+    def _free_space(self) -> tuple[int, int]:
+        """Espace libre du disque et réserve gardée par la sécurité."""
+        reserve = self.config.storage.free_space_min_mb * 1_000_000
+        try:
+            root = Path(self.config.storage.root)
+            root.mkdir(parents=True, exist_ok=True)
+            return shutil.disk_usage(root).free, reserve
+        except OSError:
+            return 0, reserve
 
     def _frames_per_patch(
         self, budget_s: float, count: int, exposure: float
