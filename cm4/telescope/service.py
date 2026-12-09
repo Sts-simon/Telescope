@@ -41,6 +41,7 @@ from .mount import Measurement, MountGeometry, PointingModel
 from .platesolve import AstapSolver, NullSolver, SimulatedSolver, SolveResult
 
 SIDEREAL_ARCsec_S = 15.041067
+SOLVE_MIN_GAP_S = 15.0  # écart mini entre deux mesures de pointage
 
 # Décalage de mise en station « réel » de la simulation : ~0,25° d'erreur
 # polaire et ~0,08° de cone, ce que le plate solving doit corriger.
@@ -124,6 +125,7 @@ class TelescopeService:
         self.selected: CatalogEntry | None = None
         self.pointing: dict | None = None
         self.last_solve: SolveResult | None = None
+        self._last_solve_mono = 0.0
         self.session = SessionState(
             exposure_s=config.camera.exposure_s,
             directory=self._storage_root(storage_root),
@@ -979,6 +981,10 @@ class TelescopeService:
         except Exception as exc:  # noqa: BLE001 - caméra absente ou en erreur
             self._add_error("NO_CAMERA", f"Acquisition impossible : {exc}")
             return None
+        return self._solve_frame(frame)
+
+    def _solve_frame(self, frame: RawFrame) -> SolveResult:
+        """Mesure une image déjà prise, sans nouvelle pose."""
         result = self.solver.solve(frame)
         if not result.ok:
             self._add_error(
@@ -991,7 +997,12 @@ class TelescopeService:
             result.stars = int(len(frame.stars_px))
         setattr(result, "at", astronomy.iso_utc(self.now()))
         self.last_solve = result
+        self._last_solve_mono = time.monotonic()
         return result
+
+    def _solve_due(self) -> bool:
+        """Au plus une mesure par `SOLVE_MIN_GAP_S`, même en poses courtes."""
+        return time.monotonic() - self._last_solve_mono >= SOLVE_MIN_GAP_S
 
     # ==================================================================
     # suivi
@@ -1032,19 +1043,33 @@ class TelescopeService:
     def _monitor_loop(self) -> None:
         period = 8.0
         while not self._monitor_stop.wait(period):
-            if self.state_name not in ("TRACKING", "SESSION"):
+            # En session, la mesure réutilise une pose scientifique : le fil
+            # de fond s'arrête pour ne pas demander deux poses à la fois.
+            if self.state_name != "TRACKING":
                 continue
             try:
                 self._measure_and_correct()
             except (LinkError, MotorError) as exc:
                 self._add_error("LINK", str(exc))
 
-    def _measure_and_correct(self) -> None:
-        solve = self._solve_at_current_pointing()
+    def _measure_and_correct(
+        self, frame: RawFrame | None = None, recenter: bool = True
+    ) -> float | None:
+        """Écart de pointage mesuré, avec correction si `recenter`.
+
+        `frame` réutilise une image déjà prise (une pose scientifique sur
+        deux) au lieu d'une pose dédiée. Avec `recenter` faux, la mesure est
+        seulement rendue : la session jette l'image et repointera le champ.
+        """
+        solve = (
+            self._solve_frame(frame)
+            if frame is not None
+            else self._solve_at_current_pointing()
+        )
         if self.selected is None and self.aim is None:
-            return
+            return None
         if solve is None or not solve.ok:
-            return
+            return None
         now = self.now()
         coord = (
             astronomy.equatorial(*self.aim)
@@ -1062,7 +1087,10 @@ class TelescopeService:
             if self.session.paused and self.session.pause_reason == "POINTING":
                 self.session.paused = False
                 self.session.pause_reason = None
-            return
+            return error
+
+        if not recenter:
+            return error
 
         if self.session.active and not self.session.paused:
             self.session.paused = True
@@ -1091,6 +1119,7 @@ class TelescopeService:
         self._execute_move(correction)
         self._settle()
         self._start_tracking()
+        return error
 
     # ==================================================================
     # alignement
@@ -1496,7 +1525,7 @@ class TelescopeService:
         entry: CatalogEntry,
         label: str | None = None,
         extra: dict | None = None,
-    ) -> None:
+    ) -> RawFrame:
         frame = self._capture(self.session.exposure_s)
         raw_path, meta_path = write_raw_frame(
             frame,
@@ -1522,6 +1551,21 @@ class TelescopeService:
             "meta": meta_path.name,
             "patch": self.session.patch_index or None,
         }
+        return frame
+
+    def _discard_last_frame(self) -> None:
+        """Jette l'image d'un pointage raté : fichiers et compteurs."""
+        info = self.session.last_frame
+        directory = self.session.directory
+        if not info or directory is None:
+            return
+        for name in (info.get("file"), info.get("meta")):
+            if name:
+                (directory / name).unlink(missing_ok=True)
+        with self._lock:
+            self.session.frames = max(0, self.session.frames - 1)
+            self.session.patch_frames = max(0, self.session.patch_frames - 1)
+            self.session.last_frame = None
 
     def _mosaic_loop(self, entry: CatalogEntry) -> None:
         """Acquisition par passages alternés sur les champs.
@@ -1578,11 +1622,37 @@ class TelescopeService:
                         stop_reason = self.session.deadline_reason or "temps écoulé"
                         break
                     try:
-                        self._record_frame(
+                        frame = self._record_frame(
                             entry, label=f"{entry.id}_p{index}", extra=extra
                         )
-                        if self.session.frames % 3 == 0:
-                            self._measure_and_correct()
+                        if (
+                            frame is not None
+                            and self.session.patch_frames % 2 == 0
+                            and self._solve_due()
+                        ):
+                            error = self._measure_and_correct(
+                                frame, recenter=False
+                            )
+                            if (
+                                error is not None
+                                and error
+                                > self.config.safety.max_center_error_arcsec
+                            ):
+                                # Image prise à côté : on la jette, on
+                                # recadre le champ et on la reprend.
+                                self._discard_last_frame()
+                                self._goto_task(
+                                    entry, aim=(patch["ra"], patch["dec"])
+                                )
+                                if self.state_name == "ERROR":
+                                    self.session.paused = True
+                                    self.session.pause_reason = "POINTING"
+                                    return
+                                self.message = (
+                                    f"Image jetée : erreur de pointage "
+                                    f"{error:.0f}\u2033, champ recadré"
+                                )
+                                continue
                         self.message = (
                             f"Mosaïque {index}/{total} · "
                             f"{self.session.patch_frames}/{count} images"

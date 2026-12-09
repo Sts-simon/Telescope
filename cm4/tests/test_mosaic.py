@@ -175,6 +175,106 @@ def test_mosaic_loop_alternates_between_patches(service, monkeypatch):
     assert order == ["M031_p1", "M031_p2", "M031_p3"] * 3
 
 
+def test_solve_reuses_a_frame_and_keeps_a_minimum_gap(service):
+    frame = service._capture(0.1)
+    service._last_solve_mono = 0.0
+    assert service._solve_due() is True
+    result = service._solve_frame(frame)
+    assert result.ok
+    assert service.last_solve is result
+    assert service._solve_due() is False
+
+
+def test_measure_and_correct_uses_the_given_frame(service, monkeypatch):
+    """La mesure en session ne demande pas de nouvelle pose caméra."""
+    entry = highest_target(service)[0]
+    coord = service.catalog.coord(entry, FIXED_TIME, service.observer).icrs
+    service.selected = entry
+    service.aim = (float(coord.ra.deg), float(coord.dec.deg))
+    frame = service._capture(0.1)
+
+    def refuse(*_args, **_kwargs):
+        raise AssertionError("pose caméra demandée")
+
+    monkeypatch.setattr(service, "_capture", refuse)
+    monkeypatch.setattr(service, "_execute_move", lambda *a, **k: None)
+    error = service._measure_and_correct(frame, recenter=False)
+    assert error is not None
+
+
+def test_discard_removes_the_frame_and_the_count(service, tmp_path):
+    raw = tmp_path / "M031_p1_test.raw10"
+    meta = tmp_path / "M031_p1_test.json"
+    raw.write_bytes(b"x")
+    meta.write_text("{}", encoding="utf-8")
+    service.session.directory = tmp_path
+    service.session.frames = 5
+    service.session.patch_frames = 2
+    service.session.last_frame = {"file": raw.name, "meta": meta.name}
+
+    service._discard_last_frame()
+
+    assert not raw.exists()
+    assert not meta.exists()
+    assert service.session.frames == 4
+    assert service.session.patch_frames == 1
+    assert service.session.last_frame is None
+
+
+def test_mosaic_discards_a_frame_when_pointing_is_off(service, monkeypatch):
+    entry = service.catalog.get("M031")
+    service.config.mosaic.passes = 1
+    service.session.frames_per_patch = 2
+    service.session.exposure_s = 0.1
+    service.session.deadline_unix = None
+    service.session.patch_cols = 1
+    service.session.patch_rows = 1
+    service.session.patch_total = 1
+    service._patches = [
+        {
+            "index": 1,
+            "col": 1,
+            "row": 1,
+            "ra": 10.0,
+            "dec": 41.0,
+            "offset_arcsec": [0.0, 0.0],
+        }
+    ]
+    order: list[str] = []
+    errors = [120.0, 5.0]
+    moves: list[object] = []
+    discarded: list[int] = []
+
+    def record(_entry, label=None, extra=None):
+        order.append(label)
+        service.session.patch_frames += 1
+        service.session.frames += 1
+        service.session.last_frame = {"file": "x.raw10", "meta": "x.json"}
+        return object()
+
+    def measure(frame=None, recenter=True):
+        assert recenter is False
+        return errors.pop(0)
+
+    def discard():
+        discarded.append(1)
+        service.session.patch_frames -= 1
+        service.session.frames -= 1
+
+    monkeypatch.setattr(service, "_goto_task", lambda e, aim=None: moves.append(aim))
+    monkeypatch.setattr(service, "_record_frame", record)
+    monkeypatch.setattr(service, "_measure_and_correct", measure)
+    monkeypatch.setattr(service, "_discard_last_frame", discard)
+    monkeypatch.setattr(service, "_finish_session", lambda reason: None)
+
+    service._mosaic_loop(entry)
+
+    assert order == ["M031_p1"] * 3
+    assert discarded == [1]
+    # Un pointage au début du champ, un second après le recadrage.
+    assert moves == [(10.0, 41.0), (10.0, 41.0)]
+
+
 def test_zone_rejects_invalid_corners(service):
     with pytest.raises(Exception) as excinfo:
         service._parse_zone([[10.0, 20.0]])
