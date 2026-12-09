@@ -56,17 +56,31 @@ class RawFrame:
 # ----------------------------------------------------------------------
 def pack_raw10(data: np.ndarray) -> bytes:
     """Empaquette 4 pixels 10 bits dans 5 octets (ordre du capteur)."""
+    return _raw10_buffer(data).tobytes()
+
+
+def _raw10_buffer(data: np.ndarray) -> np.ndarray:
+    """Octets empaquetés, sans la copie finale de `.tobytes()`.
+
+    Les calculs restent en `uint16` : passer chaque pixel en `uint32` créait
+    32 Mo de tableaux temporaires et allongeait le temps d'un facteur 2 sur
+    le PC (`tools/bench_steps.py`), donc bien plus sur le CM4.
+    """
     flat = np.asarray(data, dtype=np.uint16).ravel()
     if flat.size % 4:
         flat = np.concatenate([flat, np.zeros(4 - flat.size % 4, dtype=np.uint16)])
-    values = flat.reshape(-1, 4).astype(np.uint32) & 0x3FF
+    values = flat.reshape(-1, 4)
+    v0 = values[:, 0] & 0x3FF
+    v1 = values[:, 1] & 0x3FF
+    v2 = values[:, 2] & 0x3FF
+    v3 = values[:, 3] & 0x3FF
     out = np.empty((values.shape[0], 5), dtype=np.uint8)
-    out[:, 0] = (values[:, 0] >> 2) & 0xFF
-    out[:, 1] = ((values[:, 0] & 0x03) << 6) | ((values[:, 1] >> 4) & 0x3F)
-    out[:, 2] = ((values[:, 1] & 0x0F) << 4) | ((values[:, 2] >> 6) & 0x0F)
-    out[:, 3] = ((values[:, 2] & 0x3F) << 2) | ((values[:, 3] >> 8) & 0x03)
-    out[:, 4] = values[:, 3] & 0xFF
-    return out.tobytes()
+    out[:, 0] = v0 >> 2
+    out[:, 1] = ((v0 & 0x03) << 6) | (v1 >> 4)
+    out[:, 2] = ((v1 & 0x0F) << 4) | (v2 >> 6)
+    out[:, 3] = ((v2 & 0x3F) << 2) | (v3 >> 8)
+    out[:, 4] = v3 & 0xFF
+    return out
 
 
 def unpack_raw10(blob: bytes, width: int, height: int) -> np.ndarray:
@@ -91,15 +105,16 @@ def fits_work_copy(frame: RawFrame, path: str | Path) -> Path:
     from astropy.io import fits
 
     header = fits.Header()
-    header["CAMERA"] = (frame.camera, "capteur")
-    header["EXPTIME"] = (frame.exposure_s, "durée de pose (s)")
+    header["CAMERA"] = (frame.camera, "sensor")
+    # Commentaires en ASCII : astropy refuse les accents dans un en-tête FITS.
+    header["EXPTIME"] = (frame.exposure_s, "exposure time (s)")
     header["GAIN"] = (frame.gain, "gain")
-    header["BAYERPAT"] = ("RGGB", "matrice de Bayer IMX219")
-    header["BITPIX10"] = (True, "valeurs 10 bits non scalées")
-    header["OBJRA"] = (frame.true_ra, "AD du centre optique (deg)")
-    header["OBJDEC"] = (frame.true_dec, "DEC du centre optique (deg)")
-    header["ROTATION"] = (frame.rotation_deg, "rotation du champ (deg)")
-    header["SCALE"] = (frame.scale_arcsec_px, "échelle (arcsec/px)")
+    header["BAYERPAT"] = ("RGGB", "IMX219 Bayer pattern")
+    header["BITPIX10"] = (True, "10-bit values, not scaled")
+    header["OBJRA"] = (frame.true_ra, "optical centre RA (deg)")
+    header["OBJDEC"] = (frame.true_dec, "optical centre DEC (deg)")
+    header["ROTATION"] = (frame.rotation_deg, "field rotation (deg)")
+    header["SCALE"] = (frame.scale_arcsec_px, "plate scale (arcsec/px)")
     fits.PrimaryHDU(data=frame.data.astype(np.uint16), header=header).writeto(
         path, overwrite=True
     )
@@ -155,7 +170,8 @@ def write_raw_frame(
     stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime(frame.timestamp))
     base = f"{label or target_id or 'SKY'}_{stamp}_{sequence:06d}"
     raw_path = directory / f"{base}.raw10"
-    raw_path.write_bytes(pack_raw10(frame.data))
+    # memoryview : écrit le tableau empaqueté sans copier 10 Mo de plus.
+    raw_path.write_bytes(memoryview(_raw10_buffer(frame.data)))
     meta_path = directory / f"{base}.json"
     meta_path.write_text(
         json.dumps(

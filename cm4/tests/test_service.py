@@ -8,11 +8,12 @@ from __future__ import annotations
 
 import time
 
+import numpy as np
 import pytest
 from astropy.time import Time
 
 from telescope import astronomy
-from telescope.camera import unpack_raw10
+from telescope.camera import pack_raw10, unpack_raw10
 from telescope.config import Config
 from telescope.service import ServiceError, TelescopeService
 
@@ -224,6 +225,28 @@ def test_acquisition_writes_raw10_originals(service):
 
     frames = service.list_frames(10)
     assert frames and frames[0]["file"].endswith(".raw10")
+
+
+def test_pack_raw10_uses_five_bytes_per_four_pixels():
+    """Format capteur : 5 octets par 4 pixels, bits au-delà de 10 ignorés."""
+    raw = np.array([0xFFFF, 0x0401, 0x0000, 0x03FF], dtype=np.uint16)
+    blob = pack_raw10(raw)
+    assert blob == b"\xff\xc0\x10\x03\xff"
+    assert unpack_raw10(blob, 2, 2).ravel().tolist() == [1023, 1, 0, 1023]
+
+
+def test_fits_work_copy_is_readable(tmp_path):
+    """La copie FITS de travail s'écrit (en-têtes ASCII) et se relit."""
+    from astropy.io import fits
+
+    from telescope.camera import RawFrame, fits_work_copy
+
+    data = np.arange(16, dtype=np.uint16).reshape(4, 4)
+    frame = RawFrame(data=data, exposure_s=10.0, timestamp=0.0)
+    path = fits_work_copy(frame, tmp_path / "solve.fits")
+    with fits.open(path) as hdul:
+        assert hdul[0].data.tolist() == data.tolist()
+        assert hdul[0].header["EXPTIME"] == 10.0
 
 
 def test_estop_and_clear(service):
