@@ -207,6 +207,7 @@ body.estop .panel { border-color: #5a2626; }
 }
 
 input[type="search"],
+input[type="number"],
 select {
   width: 100%;
   min-height: var(--tap);
@@ -220,7 +221,23 @@ select {
 
 input[type="search"]::placeholder { color: #6d7f95; }
 
+fieldset.field {
+  border: 0;
+  padding: 0;
+  margin: 0 0 12px;
+}
+
+fieldset.field legend {
+  padding: 0;
+  margin-bottom: 6px;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 input[type="search"]:focus-visible,
+input[type="number"]:focus-visible,
 select:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent);
@@ -349,6 +366,16 @@ button:focus-visible {
 .grid-dl dd.bad { color: var(--err); }
 .grid-dl dd.good { color: var(--ok); }
 .grid-dl.compact { border-top: 1px solid var(--line); padding-top: 10px; }
+
+.plan {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  font-size: 0.82rem;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
 
 .avail { margin: 0 0 4px; font-size: 0.86rem; font-weight: 600; }
 .avail.ok { color: var(--ok); }

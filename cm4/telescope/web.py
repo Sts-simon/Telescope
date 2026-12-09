@@ -111,7 +111,10 @@ def handle_api(
 
         if route == "/api/session" and method == "POST":
             return 200, service.session_action(
-                body.get("action", ""), body.get("id"), body.get("exposure_s")
+                body.get("action", ""),
+                body.get("id"),
+                body.get("exposure_s"),
+                body.get("zone"),
             )
 
         if route == "/api/images" and method == "GET":

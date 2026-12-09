@@ -59,6 +59,17 @@ class SessionState:
     started_at: str | None = None
     last_frame: dict | None = None
     directory: Path | None = None
+    # Mosaïque : zone définie par deux coins opposés, puis grille calculée.
+    zone: list[list[float]] | None = None
+    patch_cols: int = 1
+    patch_rows: int = 1
+    patch_total: int = 1
+    patch_index: int = 0
+    patch_frames: int = 0
+    frames_per_patch: int = 0
+    deadline_unix: float | None = None
+    deadline_reason: str | None = None
+    end_reason: str | None = None
 
 
 @dataclass
@@ -163,6 +174,10 @@ class TelescopeService:
 
         self._tracking = False
         self._dec_rate_msteps = 0
+        # Centre visé pour les corrections caméra : le centre du patch en
+        # mosaïque, la cible entière sinon (None = `selected`).
+        self.aim: tuple[float, float] | None = None
+        self._patches: list[dict] = []
         self._target_cache: dict[tuple[str, int], dict] = {}
         self._horizon_cache: dict[tuple[str, int], float | None] = {}
         self._pointing_stamp: Time | None = None
@@ -333,6 +348,12 @@ class TelescopeService:
                 ),
                 "last": self._solve_payload(),
             },
+            "mosaic": {
+                "overlap": self.config.mosaic.overlap,
+                "max_patches": self.config.mosaic.max_patches,
+                "fov_width_deg": round(self.config.optics.fov_width_deg, 6),
+                "fov_height_deg": round(self.config.optics.fov_height_deg, 6),
+            },
             "session": {
                 "active": self.session.active,
                 "paused": self.session.paused,
@@ -342,6 +363,16 @@ class TelescopeService:
                 "exposure_s": self.session.exposure_s,
                 "started_at": self.session.started_at,
                 "last_frame": self.session.last_frame,
+                "zone": self.session.zone,
+                "patch_cols": self.session.patch_cols,
+                "patch_rows": self.session.patch_rows,
+                "patch_total": self.session.patch_total,
+                "patch_index": self.session.patch_index,
+                "patch_frames": self.session.patch_frames,
+                "frames_per_patch": self.session.frames_per_patch,
+                "minutes_left": self._minutes_left(now),
+                "deadline_reason": self.session.deadline_reason,
+                "end_reason": self.session.end_reason,
             },
             "align": {
                 "active": self.align.active,
@@ -479,11 +510,78 @@ class TelescopeService:
             "reason": reason,
             "minutes_to_horizon": None if minutes is None else round(minutes, 1),
             "goto_allowed": bool(goto_allowed),
+            "width_arcmin": entry.width_arcmin,
+            "height_arcmin": entry.height_arcmin,
+            "plan": self._plan_preview(entry, coord, now),
         }
         if len(self._target_cache) > 64:
             self._target_cache.clear()
         self._target_cache[key] = payload
         return payload
+
+    def _target_zone(
+        self, entry: CatalogEntry, now: Time, coord=None
+    ) -> list[tuple[float, float]]:
+        """Rectangle qui englobe l'objet, centré sur lui.
+
+        La taille vient du catalogue (arcmin) ; une étoile de taille nulle
+        donne un seul champ. La largeur est divisée par cos(DEC) pour que le
+        rectangle garde sa taille réelle sur le ciel.
+        """
+        coord = coord or self.catalog.coord(entry, now, self.observer)
+        icrs = coord.icrs
+        ra = float(icrs.ra.deg)
+        dec = float(icrs.dec.deg)
+        half_w = min(30.0, max(0.0, (entry.width_arcmin or 0.0) / 120.0))
+        half_h = min(30.0, max(0.0, (entry.height_arcmin or 0.0) / 120.0))
+        cos_dec = max(0.2, math.cos(math.radians(dec)))
+        d_ra = half_w / cos_dec
+        return [
+            ((ra - d_ra) % 360.0, max(-89.0, dec - half_h)),
+            ((ra + d_ra) % 360.0, min(89.0, dec + half_h)),
+        ]
+
+    def _plan_preview(self, entry: CatalogEntry, coord, now: Time) -> dict | None:
+        """Champs et temps par champ, calculés avant le démarrage."""
+        try:
+            corners = self._target_zone(entry, now, coord)
+            patches, cols, rows = self._zone_patches(corners)
+        except ServiceError:
+            return None
+        budget_s, _ = self._session_budget(corners, now)
+        exposure = max(0.1, float(self.config.camera.exposure_s))
+        frames = self._frames_per_patch(budget_s, len(patches), exposure)
+        return {
+            "cols": cols,
+            "rows": rows,
+            "patches": len(patches),
+            "frames_per_patch": frames,
+            "seconds_per_patch": round(frames * exposure, 1),
+        }
+
+    def _frames_per_patch(
+        self, budget_s: float, count: int, exposure: float
+    ) -> int:
+        """Poses par champ : le temps disponible, partagé à parts égales.
+
+        Chaque passage sur la grille repointe tous les champs : le coût de
+        pointage est donc compté une fois par passage.
+        """
+        passes = max(1, self.config.mosaic.passes)
+        room_s = budget_s / count - passes * self.config.mosaic.overhead_s
+        return max(1, int(max(0.0, room_s) // exposure))
+
+    def _passes(self, frames: int) -> list[int]:
+        """Nombre de poses de chaque passage sur la grille.
+
+        Les poses d'un champ sont réparties en plusieurs passages alternés
+        plutôt qu'en un seul bloc : si la météo change en cours de session,
+        chaque champ reçoit la même part de bon et de mauvais ciel.
+        """
+        frames = max(1, frames)
+        passes = max(1, min(self.config.mosaic.passes, frames))
+        base, extra = divmod(frames, passes)
+        return [base + (1 if index < extra else 0) for index in range(passes)]
 
     def _minutes_to_horizon(
         self, object_id: str, ha_deg: float, dec_deg: float, now: Time
@@ -622,6 +720,10 @@ class TelescopeService:
             raise ServiceError("NOT_FOUND", f"Objet inconnu : {object_id}", 404)
         if self.busy:
             raise ServiceError("BUSY", "Une séquence est déjà en cours.", 409)
+        if self.session.active:
+            raise ServiceError(
+                "BUSY", "Arrêtez l'acquisition avant un nouveau pointage.", 409
+            )
         if not self.site_valid:
             raise ServiceError(
                 "NO_SITE", "Position géographique inconnue : envoyer la position du téléphone."
@@ -635,6 +737,7 @@ class TelescopeService:
 
         with self._lock:
             self.selected = entry
+            self.aim = None
         self._op_stop.clear()
         self._op_thread = threading.Thread(
             target=self._goto_task, args=(entry,), name="op-goto", daemon=True
@@ -678,7 +781,11 @@ class TelescopeService:
                 raise ServiceError(path.code or "LIMIT", path.message, 422)
         return coord, ha_true, dec_app, ha_mech, dec_mech
 
-    def _goto_task(self, entry: CatalogEntry) -> None:
+    def _goto_task(
+        self, entry: CatalogEntry, aim: tuple[float, float] | None = None
+    ) -> None:
+        """Pointe `entry`, ou le point fixe `aim` (centre d'un patch)."""
+        self.aim = aim
         self._set_state("GOTO", f"Pointage vers {entry.name}")
         try:
             self._check_link()
@@ -695,7 +802,11 @@ class TelescopeService:
 
             for attempt in range(1, max_iterations + 1):
                 now = self.now()
-                coord = self.catalog.coord(entry, now, self.observer)
+                coord = (
+                    astronomy.equatorial(*aim)
+                    if aim is not None
+                    else self.catalog.coord(entry, now, self.observer)
+                )
                 ra_app, dec_app = astronomy.apparent_radec(coord, now)
                 target_ha = astronomy.wrap180(
                     astronomy.sidereal_time_deg(now, self.observer) - ra_app
@@ -906,10 +1017,16 @@ class TelescopeService:
 
     def _measure_and_correct(self) -> None:
         solve = self._solve_at_current_pointing()
-        if solve is None or not solve.ok or self.selected is None:
+        if self.selected is None and self.aim is None:
+            return
+        if solve is None or not solve.ok:
             return
         now = self.now()
-        coord = self.catalog.coord(self.selected, now, self.observer)
+        coord = (
+            astronomy.equatorial(*self.aim)
+            if self.aim is not None
+            else self.catalog.coord(self.selected, now, self.observer)
+        )
         ra_app, dec_app = astronomy.apparent_radec(coord, now)
         error = _separation_arcsec(solve.ra, solve.dec, ra_app, dec_app)
         self.pointing = self._pointing_payload(
@@ -1108,18 +1225,27 @@ class TelescopeService:
     # session d'acquisition
     # ==================================================================
     def session_action(
-        self, action: str, object_id: str | None = None, exposure_s: float | None = None
+        self,
+        action: str,
+        object_id: str | None = None,
+        exposure_s: float | None = None,
+        zone: list | None = None,
     ) -> dict:
         action = (action or "").strip().lower()
         if action == "start":
-            self._session_start(object_id, exposure_s)
+            self._session_start(object_id, exposure_s, zone)
         elif action == "stop":
             self._stop_session()
         else:
             raise ServiceError("BAD_REQUEST", f"Action de session inconnue : {action}")
         return {"ok": True, "session": self.state()["session"]}
 
-    def _session_start(self, object_id: str | None, exposure_s: float | None) -> None:
+    def _session_start(
+        self,
+        object_id: str | None,
+        exposure_s: float | None,
+        zone: list | None = None,
+    ) -> None:
         entry = self.catalog.get(object_id) if object_id else self.selected
         if entry is None:
             raise ServiceError("BAD_REQUEST", "Sélectionner une cible avant la session.")
@@ -1131,6 +1257,29 @@ class TelescopeService:
         exposure = float(exposure_s or self.config.camera.exposure_s)
         if not (0.1 <= exposure <= 600.0):
             raise ServiceError("BAD_REQUEST", "Durée de pose hors limites (0,1 à 600 s).")
+
+        now = self.now()
+        corners = self._parse_zone(zone)
+        if corners is None:
+            # Zone automatique : le rectangle du catalogue qui englobe l'objet.
+            corners = self._target_zone(entry, now)
+
+        patches, cols, rows = self._zone_patches(corners)
+
+        # Le centre de la zone doit être observable : la session ne s'ouvre
+        # pas sur un objet déjà sous l'horizon ou dans la zone solaire. Les
+        # bords sont vérifiés champ par champ au moment du pointage.
+        ra_c, dec_c = _zone_centre(corners)
+        verdict = safety.check_target(
+            astronomy.equatorial(ra_c, dec_c), now, self.observer, self.config.safety
+        )
+        if not verdict.allowed:
+            raise ServiceError(
+                verdict.code or "UNAVAILABLE_TARGET", verdict.message, 422
+            )
+
+        budget_s, deadline_reason = self._session_budget(corners, now)
+        frames_per_patch = self._frames_per_patch(budget_s, len(patches), exposure)
 
         directory = (self.session.directory or Path("images")) / entry.id
         try:
@@ -1146,13 +1295,28 @@ class TelescopeService:
             self.session.exposure_s = exposure
             self.session.frames = 0
             self.session.directory = directory
-            self.session.started_at = astronomy.iso_utc(self.now())
+            self.session.started_at = astronomy.iso_utc(now)
+            self.session.zone = [
+                [round(corners[0][0], 4), round(corners[0][1], 4)],
+                [round(corners[1][0], 4), round(corners[1][1], 4)],
+            ]
+            self.session.patch_cols = cols
+            self.session.patch_rows = rows
+            self.session.patch_total = len(patches)
+            self.session.patch_index = 0
+            self.session.patch_frames = 0
+            self.session.frames_per_patch = frames_per_patch
+            self.session.deadline_unix = float(now.unix + budget_s)
+            self.session.deadline_reason = deadline_reason
+            self.session.end_reason = None
+            self._patches = patches
+            self.aim = None
             self.selected = entry
         if not self._tracking:
             self._start_tracking()
         self._session_stop.clear()
         self._session_thread = threading.Thread(
-            target=self._session_loop, name="acquisition", daemon=True
+            target=self._mosaic_loop, args=(entry,), name="acquisition", daemon=True
         )
         self._session_thread.start()
         self._set_state("SESSION", f"Acquisition sur {entry.name}")
@@ -1165,50 +1329,257 @@ class TelescopeService:
             self.session.active = False
             self.session.paused = False
             self.session.pause_reason = None
+            self.session.end_reason = "arrêt par l'utilisateur"
         self._set_state("TRACKING" if self._tracking else "IDLE", "Session arrêtée")
 
-    def _session_loop(self) -> None:
-        entry = self.catalog.get(self.session.target_id or "")
-        if entry is None:
-            return
-        solve_every = 3
-        while not self._session_stop.is_set():
-            if self.session.paused:
-                time.sleep(0.3)
-                continue
-            try:
-                frame = self._capture(self.session.exposure_s)
-                raw_path, meta_path = write_raw_frame(
-                    frame,
-                    self.session.directory or Path("images"),
-                    entry.id,
-                    self.session.frames + 1,
-                    {
-                        "lat": self.observer.lat_deg,
-                        "lon": self.observer.lon_deg,
-                        "height_m": self.observer.height_m,
-                    },
+    # -- planification de la mosaïque --------------------------------
+    def _parse_zone(self, zone: list | None) -> list[tuple[float, float]] | None:
+        """Deux coins opposés `[[AD, DEC], [AD, DEC]]`, en degrés ICRS."""
+        if zone is None:
+            return None
+        if not isinstance(zone, (list, tuple)) or len(zone) != 2:
+            raise ServiceError(
+                "BAD_REQUEST", "Zone invalide : deux coins [AD, DEC] attendus."
+            )
+        corners: list[tuple[float, float]] = []
+        for corner in zone:
+            if not isinstance(corner, (list, tuple)) or len(corner) != 2:
+                raise ServiceError(
+                    "BAD_REQUEST", "Zone invalide : chaque coin vaut [AD, DEC]."
                 )
-                self.session.frames += 1
-                self.session.last_frame = {
-                    "file": raw_path.name,
-                    "target": entry.id,
-                    "at": astronomy.iso_utc(self.now()),
-                    "exposure_s": self.session.exposure_s,
-                    "bytes": raw_path.stat().st_size,
-                    "meta": meta_path.name,
+            try:
+                ra = float(corner[0])
+                dec = float(corner[1])
+            except (TypeError, ValueError) as exc:
+                raise ServiceError(
+                    "BAD_REQUEST", "Zone invalide : coordonnées non numériques."
+                ) from exc
+            if not (math.isfinite(ra) and math.isfinite(dec)):
+                raise ServiceError("BAD_REQUEST", "Zone invalide : valeur non finie.")
+            if not 0.0 <= ra < 360.0:
+                raise ServiceError("BAD_REQUEST", "Ascension droite hors 0–360°.")
+            if not -89.0 <= dec <= 89.0:
+                raise ServiceError("BAD_REQUEST", "Déclinaison hors ±89°.")
+            corners.append((ra, dec))
+        return corners
+
+    def _zone_patches(
+        self, corners: list[tuple[float, float]]
+    ) -> tuple[list[dict], int, int]:
+        """Grille qui couvre la zone, sans choix manuel du découpage.
+
+        La zone est le rectangle aligné sur AD/DEC défini par ses deux coins
+        opposés. Le nombre de colonnes et de lignes découle du champ du
+        capteur et du recouvrement : le CM4 choisit seul le découpage.
+        """
+        ra1, dec1 = corners[0]
+        ra2, dec2 = corners[1]
+        ra0, dec0 = _zone_centre(corners)
+        cos_dec = max(0.2, math.cos(math.radians(dec0)))
+        width_arcsec = abs(astronomy.wrap180(ra2 - ra1)) * 3600.0 * cos_dec
+        height_arcsec = abs(dec2 - dec1) * 3600.0
+
+        factor = 1.0 - min(0.5, max(0.0, self.config.mosaic.overlap))
+        fov_x = self.config.optics.fov_width_deg * 3600.0
+        fov_y = self.config.optics.fov_height_deg * 3600.0
+        step_x = fov_x * factor
+        step_y = fov_y * factor
+        cols = 1 + math.ceil(max(0.0, width_arcsec - fov_x) / step_x - 1e-9)
+        rows = 1 + math.ceil(max(0.0, height_arcsec - fov_y) / step_y - 1e-9)
+        if cols * rows > self.config.mosaic.max_patches:
+            raise ServiceError(
+                "BAD_REQUEST",
+                f"Zone trop grande : {cols} × {rows} = {cols * rows} champs, "
+                f"{self.config.mosaic.max_patches} au plus : objet trop grand.",
+            )
+
+        patches: list[dict] = []
+        for row in range(rows):
+            # Sens alterné : le parcours revient sur ses pas et raccourcit
+            # les déplacements entre patchs voisins.
+            columns = range(cols) if row % 2 == 0 else range(cols - 1, -1, -1)
+            for col in columns:
+                x_arcsec = (col - (cols - 1) / 2.0) * step_x
+                y_arcsec = (row - (rows - 1) / 2.0) * step_y
+                patches.append(
+                    {
+                        "index": len(patches) + 1,
+                        "col": col + 1,
+                        "row": row + 1,
+                        "ra": (ra0 + x_arcsec / 3600.0 / cos_dec) % 360.0,
+                        "dec": max(-89.0, min(89.0, dec0 + y_arcsec / 3600.0)),
+                        "offset_arcsec": [round(x_arcsec, 1), round(y_arcsec, 1)],
+                    }
+                )
+        return patches, cols, rows
+
+    def _session_budget(
+        self, corners: list[tuple[float, float]], now: Time
+    ) -> tuple[float, str]:
+        """Secondes exploitables avant le coucher ou le lever du Soleil.
+
+        La limite la plus proche sur les deux coins et le centre gagne : dès
+        qu'un bord de la zone descend sous l'horizon, la session s'arrête.
+        La durée est ensuite partagée entre les champs.
+        """
+        lst = astronomy.sidereal_time_deg(now, self.observer)
+        points = [corners[0], corners[1], _zone_centre(corners)]
+        options: list[tuple[float, str]] = []
+        for ra, dec in points:
+            pos = astronomy.apparent(astronomy.equatorial(ra, dec), now)
+            horizon_min = astronomy.next_horizon_crossing_minutes(
+                astronomy.wrap180(lst - pos.ra),
+                pos.dec,
+                self.observer.lat_deg,
+                max(0.0, self.config.safety.min_altitude_deg),
+            )
+            if horizon_min is not None:
+                options.append((horizon_min * 60.0, "cible sous l'horizon"))
+        sunrise_min = astronomy.next_sunrise_minutes(
+            now, self.observer, self.config.mosaic.sun_stop_alt_deg
+        )
+        if sunrise_min is not None:
+            options.append((sunrise_min * 60.0, "Soleil levé"))
+        if not options:
+            # Objet circumpolaire et nuit polaire : aucune limite proche.
+            return 3600.0, "durée de repli (1 h)"
+        budget_s, reason = min(options, key=lambda item: item[0])
+        return max(1.0, budget_s), reason
+
+    def _minutes_left(self, now: Time) -> float | None:
+        if self.session.deadline_unix is None:
+            return None
+        return round(max(0.0, self.session.deadline_unix - float(now.unix)) / 60.0, 1)
+
+    def _deadline_reached(self) -> bool:
+        deadline = self.session.deadline_unix
+        return deadline is not None and float(self.now().unix) >= deadline
+
+    def _finish_session(self, reason: str) -> None:
+        with self._lock:
+            self.session.active = False
+            self.session.paused = False
+            self.session.pause_reason = None
+            self.session.end_reason = reason
+        self._set_state(
+            "TRACKING" if self._tracking else "IDLE",
+            f"Session terminée : {reason}",
+        )
+
+    # -- boucles d'acquisition ---------------------------------------
+    def _record_frame(
+        self,
+        entry: CatalogEntry,
+        label: str | None = None,
+        extra: dict | None = None,
+    ) -> None:
+        frame = self._capture(self.session.exposure_s)
+        raw_path, meta_path = write_raw_frame(
+            frame,
+            self.session.directory or Path("images"),
+            entry.id,
+            self.session.frames + 1,
+            {
+                "lat": self.observer.lat_deg,
+                "lon": self.observer.lon_deg,
+                "height_m": self.observer.height_m,
+            },
+            label=label,
+            extra=extra,
+        )
+        self.session.frames += 1
+        self.session.patch_frames += 1
+        self.session.last_frame = {
+            "file": raw_path.name,
+            "target": entry.id,
+            "at": astronomy.iso_utc(self.now()),
+            "exposure_s": self.session.exposure_s,
+            "bytes": raw_path.stat().st_size,
+            "meta": meta_path.name,
+            "patch": self.session.patch_index or None,
+        }
+
+    def _mosaic_loop(self, entry: CatalogEntry) -> None:
+        """Acquisition par passages alternés sur les champs.
+
+        Le temps restant avant le coucher ou le lever du Soleil a été divisé
+        au démarrage : chaque champ reçoit le même nombre de poses. Ce nombre
+        est réparti en plusieurs passages sur la grille, dans un ordre
+        alterné : une météo qui change en cours de session ne laisse pas de
+        cases plus claires que d'autres.
+        """
+        patches = list(self._patches)
+        total = len(patches)
+        if total == 0:
+            return
+        stop_reason: str | None = None
+
+        for count in self._passes(max(1, self.session.frames_per_patch)):
+            for patch in patches:
+                if self._session_stop.is_set():
+                    return
+                if self._deadline_reached():
+                    stop_reason = self.session.deadline_reason or "temps écoulé"
+                    break
+
+                index = int(patch["index"])
+                self.session.patch_index = index
+                self.session.patch_frames = 0
+                self.message = f"Mosaïque {index}/{total} : pointage"
+                extra = {
+                    "patch": {
+                        "index": index,
+                        "total": total,
+                        "row": patch["row"],
+                        "col": patch["col"],
+                        "cols": self.session.patch_cols,
+                        "rows": self.session.patch_rows,
+                        "offset_arcsec": patch["offset_arcsec"],
+                    }
                 }
-                if self.session.frames % solve_every == 0:
-                    self._measure_and_correct()
-            except ServiceError as exc:
-                self.session.paused = True
-                self.session.pause_reason = exc.code
-                self._add_error(exc.code, exc.message)
-            except Exception as exc:  # noqa: BLE001 - la boucle doit survivre
-                self.session.paused = True
-                self.session.pause_reason = "STORAGE"
-                self._add_error("STORAGE", f"Acquisition interrompue : {exc}")
-                time.sleep(0.5)
+
+                self._goto_task(entry, aim=(patch["ra"], patch["dec"]))
+                if self.state_name == "ERROR":
+                    self.session.paused = True
+                    self.session.pause_reason = "POINTING"
+                    return
+
+                while self.session.patch_frames < count:
+                    if self._session_stop.is_set():
+                        return
+                    if self.session.paused:
+                        time.sleep(0.3)
+                        continue
+                    if self._deadline_reached():
+                        stop_reason = self.session.deadline_reason or "temps écoulé"
+                        break
+                    try:
+                        self._record_frame(
+                            entry, label=f"{entry.id}_p{index}", extra=extra
+                        )
+                        if self.session.frames % 3 == 0:
+                            self._measure_and_correct()
+                        self.message = (
+                            f"Mosaïque {index}/{total} · "
+                            f"{self.session.patch_frames}/{count} images"
+                        )
+                    except ServiceError as exc:
+                        self.session.paused = True
+                        self.session.pause_reason = exc.code
+                        self._add_error(exc.code, exc.message)
+                    except Exception as exc:  # noqa: BLE001 - la boucle doit survivre
+                        self.session.paused = True
+                        self.session.pause_reason = "STORAGE"
+                        self._add_error("STORAGE", f"Acquisition interrompue : {exc}")
+                        time.sleep(0.5)
+                if stop_reason:
+                    break
+            if stop_reason:
+                break
+
+        if self._session_stop.is_set():
+            return
+        self._finish_session(stop_reason or "acquisition terminée")
 
     def list_frames(self, limit: int = 20) -> list[dict]:
         base = self.session.directory
@@ -1297,6 +1668,14 @@ class TelescopeService:
 
 
 # ----------------------------------------------------------------------
+def _zone_centre(corners: list[tuple[float, float]]) -> tuple[float, float]:
+    """Centre du rectangle défini par deux coins opposés (AD, DEC)."""
+    ra1, dec1 = corners[0]
+    ra2, dec2 = corners[1]
+    ra = (ra1 + astronomy.wrap180(ra2 - ra1) / 2.0) % 360.0
+    return ra, (dec1 + dec2) / 2.0
+
+
 def _separation_arcsec(ra1: float, dec1: float, ra2: float, dec2: float) -> float:
     from .platesolve import great_circle_arcsec
 

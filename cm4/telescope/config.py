@@ -93,6 +93,17 @@ class SafetyConfig:
 
 
 @dataclass(slots=True)
+class MosaicConfig:
+    """Découpage des grands objets en plusieurs champs (mosaïque)."""
+
+    overlap: float = 0.2          # recouvrement entre patchs (fraction du champ)
+    max_patches: int = 1024       # garde-fou (grands objets : ~780 champs)
+    overhead_s: float = 8.0       # pointage + stabilisation estimés par passage
+    passes: int = 4               # passages alternés sur la grille (météo)
+    sun_stop_alt_deg: float = 0.0  # fin de session quand le Soleil atteint cette altitude
+
+
+@dataclass(slots=True)
 class LinkConfig:
     motor_port: str = "/dev/ttyAMA2"
     motor_baud: int = 115200
@@ -120,6 +131,7 @@ class Config:
     safety: SafetyConfig = field(default_factory=SafetyConfig)
     links: LinkConfig = field(default_factory=LinkConfig)
     storage: StorageConfig = field(default_factory=StorageConfig)
+    mosaic: MosaicConfig = field(default_factory=MosaicConfig)
     catalog_path: str = ""
 
     # ------------------------------------------------------------------

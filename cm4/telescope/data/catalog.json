@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "source": "OpenNGC (CC-BY-SA-4.0) + étoiles d'alignement + corps du système solaire",
  "epoch": "J2000.0",
  "categories": [
@@ -42,7 +42,9 @@
    "category": "star",
    "magnitude": 3.08,
    "ra": 19.51203,
-   "dec": 27.95968
+   "dec": 27.95968,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Aldebaran",
@@ -56,7 +58,9 @@
    "category": "star",
    "magnitude": 0.85,
    "ra": 4.59868,
-   "dec": 16.5093
+   "dec": 16.5093,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Algol",
@@ -70,7 +74,9 @@
    "category": "star",
    "magnitude": 2.12,
    "ra": 3.13615,
-   "dec": 40.95565
+   "dec": 40.95565,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Alioth",
@@ -84,7 +90,9 @@
    "category": "star",
    "magnitude": 1.77,
    "ra": 12.90049,
-   "dec": 55.95982
+   "dec": 55.95982,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Alkaid",
@@ -98,7 +106,9 @@
    "category": "star",
    "magnitude": 1.86,
    "ra": 13.79234,
-   "dec": 49.3133
+   "dec": 49.3133,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Alnair",
@@ -112,7 +122,9 @@
    "category": "star",
    "magnitude": 1.74,
    "ra": 22.13722,
-   "dec": -46.96097
+   "dec": -46.96097,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Alphard",
@@ -126,7 +138,9 @@
    "category": "star",
    "magnitude": 2.0,
    "ra": 9.45979,
-   "dec": -8.6586
+   "dec": -8.6586,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Alpheratz",
@@ -140,7 +154,9 @@
    "category": "star",
    "magnitude": 2.06,
    "ra": 0.13979,
-   "dec": 29.09043
+   "dec": 29.09043,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Altair",
@@ -154,7 +170,9 @@
    "category": "star",
    "magnitude": 0.77,
    "ra": 19.84639,
-   "dec": 8.86832
+   "dec": 8.86832,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Antares",
@@ -168,7 +186,9 @@
    "category": "star",
    "magnitude": 1.06,
    "ra": 16.49013,
-   "dec": -26.432
+   "dec": -26.432,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Arcturus",
@@ -182,7 +202,9 @@
    "category": "star",
    "magnitude": -0.05,
    "ra": 14.26103,
-   "dec": 19.18241
+   "dec": 19.18241,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Betelgeuse",
@@ -196,7 +218,9 @@
    "category": "star",
    "magnitude": 0.5,
    "ra": 5.91953,
-   "dec": 7.40706
+   "dec": 7.40706,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Capella",
@@ -210,7 +234,9 @@
    "category": "star",
    "magnitude": 0.08,
    "ra": 5.27816,
-   "dec": 45.99799
+   "dec": 45.99799,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Deneb",
@@ -224,7 +250,9 @@
    "category": "star",
    "magnitude": 1.25,
    "ra": 20.69053,
-   "dec": 45.28034
+   "dec": 45.28034,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Diphda",
@@ -238,7 +266,9 @@
    "category": "star",
    "magnitude": 2.04,
    "ra": 0.72649,
-   "dec": -17.98661
+   "dec": -17.98661,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Dubhe",
@@ -252,7 +282,9 @@
    "category": "star",
    "magnitude": 1.79,
    "ra": 11.06213,
-   "dec": 61.75084
+   "dec": 61.75084,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Enif",
@@ -266,7 +298,9 @@
    "category": "star",
    "magnitude": 2.39,
    "ra": 21.73643,
-   "dec": 9.87501
+   "dec": 9.87501,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Fomalhaut",
@@ -280,7 +314,9 @@
    "category": "star",
    "magnitude": 1.16,
    "ra": 22.96084,
-   "dec": -29.62224
+   "dec": -29.62224,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Hamal",
@@ -294,7 +330,9 @@
    "category": "star",
    "magnitude": 2.0,
    "ra": 2.11956,
-   "dec": 23.46242
+   "dec": 23.46242,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "IC0104",
@@ -307,7 +345,9 @@
    "category": "ngc",
    "magnitude": 8.79,
    "ra": 21.14,
-   "dec": -1.45672
+   "dec": -1.45672,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "IC0444",
@@ -321,7 +361,9 @@
    "category": "ngc",
    "magnitude": 7.03,
    "ra": 94.64167,
-   "dec": 23.31333
+   "dec": 23.31333,
+   "width_arcmin": 8.0,
+   "height_arcmin": 4.0
   },
   {
    "id": "IC0447",
@@ -335,7 +377,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 97.75133,
-   "dec": 9.89744
+   "dec": 9.89744,
+   "width_arcmin": 25.0,
+   "height_arcmin": 20.0
   },
   {
    "id": "IC1284",
@@ -348,7 +392,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 274.41512,
-   "dec": -19.67203
+   "dec": -19.67203,
+   "width_arcmin": 16.98,
+   "height_arcmin": 15.14
   },
   {
    "id": "IC1287",
@@ -365,7 +411,9 @@
    "category": "ngc",
    "magnitude": 6.1,
    "ra": 277.85704,
-   "dec": -10.79581
+   "dec": -10.79581,
+   "width_arcmin": 20.0,
+   "height_arcmin": 10.0
   },
   {
    "id": "IC1318",
@@ -381,7 +429,9 @@
    "category": "ngc",
    "magnitude": 2.23,
    "ra": 305.55704,
-   "dec": 40.25669
+   "dec": 40.25669,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "IC1369",
@@ -395,7 +445,9 @@
    "category": "ngc",
    "magnitude": 8.8,
    "ra": 318.03767,
-   "dec": 47.7685
+   "dec": 47.7685,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "IC1434",
@@ -409,7 +461,9 @@
    "category": "ngc",
    "magnitude": 9.0,
    "ra": 332.67567,
-   "dec": 52.85008
+   "dec": 52.85008,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "IC1805",
@@ -424,7 +478,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 38.17296,
-   "dec": 61.45689
+   "dec": 61.45689,
+   "width_arcmin": 60.0,
+   "height_arcmin": 60.0
   },
   {
    "id": "IC1848",
@@ -439,7 +495,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 42.79413,
-   "dec": 60.40247
+   "dec": 60.40247,
+   "width_arcmin": 40.0,
+   "height_arcmin": 10.0
   },
   {
    "id": "IC1851",
@@ -457,7 +515,9 @@
    "category": "ngc",
    "magnitude": 6.44,
    "ra": 42.94133,
-   "dec": 58.31431
+   "dec": 58.31431,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "IC2157",
@@ -471,7 +531,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 91.19825,
-   "dec": 24.07103
+   "dec": 24.07103,
+   "width_arcmin": 2.7,
+   "height_arcmin": 2.7
   },
   {
    "id": "IC3123",
@@ -489,7 +551,9 @@
    "category": "ngc",
    "magnitude": 7.26,
    "ra": 184.61496,
-   "dec": 8.06492
+   "dec": 8.06492,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "IC4592",
@@ -503,7 +567,9 @@
    "category": "ngc",
    "magnitude": 3.9,
    "ra": 242.99446,
-   "dec": -19.45467
+   "dec": -19.45467,
+   "width_arcmin": 60.0,
+   "height_arcmin": 40.0
   },
   {
    "id": "IC4604",
@@ -517,7 +583,9 @@
    "category": "ngc",
    "magnitude": 5.1,
    "ra": 246.37988,
-   "dec": -23.43658
+   "dec": -23.43658,
+   "width_arcmin": 60.0,
+   "height_arcmin": 25.0
   },
   {
    "id": "IC4605",
@@ -533,7 +601,9 @@
    "category": "ngc",
    "magnitude": 4.7,
    "ra": 247.552,
-   "dec": -25.11517
+   "dec": -25.11517,
+   "width_arcmin": 30.0,
+   "height_arcmin": 15.0
   },
   {
    "id": "IC4665",
@@ -547,7 +617,9 @@
    "category": "ngc",
    "magnitude": 4.2,
    "ra": 266.61325,
-   "dec": 5.64872
+   "dec": 5.64872,
+   "width_arcmin": 24.6,
+   "height_arcmin": 24.6
   },
   {
    "id": "IC4703",
@@ -560,7 +632,9 @@
    "category": "ngc",
    "magnitude": 6.0,
    "ra": 274.73425,
-   "dec": -13.84539
+   "dec": -13.84539,
+   "width_arcmin": 5.05,
+   "height_arcmin": 5.05
   },
   {
    "id": "IC4756",
@@ -574,7 +648,9 @@
    "category": "ngc",
    "magnitude": 4.6,
    "ra": 279.71462,
-   "dec": 5.46217
+   "dec": 5.46217,
+   "width_arcmin": 24.0,
+   "height_arcmin": 24.0
   },
   {
    "id": "IC4996",
@@ -588,7 +664,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 304.13862,
-   "dec": 37.55528
+   "dec": 37.55528,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "IC5070",
@@ -602,7 +680,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 312.753,
-   "dec": 44.4015
+   "dec": 44.4015,
+   "width_arcmin": 60.0,
+   "height_arcmin": 50.0
   },
   {
    "id": "IC5146",
@@ -618,7 +698,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 328.36983,
-   "dec": 47.26692
+   "dec": 47.26692,
+   "width_arcmin": 10.0,
+   "height_arcmin": 10.0
   },
   {
    "id": "JUPITER",
@@ -633,7 +715,9 @@
    "magnitude": -2.0,
    "ra": null,
    "dec": null,
-   "body": "jupiter"
+   "body": "jupiter",
+   "width_arcmin": 0.67,
+   "height_arcmin": 0.63
   },
   {
    "id": "Kochab",
@@ -647,7 +731,9 @@
    "category": "star",
    "magnitude": 2.08,
    "ra": 14.84509,
-   "dec": 74.1555
+   "dec": 74.1555,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "M001",
@@ -662,7 +748,9 @@
    "category": "messier",
    "magnitude": 8.4,
    "ra": 83.63321,
-   "dec": 22.01447
+   "dec": 22.01447,
+   "width_arcmin": 8.0,
+   "height_arcmin": 4.0
   },
   {
    "id": "M002",
@@ -676,7 +764,9 @@
    "category": "messier",
    "magnitude": 6.25,
    "ra": 323.36254,
-   "dec": -0.82331
+   "dec": -0.82331,
+   "width_arcmin": 8.4,
+   "height_arcmin": 8.4
   },
   {
    "id": "M003",
@@ -690,7 +780,9 @@
    "category": "messier",
    "magnitude": 6.39,
    "ra": 205.54679,
-   "dec": 28.37544
+   "dec": 28.37544,
+   "width_arcmin": 16.2,
+   "height_arcmin": 16.2
   },
   {
    "id": "M004",
@@ -704,7 +796,9 @@
    "category": "messier",
    "magnitude": 5.4,
    "ra": 245.8975,
-   "dec": -26.52553
+   "dec": -26.52553,
+   "width_arcmin": 28.2,
+   "height_arcmin": 28.2
   },
   {
    "id": "M005",
@@ -718,7 +812,9 @@
    "category": "messier",
    "magnitude": 5.95,
    "ra": 229.64063,
-   "dec": 2.08269
+   "dec": 2.08269,
+   "width_arcmin": 15.0,
+   "height_arcmin": 15.0
   },
   {
    "id": "M006",
@@ -732,7 +828,9 @@
    "category": "messier",
    "magnitude": 4.2,
    "ra": 265.08646,
-   "dec": -32.25417
+   "dec": -32.25417,
+   "width_arcmin": 15.6,
+   "height_arcmin": 15.6
   },
   {
    "id": "M007",
@@ -746,7 +844,9 @@
    "category": "messier",
    "magnitude": 3.3,
    "ra": 268.46325,
-   "dec": -34.79283
+   "dec": -34.79283,
+   "width_arcmin": 22.2,
+   "height_arcmin": 22.2
   },
   {
    "id": "M008",
@@ -760,7 +860,9 @@
    "category": "messier",
    "magnitude": 5.8,
    "ra": 270.92196,
-   "dec": -24.38017
+   "dec": -24.38017,
+   "width_arcmin": 45.0,
+   "height_arcmin": 30.0
   },
   {
    "id": "M009",
@@ -774,7 +876,9 @@
    "category": "messier",
    "magnitude": 8.42,
    "ra": 259.79908,
-   "dec": -18.51625
+   "dec": -18.51625,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "M010",
@@ -788,7 +892,9 @@
    "category": "messier",
    "magnitude": 4.98,
    "ra": 254.28746,
-   "dec": -4.09933
+   "dec": -4.09933,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "M011",
@@ -802,7 +908,9 @@
    "category": "messier",
    "magnitude": 5.8,
    "ra": 282.77496,
-   "dec": -6.27003
+   "dec": -6.27003,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "M012",
@@ -816,7 +924,9 @@
    "category": "messier",
    "magnitude": 6.07,
    "ra": 251.8105,
-   "dec": -1.94783
+   "dec": -1.94783,
+   "width_arcmin": 11.1,
+   "height_arcmin": 11.1
   },
   {
    "id": "M013",
@@ -831,7 +941,9 @@
    "category": "messier",
    "magnitude": 5.8,
    "ra": 250.42346,
-   "dec": 36.46131
+   "dec": 36.46131,
+   "width_arcmin": 16.5,
+   "height_arcmin": 16.5
   },
   {
    "id": "M014",
@@ -845,7 +957,9 @@
    "category": "messier",
    "magnitude": 5.73,
    "ra": 264.40067,
-   "dec": -3.24592
+   "dec": -3.24592,
+   "width_arcmin": 9.9,
+   "height_arcmin": 9.9
   },
   {
    "id": "M015",
@@ -861,7 +975,9 @@
    "category": "messier",
    "magnitude": 6.3,
    "ra": 322.49325,
-   "dec": 12.16683
+   "dec": 12.16683,
+   "width_arcmin": 11.1,
+   "height_arcmin": 11.1
   },
   {
    "id": "M016",
@@ -876,7 +992,9 @@
    "category": "messier",
    "magnitude": 6.0,
    "ra": 274.70071,
-   "dec": -13.80722
+   "dec": -13.80722,
+   "width_arcmin": 120.0,
+   "height_arcmin": 25.0
   },
   {
    "id": "M017",
@@ -891,7 +1009,9 @@
    "category": "messier",
    "magnitude": 7.0,
    "ra": 275.19629,
-   "dec": -16.17153
+   "dec": -16.17153,
+   "width_arcmin": 12.6,
+   "height_arcmin": 12.6
   },
   {
    "id": "M018",
@@ -905,7 +1025,9 @@
    "category": "messier",
    "magnitude": 6.9,
    "ra": 274.99371,
-   "dec": -17.10197
+   "dec": -17.10197,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "M019",
@@ -919,7 +1041,9 @@
    "category": "messier",
    "magnitude": 5.57,
    "ra": 255.657,
-   "dec": -26.26794
+   "dec": -26.26794,
+   "width_arcmin": 7.5,
+   "height_arcmin": 7.5
   },
   {
    "id": "M020",
@@ -934,7 +1058,9 @@
    "category": "messier",
    "magnitude": 8.5,
    "ra": 270.67546,
-   "dec": -22.97189
+   "dec": -22.97189,
+   "width_arcmin": 28.0,
+   "height_arcmin": 28.0
   },
   {
    "id": "M021",
@@ -948,7 +1074,9 @@
    "category": "messier",
    "magnitude": 5.9,
    "ra": 271.05604,
-   "dec": -22.49006
+   "dec": -22.49006,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "M022",
@@ -962,7 +1090,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 279.10083,
-   "dec": -23.90342
+   "dec": -23.90342,
+   "width_arcmin": 12.6,
+   "height_arcmin": 12.6
   },
   {
    "id": "M023",
@@ -976,7 +1106,9 @@
    "category": "messier",
    "magnitude": 5.5,
    "ra": 269.26988,
-   "dec": -18.98533
+   "dec": -18.98533,
+   "width_arcmin": 16.8,
+   "height_arcmin": 16.8
   },
   {
    "id": "M024",
@@ -989,7 +1121,9 @@
    "category": "messier",
    "magnitude": 4.5,
    "ra": 274.23383,
-   "dec": -18.51456
+   "dec": -18.51456,
+   "width_arcmin": 120.0,
+   "height_arcmin": 60.0
   },
   {
    "id": "M025",
@@ -1003,7 +1137,9 @@
    "category": "messier",
    "magnitude": 4.6,
    "ra": 277.94488,
-   "dec": -19.11494
+   "dec": -19.11494,
+   "width_arcmin": 14.1,
+   "height_arcmin": 14.1
   },
   {
    "id": "M026",
@@ -1017,7 +1153,9 @@
    "category": "messier",
    "magnitude": 8.87,
    "ra": 281.32775,
-   "dec": -9.38361
+   "dec": -9.38361,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "M027",
@@ -1032,7 +1170,9 @@
    "category": "messier",
    "magnitude": 7.4,
    "ra": 299.90158,
-   "dec": 22.72103
+   "dec": 22.72103,
+   "width_arcmin": 6.7,
+   "height_arcmin": 6.7
   },
   {
    "id": "M028",
@@ -1046,7 +1186,9 @@
    "category": "messier",
    "magnitude": 6.9,
    "ra": 276.13704,
-   "dec": -24.86983
+   "dec": -24.86983,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "M029",
@@ -1060,7 +1202,9 @@
    "category": "messier",
    "magnitude": 6.6,
    "ra": 305.99071,
-   "dec": 38.50767
+   "dec": 38.50767,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "M030",
@@ -1074,7 +1218,9 @@
    "category": "messier",
    "magnitude": 7.1,
    "ra": 325.09175,
-   "dec": -23.17908
+   "dec": -23.17908,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "M031",
@@ -1092,7 +1238,9 @@
    "category": "messier",
    "magnitude": 3.44,
    "ra": 10.68479,
-   "dec": 41.26906
+   "dec": 41.26906,
+   "width_arcmin": 177.83,
+   "height_arcmin": 69.66
   },
   {
    "id": "M032",
@@ -1110,7 +1258,9 @@
    "category": "messier",
    "magnitude": 8.13,
    "ra": 10.67429,
-   "dec": 40.86528
+   "dec": 40.86528,
+   "width_arcmin": 7.74,
+   "height_arcmin": 4.86
   },
   {
    "id": "M033",
@@ -1128,7 +1278,9 @@
    "category": "messier",
    "magnitude": 5.79,
    "ra": 23.46204,
-   "dec": 30.66022
+   "dec": 30.66022,
+   "width_arcmin": 62.09,
+   "height_arcmin": 36.73
   },
   {
    "id": "M034",
@@ -1142,7 +1294,9 @@
    "category": "messier",
    "magnitude": 5.2,
    "ra": 40.53083,
-   "dec": 42.74614
+   "dec": 42.74614,
+   "width_arcmin": 22.5,
+   "height_arcmin": 22.5
   },
   {
    "id": "M035",
@@ -1156,7 +1310,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 92.27108,
-   "dec": 24.33864
+   "dec": 24.33864,
+   "width_arcmin": 24.0,
+   "height_arcmin": 24.0
   },
   {
    "id": "M036",
@@ -1170,7 +1326,9 @@
    "category": "messier",
    "magnitude": 6.0,
    "ra": 84.07392,
-   "dec": 34.14075
+   "dec": 34.14075,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "M037",
@@ -1184,7 +1342,9 @@
    "category": "messier",
    "magnitude": 5.6,
    "ra": 88.07646,
-   "dec": 32.553
+   "dec": 32.553,
+   "width_arcmin": 11.4,
+   "height_arcmin": 11.4
   },
   {
    "id": "M038",
@@ -1198,7 +1358,9 @@
    "category": "messier",
    "magnitude": 6.4,
    "ra": 82.17704,
-   "dec": 35.85492
+   "dec": 35.85492,
+   "width_arcmin": 9.6,
+   "height_arcmin": 9.6
   },
   {
    "id": "M039",
@@ -1212,7 +1374,9 @@
    "category": "messier",
    "magnitude": 4.6,
    "ra": 322.95133,
-   "dec": 48.43817
+   "dec": 48.43817,
+   "width_arcmin": 19.5,
+   "height_arcmin": 19.5
   },
   {
    "id": "M040",
@@ -1225,7 +1389,9 @@
    "category": "messier",
    "magnitude": 8.4,
    "ra": 185.5383,
-   "dec": 58.0833
+   "dec": 58.0833,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "M041",
@@ -1239,7 +1405,9 @@
    "category": "messier",
    "magnitude": 4.5,
    "ra": 101.49975,
-   "dec": -20.75422
+   "dec": -20.75422,
+   "width_arcmin": 12.0,
+   "height_arcmin": 12.0
   },
   {
    "id": "M042",
@@ -1254,7 +1422,9 @@
    "category": "messier",
    "magnitude": 4.0,
    "ra": 83.81867,
-   "dec": -5.38967
+   "dec": -5.38967,
+   "width_arcmin": 90.0,
+   "height_arcmin": 60.0
   },
   {
    "id": "M043",
@@ -1268,7 +1438,9 @@
    "category": "messier",
    "magnitude": 9.0,
    "ra": 83.88075,
-   "dec": -5.26747
+   "dec": -5.26747,
+   "width_arcmin": 20.0,
+   "height_arcmin": 15.0
   },
   {
    "id": "M044",
@@ -1282,7 +1454,9 @@
    "category": "messier",
    "magnitude": 3.1,
    "ra": 130.0925,
-   "dec": 19.67206
+   "dec": 19.67206,
+   "width_arcmin": 108.6,
+   "height_arcmin": 108.6
   },
   {
    "id": "M045",
@@ -1296,7 +1470,9 @@
    "category": "messier",
    "magnitude": 1.6,
    "ra": 56.75,
-   "dec": 24.1167
+   "dec": 24.1167,
+   "width_arcmin": 110.0,
+   "height_arcmin": 110.0
   },
   {
    "id": "M046",
@@ -1310,7 +1486,9 @@
    "category": "messier",
    "magnitude": 6.1,
    "ra": 115.44508,
-   "dec": -14.81
+   "dec": -14.81,
+   "width_arcmin": 21.0,
+   "height_arcmin": 21.0
   },
   {
    "id": "M047",
@@ -1324,7 +1502,9 @@
    "category": "messier",
    "magnitude": 4.4,
    "ra": 114.14592,
-   "dec": -14.48261
+   "dec": -14.48261,
+   "width_arcmin": 19.8,
+   "height_arcmin": 19.8
   },
   {
    "id": "M048",
@@ -1338,7 +1518,9 @@
    "category": "messier",
    "magnitude": 5.8,
    "ra": 123.42992,
-   "dec": -5.75044
+   "dec": -5.75044,
+   "width_arcmin": 28.2,
+   "height_arcmin": 28.2
   },
   {
    "id": "M049",
@@ -1356,7 +1538,9 @@
    "category": "messier",
    "magnitude": 8.28,
    "ra": 187.44483,
-   "dec": 8.00047
+   "dec": 8.00047,
+   "width_arcmin": 10.21,
+   "height_arcmin": 8.38
   },
   {
    "id": "M050",
@@ -1370,7 +1554,9 @@
    "category": "messier",
    "magnitude": 5.9,
    "ra": 105.66863,
-   "dec": -8.36403
+   "dec": -8.36403,
+   "width_arcmin": 14.1,
+   "height_arcmin": 14.1
   },
   {
    "id": "M051",
@@ -1388,7 +1574,9 @@
    "category": "messier",
    "magnitude": 8.36,
    "ra": 202.46962,
-   "dec": 47.19517
+   "dec": 47.19517,
+   "width_arcmin": 13.71,
+   "height_arcmin": 11.67
   },
   {
    "id": "M052",
@@ -1402,7 +1590,9 @@
    "category": "messier",
    "magnitude": 6.9,
    "ra": 351.20167,
-   "dec": 61.59317
+   "dec": 61.59317,
+   "width_arcmin": 9.9,
+   "height_arcmin": 9.9
   },
   {
    "id": "M053",
@@ -1416,7 +1606,9 @@
    "category": "messier",
    "magnitude": 7.79,
    "ra": 198.23012,
-   "dec": 18.16911
+   "dec": 18.16911,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "M054",
@@ -1430,7 +1622,9 @@
    "category": "messier",
    "magnitude": 7.7,
    "ra": 283.76363,
-   "dec": -30.4785
+   "dec": -30.4785,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "M055",
@@ -1444,7 +1638,9 @@
    "category": "messier",
    "magnitude": 6.49,
    "ra": 294.9975,
-   "dec": -30.96208
+   "dec": -30.96208,
+   "width_arcmin": 12.0,
+   "height_arcmin": 12.0
   },
   {
    "id": "M056",
@@ -1458,7 +1654,9 @@
    "category": "messier",
    "magnitude": 8.4,
    "ra": 289.14796,
-   "dec": 30.1845
+   "dec": 30.1845,
+   "width_arcmin": 5.8,
+   "height_arcmin": 5.8
   },
   {
    "id": "M057",
@@ -1473,7 +1671,9 @@
    "category": "messier",
    "magnitude": 8.8,
    "ra": 283.39587,
-   "dec": 33.02858
+   "dec": 33.02858,
+   "width_arcmin": 1.27,
+   "height_arcmin": 1.27
   },
   {
    "id": "M058",
@@ -1491,7 +1691,9 @@
    "category": "messier",
    "magnitude": 10.3,
    "ra": 189.43133,
-   "dec": 11.81819
+   "dec": 11.81819,
+   "width_arcmin": 5.01,
+   "height_arcmin": 3.84
   },
   {
    "id": "M059",
@@ -1509,7 +1711,9 @@
    "category": "messier",
    "magnitude": 9.56,
    "ra": 190.50933,
-   "dec": 11.64703
+   "dec": 11.64703,
+   "width_arcmin": 4.55,
+   "height_arcmin": 3.21
   },
   {
    "id": "M060",
@@ -1527,7 +1731,9 @@
    "category": "messier",
    "magnitude": 8.79,
    "ra": 190.91658,
-   "dec": 11.55269
+   "dec": 11.55269,
+   "width_arcmin": 6.78,
+   "height_arcmin": 5.45
   },
   {
    "id": "M061",
@@ -1545,7 +1751,9 @@
    "category": "messier",
    "magnitude": 10.25,
    "ra": 185.47875,
-   "dec": 4.47364
+   "dec": 4.47364,
+   "width_arcmin": 6.89,
+   "height_arcmin": 6.56
   },
   {
    "id": "M062",
@@ -1559,7 +1767,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 255.3025,
-   "dec": -30.11236
+   "dec": -30.11236,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "M063",
@@ -1577,7 +1787,9 @@
    "category": "messier",
    "magnitude": 8.61,
    "ra": 198.95554,
-   "dec": 42.02928
+   "dec": 42.02928,
+   "width_arcmin": 11.83,
+   "height_arcmin": 7.16
   },
   {
    "id": "M064",
@@ -1595,7 +1807,9 @@
    "category": "messier",
    "magnitude": 8.52,
    "ra": 194.18183,
-   "dec": 21.68297
+   "dec": 21.68297,
+   "width_arcmin": 10.52,
+   "height_arcmin": 5.33
   },
   {
    "id": "M065",
@@ -1613,7 +1827,9 @@
    "category": "messier",
    "magnitude": 9.32,
    "ra": 169.733,
-   "dec": 13.09236
+   "dec": 13.09236,
+   "width_arcmin": 7.64,
+   "height_arcmin": 1.97
   },
   {
    "id": "M066",
@@ -1631,7 +1847,9 @@
    "category": "messier",
    "magnitude": 8.92,
    "ra": 170.06233,
-   "dec": 12.99153
+   "dec": 12.99153,
+   "width_arcmin": 10.28,
+   "height_arcmin": 4.61
   },
   {
    "id": "M067",
@@ -1645,7 +1863,9 @@
    "category": "messier",
    "magnitude": 6.9,
    "ra": 132.83388,
-   "dec": 11.81194
+   "dec": 11.81194,
+   "width_arcmin": 33.0,
+   "height_arcmin": 33.0
   },
   {
    "id": "M068",
@@ -1659,7 +1879,9 @@
    "category": "messier",
    "magnitude": 7.96,
    "ra": 189.86671,
-   "dec": -26.74303
+   "dec": -26.74303,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "M069",
@@ -1673,7 +1895,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 277.84679,
-   "dec": -32.34797
+   "dec": -32.34797,
+   "width_arcmin": 5.7,
+   "height_arcmin": 5.7
   },
   {
    "id": "M070",
@@ -1687,7 +1911,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 280.80267,
-   "dec": -32.29189
+   "dec": -32.29189,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "M071",
@@ -1701,7 +1927,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 298.44212,
-   "dec": 18.77839
+   "dec": 18.77839,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "M072",
@@ -1715,7 +1943,9 @@
    "category": "messier",
    "magnitude": 8.96,
    "ra": 313.36629,
-   "dec": -12.53706
+   "dec": -12.53706,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "M073",
@@ -1728,7 +1958,9 @@
    "category": "messier",
    "magnitude": 8.9,
    "ra": 314.73321,
-   "dec": -12.6355
+   "dec": -12.6355,
+   "width_arcmin": 1.5,
+   "height_arcmin": 1.5
   },
   {
    "id": "M074",
@@ -1746,7 +1978,9 @@
    "category": "messier",
    "magnitude": 9.31,
    "ra": 24.17396,
-   "dec": 15.78367
+   "dec": 15.78367,
+   "width_arcmin": 9.89,
+   "height_arcmin": 9.33
   },
   {
    "id": "M075",
@@ -1761,7 +1995,9 @@
    "category": "messier",
    "magnitude": 8.26,
    "ra": 301.52017,
-   "dec": -21.92222
+   "dec": -21.92222,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "M076",
@@ -1777,7 +2013,9 @@
    "category": "messier",
    "magnitude": 10.1,
    "ra": 25.58204,
-   "dec": 51.57547
+   "dec": 51.57547,
+   "width_arcmin": 1.12,
+   "height_arcmin": 1.12
   },
   {
    "id": "M077",
@@ -1795,7 +2033,9 @@
    "category": "messier",
    "magnitude": 9.29,
    "ra": 40.66963,
-   "dec": -0.01328
+   "dec": -0.01328,
+   "width_arcmin": 6.11,
+   "height_arcmin": 5.61
   },
   {
    "id": "M078",
@@ -1809,7 +2049,9 @@
    "category": "messier",
    "magnitude": 8.0,
    "ra": 86.69092,
-   "dec": 0.07931
+   "dec": 0.07931,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "M079",
@@ -1823,7 +2065,9 @@
    "category": "messier",
    "magnitude": 8.16,
    "ra": 81.04413,
-   "dec": -24.52422
+   "dec": -24.52422,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "M080",
@@ -1837,7 +2081,9 @@
    "category": "messier",
    "magnitude": 7.3,
    "ra": 244.26046,
-   "dec": -22.97511
+   "dec": -22.97511,
+   "width_arcmin": 5.7,
+   "height_arcmin": 5.7
   },
   {
    "id": "M081",
@@ -1855,7 +2101,9 @@
    "category": "messier",
    "magnitude": 6.92,
    "ra": 148.88821,
-   "dec": 69.06531
+   "dec": 69.06531,
+   "width_arcmin": 21.63,
+   "height_arcmin": 11.25
   },
   {
    "id": "M082",
@@ -1873,7 +2121,9 @@
    "category": "messier",
    "magnitude": 8.3,
    "ra": 148.96971,
-   "dec": 69.67939
+   "dec": 69.67939,
+   "width_arcmin": 10.99,
+   "height_arcmin": 5.11
   },
   {
    "id": "M083",
@@ -1891,7 +2141,9 @@
    "category": "messier",
    "magnitude": 7.21,
    "ra": 204.25396,
-   "dec": -29.86542
+   "dec": -29.86542,
+   "width_arcmin": 13.61,
+   "height_arcmin": 13.21
   },
   {
    "id": "M084",
@@ -1909,7 +2161,9 @@
    "category": "messier",
    "magnitude": 9.79,
    "ra": 186.26558,
-   "dec": 12.88697
+   "dec": 12.88697,
+   "width_arcmin": 7.41,
+   "height_arcmin": 6.44
   },
   {
    "id": "M085",
@@ -1927,7 +2181,9 @@
    "category": "messier",
    "magnitude": 9.05,
    "ra": 186.35046,
-   "dec": 18.1915
+   "dec": 18.1915,
+   "width_arcmin": 6.95,
+   "height_arcmin": 5.35
   },
   {
    "id": "M086",
@@ -1945,7 +2201,9 @@
    "category": "messier",
    "magnitude": 8.86,
    "ra": 186.54892,
-   "dec": 12.94622
+   "dec": 12.94622,
+   "width_arcmin": 11.53,
+   "height_arcmin": 8.43
   },
   {
    "id": "M087",
@@ -1963,7 +2221,9 @@
    "category": "messier",
    "magnitude": 9.0,
    "ra": 187.70592,
-   "dec": 12.39111
+   "dec": 12.39111,
+   "width_arcmin": 7.11,
+   "height_arcmin": 6.67
   },
   {
    "id": "M088",
@@ -1981,7 +2241,9 @@
    "category": "messier",
    "magnitude": 10.33,
    "ra": 187.9965,
-   "dec": 14.42039
+   "dec": 14.42039,
+   "width_arcmin": 8.65,
+   "height_arcmin": 4.38
   },
   {
    "id": "M089",
@@ -1999,7 +2261,9 @@
    "category": "messier",
    "magnitude": 10.08,
    "ra": 188.91587,
-   "dec": 12.55633
+   "dec": 12.55633,
+   "width_arcmin": 8.13,
+   "height_arcmin": 8.0
   },
   {
    "id": "M090",
@@ -2017,7 +2281,9 @@
    "category": "messier",
    "magnitude": 9.54,
    "ra": 189.20746,
-   "dec": 13.16294
+   "dec": 13.16294,
+   "width_arcmin": 9.12,
+   "height_arcmin": 3.82
   },
   {
    "id": "M091",
@@ -2035,7 +2301,9 @@
    "category": "messier",
    "magnitude": 10.96,
    "ra": 188.86021,
-   "dec": 14.49633
+   "dec": 14.49633,
+   "width_arcmin": 5.55,
+   "height_arcmin": 4.52
   },
   {
    "id": "M092",
@@ -2049,7 +2317,9 @@
    "category": "messier",
    "magnitude": 6.52,
    "ra": 259.28029,
-   "dec": 43.13653
+   "dec": 43.13653,
+   "width_arcmin": 14.4,
+   "height_arcmin": 14.4
   },
   {
    "id": "M093",
@@ -2063,7 +2333,9 @@
    "category": "messier",
    "magnitude": 6.2,
    "ra": 116.12179,
-   "dec": -23.85308
+   "dec": -23.85308,
+   "width_arcmin": 15.0,
+   "height_arcmin": 15.0
   },
   {
    "id": "M094",
@@ -2081,7 +2353,9 @@
    "category": "messier",
    "magnitude": 8.24,
    "ra": 192.72108,
-   "dec": 41.12044
+   "dec": 41.12044,
+   "width_arcmin": 7.74,
+   "height_arcmin": 6.68
   },
   {
    "id": "M095",
@@ -2099,7 +2373,9 @@
    "category": "messier",
    "magnitude": 9.77,
    "ra": 160.99042,
-   "dec": 11.70381
+   "dec": 11.70381,
+   "width_arcmin": 7.23,
+   "height_arcmin": 4.45
   },
   {
    "id": "M096",
@@ -2117,7 +2393,9 @@
    "category": "messier",
    "magnitude": 9.21,
    "ra": 161.69058,
-   "dec": 11.81994
+   "dec": 11.81994,
+   "width_arcmin": 8.26,
+   "height_arcmin": 5.51
   },
   {
    "id": "M097",
@@ -2133,7 +2411,9 @@
    "category": "messier",
    "magnitude": 9.9,
    "ra": 168.69879,
-   "dec": 55.01903
+   "dec": 55.01903,
+   "width_arcmin": 3.58,
+   "height_arcmin": 3.58
   },
   {
    "id": "M098",
@@ -2151,7 +2431,9 @@
    "category": "messier",
    "magnitude": 10.84,
    "ra": 183.45121,
-   "dec": 14.90033
+   "dec": 14.90033,
+   "width_arcmin": 11.04,
+   "height_arcmin": 2.66
   },
   {
    "id": "M099",
@@ -2169,7 +2451,9 @@
    "category": "messier",
    "magnitude": 9.84,
    "ra": 184.70667,
-   "dec": 14.4165
+   "dec": 14.4165,
+   "width_arcmin": 5.04,
+   "height_arcmin": 4.74
   },
   {
    "id": "M100",
@@ -2187,7 +2471,9 @@
    "category": "messier",
    "magnitude": 9.47,
    "ra": 185.72846,
-   "dec": 15.82181
+   "dec": 15.82181,
+   "width_arcmin": 6.1,
+   "height_arcmin": 5.62
   },
   {
    "id": "M101",
@@ -2205,7 +2491,9 @@
    "category": "messier",
    "magnitude": 7.9,
    "ra": 210.80225,
-   "dec": 54.34894
+   "dec": 54.34894,
+   "width_arcmin": 23.99,
+   "height_arcmin": 23.07
   },
   {
    "id": "M103",
@@ -2219,7 +2507,9 @@
    "category": "messier",
    "magnitude": 7.4,
    "ra": 23.34088,
-   "dec": 60.658
+   "dec": 60.658,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "M104",
@@ -2237,7 +2527,9 @@
    "category": "messier",
    "magnitude": 8.59,
    "ra": 189.99762,
-   "dec": -11.62306
+   "dec": -11.62306,
+   "width_arcmin": 8.45,
+   "height_arcmin": 4.91
   },
   {
    "id": "M105",
@@ -2254,7 +2546,9 @@
    "category": "messier",
    "magnitude": 9.27,
    "ra": 161.95663,
-   "dec": 12.58161
+   "dec": 12.58161,
+   "width_arcmin": 4.89,
+   "height_arcmin": 4.25
   },
   {
    "id": "M106",
@@ -2272,7 +2566,9 @@
    "category": "messier",
    "magnitude": 9.29,
    "ra": 184.73958,
-   "dec": 47.30397
+   "dec": 47.30397,
+   "width_arcmin": 16.98,
+   "height_arcmin": 7.24
   },
   {
    "id": "M107",
@@ -2286,7 +2582,9 @@
    "category": "messier",
    "magnitude": null,
    "ra": 248.133,
-   "dec": -13.05364
+   "dec": -13.05364,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "M108",
@@ -2304,7 +2602,9 @@
    "category": "messier",
    "magnitude": 10.05,
    "ra": 167.87904,
-   "dec": 55.67411
+   "dec": 55.67411,
+   "width_arcmin": 3.98,
+   "height_arcmin": 1.66
   },
   {
    "id": "M109",
@@ -2322,7 +2622,9 @@
    "category": "messier",
    "magnitude": 9.88,
    "ra": 179.39992,
-   "dec": 53.37453
+   "dec": 53.37453,
+   "width_arcmin": 8.07,
+   "height_arcmin": 5.64
   },
   {
    "id": "M110",
@@ -2340,7 +2642,9 @@
    "category": "messier",
    "magnitude": 8.15,
    "ra": 10.092,
-   "dec": 41.68531
+   "dec": 41.68531,
+   "width_arcmin": 16.22,
+   "height_arcmin": 9.59
   },
   {
    "id": "MARS",
@@ -2355,7 +2659,9 @@
    "magnitude": 1.0,
    "ra": null,
    "dec": null,
-   "body": "mars"
+   "body": "mars",
+   "width_arcmin": 0.3,
+   "height_arcmin": 0.3
   },
   {
    "id": "MERCURY",
@@ -2370,7 +2676,9 @@
    "magnitude": -0.5,
    "ra": null,
    "dec": null,
-   "body": "mercury"
+   "body": "mercury",
+   "width_arcmin": 0.2,
+   "height_arcmin": 0.2
   },
   {
    "id": "MOON",
@@ -2385,7 +2693,9 @@
    "magnitude": 0.0,
    "ra": null,
    "dec": null,
-   "body": "moon"
+   "body": "moon",
+   "width_arcmin": 31.0,
+   "height_arcmin": 31.0
   },
   {
    "id": "Markab",
@@ -2399,7 +2709,9 @@
    "category": "star",
    "magnitude": 2.49,
    "ra": 23.07935,
-   "dec": 15.20526
+   "dec": 15.20526,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Megrez",
@@ -2413,7 +2725,9 @@
    "category": "star",
    "magnitude": 3.31,
    "ra": 12.2571,
-   "dec": 57.03261
+   "dec": 57.03261,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Merak",
@@ -2427,7 +2741,9 @@
    "category": "star",
    "magnitude": 2.37,
    "ra": 11.03069,
-   "dec": 56.38243
+   "dec": 56.38243,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Mirfak",
@@ -2441,7 +2757,9 @@
    "category": "star",
    "magnitude": 1.79,
    "ra": 3.40538,
-   "dec": 49.86118
+   "dec": 49.86118,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Mizar",
@@ -2455,7 +2773,9 @@
    "category": "star",
    "magnitude": 2.23,
    "ra": 13.39875,
-   "dec": 54.92536
+   "dec": 54.92536,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NEPTUNE",
@@ -2470,7 +2790,9 @@
    "magnitude": 7.9,
    "ra": null,
    "dec": null,
-   "body": "neptune"
+   "body": "neptune",
+   "width_arcmin": 0.04,
+   "height_arcmin": 0.04
   },
   {
    "id": "NGC0129",
@@ -2484,7 +2806,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 7.49246,
-   "dec": 60.21117
+   "dec": 60.21117,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC0188",
@@ -2499,7 +2823,9 @@
    "category": "ngc",
    "magnitude": 8.1,
    "ra": 11.86471,
-   "dec": 85.26964
+   "dec": 85.26964,
+   "width_arcmin": 17.7,
+   "height_arcmin": 17.7
   },
   {
    "id": "NGC0189",
@@ -2513,7 +2839,9 @@
    "category": "ngc",
    "magnitude": 8.8,
    "ra": 9.89875,
-   "dec": 61.09447
+   "dec": 61.09447,
+   "width_arcmin": 2.7,
+   "height_arcmin": 2.7
   },
   {
    "id": "NGC0225",
@@ -2527,7 +2855,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 10.90158,
-   "dec": 61.76694
+   "dec": 61.76694,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC0288",
@@ -2541,7 +2871,9 @@
    "category": "ngc",
    "magnitude": 8.13,
    "ra": 13.19771,
-   "dec": -26.58989
+   "dec": -26.58989,
+   "width_arcmin": 9.6,
+   "height_arcmin": 9.6
   },
   {
    "id": "NGC0436",
@@ -2555,7 +2887,9 @@
    "category": "ngc",
    "magnitude": 8.8,
    "ra": 18.99075,
-   "dec": 58.81711
+   "dec": 58.81711,
+   "width_arcmin": 5.7,
+   "height_arcmin": 5.7
   },
   {
    "id": "NGC0457",
@@ -2570,7 +2904,9 @@
    "category": "ngc",
    "magnitude": 6.4,
    "ra": 19.88604,
-   "dec": 58.29069
+   "dec": 58.29069,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "NGC0637",
@@ -2584,7 +2920,9 @@
    "category": "ngc",
    "magnitude": 8.2,
    "ra": 25.76296,
-   "dec": 64.03656
+   "dec": 64.03656,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC0654",
@@ -2598,7 +2936,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 25.99763,
-   "dec": 61.88272
+   "dec": 61.88272,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC0659",
@@ -2612,7 +2952,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 26.09579,
-   "dec": 60.66917
+   "dec": 60.66917,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC0663",
@@ -2627,7 +2969,9 @@
    "category": "ngc",
    "magnitude": 7.1,
    "ra": 26.56687,
-   "dec": 61.21819
+   "dec": 61.21819,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC0744",
@@ -2641,7 +2985,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 29.62467,
-   "dec": 55.47461
+   "dec": 55.47461,
+   "width_arcmin": 11.7,
+   "height_arcmin": 11.7
   },
   {
    "id": "NGC0752",
@@ -2656,7 +3002,9 @@
    "category": "ngc",
    "magnitude": 5.7,
    "ra": 29.39508,
-   "dec": 37.83339
+   "dec": 37.83339,
+   "width_arcmin": 39.0,
+   "height_arcmin": 39.0
   },
   {
    "id": "NGC0771",
@@ -2674,7 +3022,9 @@
    "category": "ngc",
    "magnitude": 3.95,
    "ra": 30.86079,
-   "dec": 72.42089
+   "dec": 72.42089,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC0869",
@@ -2688,7 +3038,9 @@
    "category": "ngc",
    "magnitude": 3.7,
    "ra": 34.744,
-   "dec": 57.11725
+   "dec": 57.11725,
+   "width_arcmin": 14.4,
+   "height_arcmin": 14.4
   },
   {
    "id": "NGC0884",
@@ -2702,7 +3054,9 @@
    "category": "ngc",
    "magnitude": 3.8,
    "ra": 35.63375,
-   "dec": 57.14411
+   "dec": 57.14411,
+   "width_arcmin": 10.5,
+   "height_arcmin": 10.5
   },
   {
    "id": "NGC0956",
@@ -2716,7 +3070,9 @@
    "category": "ngc",
    "magnitude": 8.9,
    "ra": 38.12875,
-   "dec": 44.59347
+   "dec": 44.59347,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC0957",
@@ -2730,7 +3086,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 38.32929,
-   "dec": 57.56969
+   "dec": 57.56969,
+   "width_arcmin": 10.2,
+   "height_arcmin": 10.2
   },
   {
    "id": "NGC1027",
@@ -2744,7 +3102,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 40.64608,
-   "dec": 61.59436
+   "dec": 61.59436,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "NGC1245",
@@ -2758,7 +3118,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 48.67275,
-   "dec": 47.23869
+   "dec": 47.23869,
+   "width_arcmin": 11.4,
+   "height_arcmin": 11.4
   },
   {
    "id": "NGC1342",
@@ -2772,7 +3134,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 52.91717,
-   "dec": 37.37939
+   "dec": 37.37939,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC1444",
@@ -2786,7 +3150,9 @@
    "category": "ngc",
    "magnitude": 6.6,
    "ra": 57.37033,
-   "dec": 52.65533
+   "dec": 52.65533,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "NGC1499",
@@ -2800,7 +3166,9 @@
    "category": "ngc",
    "magnitude": 5.0,
    "ra": 60.81008,
-   "dec": 36.36747
+   "dec": 36.36747,
+   "width_arcmin": 160.0,
+   "height_arcmin": 40.0
   },
   {
    "id": "NGC1502",
@@ -2814,7 +3182,9 @@
    "category": "ngc",
    "magnitude": 6.9,
    "ra": 61.95542,
-   "dec": 62.33153
+   "dec": 62.33153,
+   "width_arcmin": 10.2,
+   "height_arcmin": 10.2
   },
   {
    "id": "NGC1513",
@@ -2828,7 +3198,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 62.47792,
-   "dec": 49.51728
+   "dec": 49.51728,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "NGC1528",
@@ -2842,7 +3214,9 @@
    "category": "ngc",
    "magnitude": 6.4,
    "ra": 63.82863,
-   "dec": 51.21147
+   "dec": 51.21147,
+   "width_arcmin": 9.6,
+   "height_arcmin": 9.6
   },
   {
    "id": "NGC1545",
@@ -2856,7 +3230,9 @@
    "category": "ngc",
    "magnitude": 6.2,
    "ra": 65.23442,
-   "dec": 50.25533
+   "dec": 50.25533,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC1582",
@@ -2870,7 +3246,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 67.94496,
-   "dec": 43.78483
+   "dec": 43.78483,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "NGC1647",
@@ -2884,7 +3262,9 @@
    "category": "ngc",
    "magnitude": 6.4,
    "ra": 71.48154,
-   "dec": 19.09511
+   "dec": 19.09511,
+   "width_arcmin": 27.0,
+   "height_arcmin": 27.0
   },
   {
    "id": "NGC1662",
@@ -2898,7 +3278,9 @@
    "category": "ngc",
    "magnitude": 6.4,
    "ra": 72.12062,
-   "dec": 10.93039
+   "dec": 10.93039,
+   "width_arcmin": 13.8,
+   "height_arcmin": 13.8
   },
   {
    "id": "NGC1664",
@@ -2912,7 +3294,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 72.77263,
-   "dec": 43.67617
+   "dec": 43.67617,
+   "width_arcmin": 11.4,
+   "height_arcmin": 11.4
   },
   {
    "id": "NGC1746",
@@ -2926,7 +3310,9 @@
    "category": "ngc",
    "magnitude": 6.1,
    "ra": 75.95913,
-   "dec": 23.76764
+   "dec": 23.76764,
+   "width_arcmin": 18.0,
+   "height_arcmin": 18.0
   },
   {
    "id": "NGC1778",
@@ -2940,7 +3326,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 77.02375,
-   "dec": 37.02283
+   "dec": 37.02283,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC1788",
@@ -2955,7 +3343,9 @@
    "category": "ngc",
    "magnitude": 5.8,
    "ra": 76.72175,
-   "dec": -3.34097
+   "dec": -3.34097,
+   "width_arcmin": 2.0,
+   "height_arcmin": 2.0
   },
   {
    "id": "NGC1807",
@@ -2969,7 +3359,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 77.68762,
-   "dec": 16.51275
+   "dec": 16.51275,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC1817",
@@ -2983,7 +3375,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 78.10946,
-   "dec": 16.68408
+   "dec": 16.68408,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "NGC1857",
@@ -2997,7 +3391,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 80.02317,
-   "dec": 39.34361
+   "dec": 39.34361,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC1893",
@@ -3011,7 +3407,9 @@
    "category": "ngc",
    "magnitude": 7.5,
    "ra": 80.68392,
-   "dec": 33.41203
+   "dec": 33.41203,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC1907",
@@ -3025,7 +3423,9 @@
    "category": "ngc",
    "magnitude": 8.2,
    "ra": 82.01896,
-   "dec": 35.32567
+   "dec": 35.32567,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC1973",
@@ -3038,7 +3438,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 83.76992,
-   "dec": -4.73178
+   "dec": -4.73178,
+   "width_arcmin": 5.0,
+   "height_arcmin": 5.0
   },
   {
    "id": "NGC1975",
@@ -3051,7 +3453,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 83.8245,
-   "dec": -4.68522
+   "dec": -4.68522,
+   "width_arcmin": 10.0,
+   "height_arcmin": 5.0
   },
   {
    "id": "NGC1980",
@@ -3066,7 +3470,9 @@
    "category": "ngc",
    "magnitude": 2.5,
    "ra": 83.85829,
-   "dec": -5.90989
+   "dec": -5.90989,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "NGC1981",
@@ -3080,7 +3486,9 @@
    "category": "ngc",
    "magnitude": 4.2,
    "ra": 83.78996,
-   "dec": -4.42506
+   "dec": -4.42506,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "NGC1990",
@@ -3098,7 +3506,9 @@
    "category": "ngc",
    "magnitude": 1.69,
    "ra": 84.05342,
-   "dec": -1.20192
+   "dec": -1.20192,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC2045",
@@ -3115,7 +3525,9 @@
    "category": "ngc",
    "magnitude": 6.46,
    "ra": 86.25542,
-   "dec": 12.88836
+   "dec": 12.88836,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC2071",
@@ -3130,7 +3542,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 86.78025,
-   "dec": 0.29425
+   "dec": 0.29425,
+   "width_arcmin": 7.0,
+   "height_arcmin": 5.0
   },
   {
    "id": "NGC2129",
@@ -3144,7 +3558,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 90.27725,
-   "dec": 23.32217
+   "dec": 23.32217,
+   "width_arcmin": 3.9,
+   "height_arcmin": 3.9
   },
   {
    "id": "NGC2142",
@@ -3162,7 +3578,9 @@
    "category": "ngc",
    "magnitude": 4.94,
    "ra": 90.46012,
-   "dec": -10.59794
+   "dec": -10.59794,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC2158",
@@ -3176,7 +3594,9 @@
    "category": "ngc",
    "magnitude": 8.6,
    "ra": 91.85671,
-   "dec": 24.09617
+   "dec": 24.09617,
+   "width_arcmin": 8.4,
+   "height_arcmin": 8.4
   },
   {
    "id": "NGC2167",
@@ -3193,7 +3613,9 @@
    "category": "ngc",
    "magnitude": 6.58,
    "ra": 91.744,
-   "dec": -6.20264
+   "dec": -6.20264,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC2169",
@@ -3207,7 +3629,9 @@
    "category": "ngc",
    "magnitude": 5.9,
    "ra": 92.10146,
-   "dec": 13.96486
+   "dec": 13.96486,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "NGC2175",
@@ -3222,7 +3646,9 @@
    "category": "ngc",
    "magnitude": 6.8,
    "ra": 92.41479,
-   "dec": 20.48758
+   "dec": 20.48758,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2180",
@@ -3236,7 +3662,9 @@
    "category": "ngc",
    "magnitude": 9.0,
    "ra": 92.40104,
-   "dec": 4.71161
+   "dec": 4.71161,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC2182",
@@ -3251,7 +3679,9 @@
    "category": "ngc",
    "magnitude": 9.0,
    "ra": 92.37896,
-   "dec": -6.32644
+   "dec": -6.32644,
+   "width_arcmin": 3.0,
+   "height_arcmin": 2.0
   },
   {
    "id": "NGC2186",
@@ -3265,7 +3695,9 @@
    "category": "ngc",
    "magnitude": 8.7,
    "ra": 93.02971,
-   "dec": 5.45858
+   "dec": 5.45858,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC2194",
@@ -3279,7 +3711,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 93.44129,
-   "dec": 12.80667
+   "dec": 12.80667,
+   "width_arcmin": 8.7,
+   "height_arcmin": 8.7
   },
   {
    "id": "NGC2204",
@@ -3293,7 +3727,9 @@
    "category": "ngc",
    "magnitude": 8.6,
    "ra": 93.88425,
-   "dec": -18.66586
+   "dec": -18.66586,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC2215",
@@ -3307,7 +3743,9 @@
    "category": "ngc",
    "magnitude": 8.45,
    "ra": 95.20521,
-   "dec": -7.28378
+   "dec": -7.28378,
+   "width_arcmin": 8.4,
+   "height_arcmin": 8.4
   },
   {
    "id": "NGC2232",
@@ -3321,7 +3759,9 @@
    "category": "ngc",
    "magnitude": 3.9,
    "ra": 97.00471,
-   "dec": -4.84744
+   "dec": -4.84744,
+   "width_arcmin": 9.9,
+   "height_arcmin": 9.9
   },
   {
    "id": "NGC2236",
@@ -3335,7 +3775,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 97.41542,
-   "dec": 6.83069
+   "dec": 6.83069,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2238",
@@ -3350,7 +3792,9 @@
    "category": "ngc",
    "magnitude": 6.0,
    "ra": 97.66821,
-   "dec": 5.01306
+   "dec": 5.01306,
+   "width_arcmin": 80.0,
+   "height_arcmin": 60.0
   },
   {
    "id": "NGC2239",
@@ -3365,7 +3809,9 @@
    "category": "ngc",
    "magnitude": 4.8,
    "ra": 97.9815,
-   "dec": 4.94294
+   "dec": 4.94294,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "NGC2247",
@@ -3381,7 +3827,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 98.27167,
-   "dec": 10.32225
+   "dec": 10.32225,
+   "width_arcmin": 2.0,
+   "height_arcmin": 2.0
   },
   {
    "id": "NGC2250",
@@ -3395,7 +3843,9 @@
    "category": "ngc",
    "magnitude": 8.9,
    "ra": 98.45783,
-   "dec": -5.08444
+   "dec": -5.08444,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "NGC2251",
@@ -3409,7 +3859,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 98.66033,
-   "dec": 8.36639
+   "dec": 8.36639,
+   "width_arcmin": 5.7,
+   "height_arcmin": 5.7
   },
   {
    "id": "NGC2252",
@@ -3423,7 +3875,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 98.67904,
-   "dec": 5.36625
+   "dec": 5.36625,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "NGC2264",
@@ -3438,7 +3892,9 @@
    "category": "ngc",
    "magnitude": 3.9,
    "ra": 100.24271,
-   "dec": 9.89547
+   "dec": 9.89547,
+   "width_arcmin": 11.4,
+   "height_arcmin": 11.4
   },
   {
    "id": "NGC2281",
@@ -3452,7 +3908,9 @@
    "category": "ngc",
    "magnitude": 5.4,
    "ra": 102.07433,
-   "dec": 41.07886
+   "dec": 41.07886,
+   "width_arcmin": 10.8,
+   "height_arcmin": 10.8
   },
   {
    "id": "NGC2286",
@@ -3466,7 +3924,9 @@
    "category": "ngc",
    "magnitude": 7.5,
    "ra": 101.91737,
-   "dec": -3.14767
+   "dec": -3.14767,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2299",
@@ -3480,7 +3940,9 @@
    "category": "ngc",
    "magnitude": 8.9,
    "ra": 102.97367,
-   "dec": -7.08272
+   "dec": -7.08272,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC2301",
@@ -3494,7 +3956,9 @@
    "category": "ngc",
    "magnitude": 6.0,
    "ra": 102.93875,
-   "dec": 0.45919
+   "dec": 0.45919,
+   "width_arcmin": 10.2,
+   "height_arcmin": 10.2
   },
   {
    "id": "NGC2324",
@@ -3508,7 +3972,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 106.03317,
-   "dec": 1.04461
+   "dec": 1.04461,
+   "width_arcmin": 8.7,
+   "height_arcmin": 8.7
   },
   {
    "id": "NGC2331",
@@ -3522,7 +3988,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 106.74929,
-   "dec": 27.26158
+   "dec": 27.26158,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC2335",
@@ -3536,7 +4004,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 106.70604,
-   "dec": -10.02864
+   "dec": -10.02864,
+   "width_arcmin": 8.7,
+   "height_arcmin": 8.7
   },
   {
    "id": "NGC2343",
@@ -3550,7 +4020,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 107.02833,
-   "dec": -10.61681
+   "dec": -10.61681,
+   "width_arcmin": 7.5,
+   "height_arcmin": 7.5
   },
   {
    "id": "NGC2345",
@@ -3564,7 +4036,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 107.07829,
-   "dec": -13.19375
+   "dec": -13.19375,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC2353",
@@ -3578,7 +4052,9 @@
    "category": "ngc",
    "magnitude": 7.1,
    "ra": 108.62629,
-   "dec": -10.26586
+   "dec": -10.26586,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "NGC2354",
@@ -3592,7 +4068,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 108.52196,
-   "dec": -25.68892
+   "dec": -25.68892,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC2360",
@@ -3607,7 +4085,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 109.42967,
-   "dec": -15.64131
+   "dec": -15.64131,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "NGC2367",
@@ -3621,7 +4101,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 110.01892,
-   "dec": -21.88408
+   "dec": -21.88408,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2374",
@@ -3635,7 +4117,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 110.98363,
-   "dec": -13.26336
+   "dec": -13.26336,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "NGC2383",
@@ -3649,7 +4133,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 111.16625,
-   "dec": -20.94764
+   "dec": -20.94764,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC2384",
@@ -3663,7 +4149,9 @@
    "category": "ngc",
    "magnitude": 7.4,
    "ra": 111.29096,
-   "dec": -21.01986
+   "dec": -21.01986,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC2395",
@@ -3677,7 +4165,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 111.80354,
-   "dec": 13.60819
+   "dec": 13.60819,
+   "width_arcmin": 4.62,
+   "height_arcmin": 4.62
   },
   {
    "id": "NGC2396",
@@ -3691,7 +4181,9 @@
    "category": "ngc",
    "magnitude": 7.4,
    "ra": 112.01217,
-   "dec": -11.71967
+   "dec": -11.71967,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "NGC2403",
@@ -3709,7 +4201,9 @@
    "category": "ngc",
    "magnitude": 8.43,
    "ra": 114.21417,
-   "dec": 65.60256
+   "dec": 65.60256,
+   "width_arcmin": 19.95,
+   "height_arcmin": 10.07
   },
   {
    "id": "NGC2409",
@@ -3723,7 +4217,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 112.903,
-   "dec": -17.19042
+   "dec": -17.19042,
+   "width_arcmin": 0.11,
+   "height_arcmin": 0.11
   },
   {
    "id": "NGC2414",
@@ -3737,7 +4233,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 113.30333,
-   "dec": -15.45386
+   "dec": -15.45386,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2420",
@@ -3751,7 +4249,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 114.59958,
-   "dec": 21.57408
+   "dec": 21.57408,
+   "width_arcmin": 7.5,
+   "height_arcmin": 7.5
   },
   {
    "id": "NGC2421",
@@ -3765,7 +4265,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 114.04921,
-   "dec": -20.61225
+   "dec": -20.61225,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "NGC2423",
@@ -3779,7 +4281,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 114.27804,
-   "dec": -13.8715
+   "dec": -13.8715,
+   "width_arcmin": 11.7,
+   "height_arcmin": 11.7
   },
   {
    "id": "NGC2439",
@@ -3793,7 +4297,9 @@
    "category": "ngc",
    "magnitude": 6.9,
    "ra": 115.18921,
-   "dec": -31.69242
+   "dec": -31.69242,
+   "width_arcmin": 8.7,
+   "height_arcmin": 8.7
   },
   {
    "id": "NGC2453",
@@ -3807,7 +4313,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 116.89221,
-   "dec": -27.19481
+   "dec": -27.19481,
+   "width_arcmin": 3.0,
+   "height_arcmin": 3.0
   },
   {
    "id": "NGC2482",
@@ -3821,7 +4329,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 118.79321,
-   "dec": -24.25464
+   "dec": -24.25464,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "NGC2483",
@@ -3835,7 +4345,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 118.91163,
-   "dec": -27.88683
+   "dec": -27.88683,
+   "width_arcmin": 3.3,
+   "height_arcmin": 3.3
   },
   {
    "id": "NGC2489",
@@ -3849,7 +4361,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 119.06225,
-   "dec": -30.06083
+   "dec": -30.06083,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC2506",
@@ -3864,7 +4378,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 120.00742,
-   "dec": -10.76964
+   "dec": -10.76964,
+   "width_arcmin": 10.8,
+   "height_arcmin": 10.8
   },
   {
    "id": "NGC2520",
@@ -3878,7 +4394,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 121.24242,
-   "dec": -28.14667
+   "dec": -28.14667,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "NGC2533",
@@ -3892,7 +4410,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 121.76708,
-   "dec": -29.88386
+   "dec": -29.88386,
+   "width_arcmin": 4.98,
+   "height_arcmin": 4.98
   },
   {
    "id": "NGC2539",
@@ -3906,7 +4426,9 @@
    "category": "ngc",
    "magnitude": 6.5,
    "ra": 122.65408,
-   "dec": -12.82067
+   "dec": -12.82067,
+   "width_arcmin": 12.3,
+   "height_arcmin": 12.3
   },
   {
    "id": "NGC2542",
@@ -3924,7 +4446,9 @@
    "category": "ngc",
    "magnitude": 4.72,
    "ra": 122.81829,
-   "dec": -12.92708
+   "dec": -12.92708,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC2567",
@@ -3938,7 +4462,9 @@
    "category": "ngc",
    "magnitude": 7.4,
    "ra": 124.64658,
-   "dec": -30.63561
+   "dec": -30.63561,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC2571",
@@ -3952,7 +4478,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 124.73479,
-   "dec": -29.74928
+   "dec": -29.74928,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "NGC2627",
@@ -3967,7 +4495,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 129.31225,
-   "dec": -29.95042
+   "dec": -29.95042,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC2903",
@@ -3985,7 +4515,9 @@
    "category": "ngc",
    "magnitude": 8.91,
    "ra": 143.04212,
-   "dec": 21.50083
+   "dec": 21.50083,
+   "width_arcmin": 11.94,
+   "height_arcmin": 5.28
   },
   {
    "id": "NGC3148",
@@ -4003,7 +4535,9 @@
    "category": "ngc",
    "magnitude": 6.63,
    "ra": 153.43263,
-   "dec": 50.49653
+   "dec": 50.49653,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC3242",
@@ -4020,7 +4554,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 156.192,
-   "dec": -18.64222
+   "dec": -18.64222,
+   "width_arcmin": 0.42,
+   "height_arcmin": 0.42
   },
   {
    "id": "NGC5856",
@@ -4038,7 +4574,9 @@
    "category": "ngc",
    "magnitude": 6.03,
    "ra": 226.83429,
-   "dec": 18.44244
+   "dec": 18.44244,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC5897",
@@ -4052,7 +4590,9 @@
    "category": "ngc",
    "magnitude": 8.52,
    "ra": 229.35167,
-   "dec": -21.01011
+   "dec": -21.01011,
+   "width_arcmin": 9.9,
+   "height_arcmin": 9.9
   },
   {
    "id": "NGC6049",
@@ -4069,7 +4609,9 @@
    "category": "ngc",
    "magnitude": 6.27,
    "ra": 241.40804,
-   "dec": 8.09625
+   "dec": 8.09625,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC6235",
@@ -4083,7 +4625,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 253.35567,
-   "dec": -22.17744
+   "dec": -22.17744,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC6284",
@@ -4098,7 +4642,9 @@
    "category": "ngc",
    "magnitude": 7.43,
    "ra": 256.11979,
-   "dec": -24.76433
+   "dec": -24.76433,
+   "width_arcmin": 6.6,
+   "height_arcmin": 6.6
   },
   {
    "id": "NGC6356",
@@ -4112,7 +4658,9 @@
    "category": "ngc",
    "magnitude": 7.42,
    "ra": 260.89579,
-   "dec": -17.81303
+   "dec": -17.81303,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC6374",
@@ -4126,7 +4674,9 @@
    "category": "ngc",
    "magnitude": 5.5,
    "ra": 263.67725,
-   "dec": -32.58136
+   "dec": -32.58136,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC6425",
@@ -4140,7 +4690,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 266.757,
-   "dec": -31.52939
+   "dec": -31.52939,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC6451",
@@ -4154,7 +4706,9 @@
    "category": "ngc",
    "magnitude": 8.2,
    "ra": 267.66933,
-   "dec": -30.21161
+   "dec": -30.21161,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "NGC6469",
@@ -4168,7 +4722,9 @@
    "category": "ngc",
    "magnitude": 8.2,
    "ra": 268.30054,
-   "dec": -22.27511
+   "dec": -22.27511,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "NGC6520",
@@ -4182,7 +4738,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 270.85058,
-   "dec": -27.88611
+   "dec": -27.88611,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC6530",
@@ -4196,7 +4754,9 @@
    "category": "ngc",
    "magnitude": 4.6,
    "ra": 271.12929,
-   "dec": -24.35806
+   "dec": -24.35806,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC6546",
@@ -4210,7 +4770,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 271.84396,
-   "dec": -23.29622
+   "dec": -23.29622,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC6568",
@@ -4224,7 +4786,9 @@
    "category": "ngc",
    "magnitude": 8.6,
    "ra": 273.18437,
-   "dec": -21.62803
+   "dec": -21.62803,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "NGC6572",
@@ -4240,7 +4804,9 @@
    "category": "ngc",
    "magnitude": 8.1,
    "ra": 273.02587,
-   "dec": 6.85372
+   "dec": 6.85372,
+   "width_arcmin": 0.18,
+   "height_arcmin": 0.18
   },
   {
    "id": "NGC6605",
@@ -4254,7 +4820,9 @@
    "category": "ngc",
    "magnitude": 6.0,
    "ra": 274.09033,
-   "dec": -15.01519
+   "dec": -15.01519,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC6625",
@@ -4268,7 +4836,9 @@
    "category": "ngc",
    "magnitude": 9.0,
    "ra": 275.69708,
-   "dec": -11.955
+   "dec": -11.955,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC6633",
@@ -4282,7 +4852,9 @@
    "category": "ngc",
    "magnitude": 4.6,
    "ra": 276.81346,
-   "dec": 6.50822
+   "dec": 6.50822,
+   "width_arcmin": 12.0,
+   "height_arcmin": 12.0
   },
   {
    "id": "NGC6645",
@@ -4296,7 +4868,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 278.15792,
-   "dec": -16.88389
+   "dec": -16.88389,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC6647",
@@ -4310,7 +4884,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 278.20558,
-   "dec": -17.22867
+   "dec": -17.22867,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "NGC6649",
@@ -4324,7 +4900,9 @@
    "category": "ngc",
    "magnitude": 8.9,
    "ra": 278.3665,
-   "dec": -10.40281
+   "dec": -10.40281,
+   "width_arcmin": 5.58,
+   "height_arcmin": 5.58
   },
   {
    "id": "NGC6664",
@@ -4338,7 +4916,9 @@
    "category": "ngc",
    "magnitude": 7.8,
    "ra": 279.13896,
-   "dec": -8.22075
+   "dec": -8.22075,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC6709",
@@ -4352,7 +4932,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 282.82892,
-   "dec": 10.31875
+   "dec": 10.31875,
+   "width_arcmin": 8.7,
+   "height_arcmin": 8.7
   },
   {
    "id": "NGC6716",
@@ -4366,7 +4948,9 @@
    "category": "ngc",
    "magnitude": 7.5,
    "ra": 283.64321,
-   "dec": -19.90108
+   "dec": -19.90108,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "NGC6738",
@@ -4380,7 +4964,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 285.33983,
-   "dec": 11.61561
+   "dec": 11.61561,
+   "width_arcmin": 5.4,
+   "height_arcmin": 5.4
   },
   {
    "id": "NGC6743",
@@ -4394,7 +4980,9 @@
    "category": "ngc",
    "magnitude": 8.2,
    "ra": 285.33612,
-   "dec": 29.27747
+   "dec": 29.27747,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC6755",
@@ -4408,7 +4996,9 @@
    "category": "ngc",
    "magnitude": 7.5,
    "ra": 286.95438,
-   "dec": 4.26642
+   "dec": 4.26642,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC6802",
@@ -4422,7 +5012,9 @@
    "category": "ngc",
    "magnitude": 8.8,
    "ra": 292.646,
-   "dec": 20.26097
+   "dec": 20.26097,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC6811",
@@ -4436,7 +5028,9 @@
    "category": "ngc",
    "magnitude": 6.8,
    "ra": 294.32463,
-   "dec": 46.38883
+   "dec": 46.38883,
+   "width_arcmin": 7.2,
+   "height_arcmin": 7.2
   },
   {
    "id": "NGC6819",
@@ -4450,7 +5044,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 295.32538,
-   "dec": 40.18675
+   "dec": 40.18675,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC6823",
@@ -4465,7 +5061,9 @@
    "category": "ngc",
    "magnitude": 7.1,
    "ra": 295.79121,
-   "dec": 23.29994
+   "dec": 23.29994,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC6830",
@@ -4479,7 +5077,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 297.74825,
-   "dec": 23.10014
+   "dec": 23.10014,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC6834",
@@ -4493,7 +5093,9 @@
    "category": "ngc",
    "magnitude": 7.8,
    "ra": 298.05233,
-   "dec": 29.40817
+   "dec": 29.40817,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC6866",
@@ -4507,7 +5109,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 300.97992,
-   "dec": 44.15911
+   "dec": 44.15911,
+   "width_arcmin": 5.1,
+   "height_arcmin": 5.1
   },
   {
    "id": "NGC6871",
@@ -4521,7 +5125,9 @@
    "category": "ngc",
    "magnitude": 5.2,
    "ra": 301.49767,
-   "dec": 35.77725
+   "dec": 35.77725,
+   "width_arcmin": 9.3,
+   "height_arcmin": 9.3
   },
   {
    "id": "NGC6883",
@@ -4535,7 +5141,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 302.83229,
-   "dec": 35.83219
+   "dec": 35.83219,
+   "width_arcmin": 4.5,
+   "height_arcmin": 4.5
   },
   {
    "id": "NGC6888",
@@ -4553,7 +5161,9 @@
    "category": "ngc",
    "magnitude": 7.44,
    "ra": 303.02729,
-   "dec": 38.35494
+   "dec": 38.35494,
+   "width_arcmin": 20.0,
+   "height_arcmin": 10.0
   },
   {
    "id": "NGC6910",
@@ -4567,7 +5177,9 @@
    "category": "ngc",
    "magnitude": 7.4,
    "ra": 305.80021,
-   "dec": 40.77861
+   "dec": 40.77861,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC6939",
@@ -4581,7 +5193,9 @@
    "category": "ngc",
    "magnitude": 7.8,
    "ra": 307.87554,
-   "dec": 60.66208
+   "dec": 60.66208,
+   "width_arcmin": 12.0,
+   "height_arcmin": 12.0
   },
   {
    "id": "NGC6940",
@@ -4595,7 +5209,9 @@
    "category": "ngc",
    "magnitude": 6.3,
    "ra": 308.61121,
-   "dec": 28.28272
+   "dec": 28.28272,
+   "width_arcmin": 10.8,
+   "height_arcmin": 10.8
   },
   {
    "id": "NGC6960",
@@ -4610,7 +5226,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 311.49242,
-   "dec": 30.59514
+   "dec": 30.59514,
+   "width_arcmin": 210.0,
+   "height_arcmin": 160.0
   },
   {
    "id": "NGC6992",
@@ -4624,7 +5242,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 314.07946,
-   "dec": 31.74275
+   "dec": 31.74275,
+   "width_arcmin": 60.0,
+   "height_arcmin": 8.0
   },
   {
    "id": "NGC6995",
@@ -4637,7 +5257,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 314.29483,
-   "dec": 31.23517
+   "dec": 31.23517,
+   "width_arcmin": 12.0,
+   "height_arcmin": 12.0
   },
   {
    "id": "NGC7000",
@@ -4652,7 +5274,9 @@
    "category": "ngc",
    "magnitude": 4.0,
    "ra": 314.82142,
-   "dec": 44.52878
+   "dec": 44.52878,
+   "width_arcmin": 120.0,
+   "height_arcmin": 30.0
   },
   {
    "id": "NGC7009",
@@ -4669,7 +5293,9 @@
    "category": "ngc",
    "magnitude": 8.0,
    "ra": 316.04496,
-   "dec": -11.36325
+   "dec": -11.36325,
+   "width_arcmin": 0.7,
+   "height_arcmin": 0.52
   },
   {
    "id": "NGC7023",
@@ -4685,7 +5311,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 315.39842,
-   "dec": 68.16956
+   "dec": 68.16956,
+   "width_arcmin": 10.0,
+   "height_arcmin": 8.0
   },
   {
    "id": "NGC7027",
@@ -4700,7 +5328,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 316.75637,
-   "dec": 42.23653
+   "dec": 42.23653,
+   "width_arcmin": 0.23,
+   "height_arcmin": 0.23
   },
   {
    "id": "NGC7039",
@@ -4714,7 +5344,9 @@
    "category": "ngc",
    "magnitude": 7.6,
    "ra": 317.69917,
-   "dec": 45.62181
+   "dec": 45.62181,
+   "width_arcmin": 7.8,
+   "height_arcmin": 7.8
   },
   {
    "id": "NGC7062",
@@ -4728,7 +5360,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 320.8645,
-   "dec": 46.37853
+   "dec": 46.37853,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "NGC7063",
@@ -4742,7 +5376,9 @@
    "category": "ngc",
    "magnitude": 7.0,
    "ra": 321.09042,
-   "dec": 36.4875
+   "dec": 36.4875,
+   "width_arcmin": 6.3,
+   "height_arcmin": 6.3
   },
   {
    "id": "NGC7082",
@@ -4756,7 +5392,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 322.32392,
-   "dec": 47.12628
+   "dec": 47.12628,
+   "width_arcmin": 9.0,
+   "height_arcmin": 9.0
   },
   {
    "id": "NGC7086",
@@ -4770,7 +5408,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 322.61479,
-   "dec": 51.60053
+   "dec": 51.60053,
+   "width_arcmin": 4.8,
+   "height_arcmin": 4.8
   },
   {
    "id": "NGC7160",
@@ -4784,7 +5424,9 @@
    "category": "ngc",
    "magnitude": 6.1,
    "ra": 328.41779,
-   "dec": 62.60331
+   "dec": 62.60331,
+   "width_arcmin": 4.2,
+   "height_arcmin": 4.2
   },
   {
    "id": "NGC7209",
@@ -4798,7 +5440,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 331.28267,
-   "dec": 46.48353
+   "dec": 46.48353,
+   "width_arcmin": 6.0,
+   "height_arcmin": 6.0
   },
   {
    "id": "NGC7234",
@@ -4812,7 +5456,9 @@
    "category": "ngc",
    "magnitude": 7.7,
    "ra": 333.10425,
-   "dec": 57.27133
+   "dec": 57.27133,
+   "width_arcmin": 2.4,
+   "height_arcmin": 2.4
   },
   {
    "id": "NGC7243",
@@ -4827,7 +5473,9 @@
    "category": "ngc",
    "magnitude": 6.4,
    "ra": 333.78575,
-   "dec": 49.8975
+   "dec": 49.8975,
+   "width_arcmin": 15.0,
+   "height_arcmin": 15.0
   },
   {
    "id": "NGC7261",
@@ -4841,7 +5489,9 @@
    "category": "ngc",
    "magnitude": 8.4,
    "ra": 335.02662,
-   "dec": 58.05183
+   "dec": 58.05183,
+   "width_arcmin": 6.9,
+   "height_arcmin": 6.9
   },
   {
    "id": "NGC7293",
@@ -4857,7 +5507,9 @@
    "category": "ngc",
    "magnitude": 7.3,
    "ra": 337.41071,
-   "dec": -20.83733
+   "dec": -20.83733,
+   "width_arcmin": 16.33,
+   "height_arcmin": 16.33
   },
   {
    "id": "NGC7380",
@@ -4872,7 +5524,9 @@
    "category": "ngc",
    "magnitude": 7.2,
    "ra": 341.83754,
-   "dec": 58.13242
+   "dec": 58.13242,
+   "width_arcmin": 25.0,
+   "height_arcmin": 20.0
   },
   {
    "id": "NGC7510",
@@ -4886,7 +5540,9 @@
    "category": "ngc",
    "magnitude": 7.9,
    "ra": 347.76575,
-   "dec": 60.57089
+   "dec": 60.57089,
+   "width_arcmin": 3.9,
+   "height_arcmin": 3.9
   },
   {
    "id": "NGC7662",
@@ -4903,7 +5559,9 @@
    "category": "ngc",
    "magnitude": 8.3,
    "ra": 351.47458,
-   "dec": 42.53494
+   "dec": 42.53494,
+   "width_arcmin": 0.28,
+   "height_arcmin": 0.28
   },
   {
    "id": "NGC7686",
@@ -4917,7 +5575,9 @@
    "category": "ngc",
    "magnitude": 5.6,
    "ra": 352.53075,
-   "dec": 49.13411
+   "dec": 49.13411,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "NGC7748",
@@ -4934,7 +5594,9 @@
    "category": "ngc",
    "magnitude": 7.15,
    "ra": 356.23613,
-   "dec": 69.75486
+   "dec": 69.75486,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "NGC7789",
@@ -4948,7 +5610,9 @@
    "category": "ngc",
    "magnitude": 6.7,
    "ra": 359.35025,
-   "dec": 56.70828
+   "dec": 56.70828,
+   "width_arcmin": 14.4,
+   "height_arcmin": 14.4
   },
   {
    "id": "NGC7790",
@@ -4962,7 +5626,9 @@
    "category": "ngc",
    "magnitude": 8.5,
    "ra": 359.60108,
-   "dec": 61.20831
+   "dec": 61.20831,
+   "width_arcmin": 3.6,
+   "height_arcmin": 3.6
   },
   {
    "id": "Phecda",
@@ -4976,7 +5642,9 @@
    "category": "star",
    "magnitude": 2.44,
    "ra": 11.89718,
-   "dec": 53.69476
+   "dec": 53.69476,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Polaris",
@@ -4990,7 +5658,9 @@
    "category": "star",
    "magnitude": 1.98,
    "ra": 2.53029,
-   "dec": 89.26411
+   "dec": 89.26411,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Procyon",
@@ -5004,7 +5674,9 @@
    "category": "star",
    "magnitude": 0.34,
    "ra": 7.65503,
-   "dec": 5.225
+   "dec": 5.225,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Rasalhague",
@@ -5018,7 +5690,9 @@
    "category": "star",
    "magnitude": 2.08,
    "ra": 17.58224,
-   "dec": 12.56004
+   "dec": 12.56004,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Regulus",
@@ -5032,7 +5706,9 @@
    "category": "star",
    "magnitude": 1.35,
    "ra": 10.13953,
-   "dec": 11.96721
+   "dec": 11.96721,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Rigel",
@@ -5046,7 +5722,9 @@
    "category": "star",
    "magnitude": 0.13,
    "ra": 5.2423,
-   "dec": -8.20164
+   "dec": -8.20164,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "SATURN",
@@ -5061,7 +5739,9 @@
    "magnitude": 0.8,
    "ra": null,
    "dec": null,
-   "body": "saturn"
+   "body": "saturn",
+   "width_arcmin": 0.3,
+   "height_arcmin": 0.17
   },
   {
    "id": "Sadr",
@@ -5075,7 +5755,9 @@
    "category": "star",
    "magnitude": 2.23,
    "ra": 20.37047,
-   "dec": 40.25668
+   "dec": 40.25668,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Scheat",
@@ -5089,7 +5771,9 @@
    "category": "star",
    "magnitude": 2.42,
    "ra": 23.0629,
-   "dec": 28.08279
+   "dec": 28.08279,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Schedar",
@@ -5103,7 +5787,9 @@
    "category": "star",
    "magnitude": 2.24,
    "ra": 0.67511,
-   "dec": 56.53733
+   "dec": 56.53733,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Sirius",
@@ -5117,7 +5803,9 @@
    "category": "star",
    "magnitude": -1.46,
    "ra": 6.75248,
-   "dec": -16.71611
+   "dec": -16.71611,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "Spica",
@@ -5131,7 +5819,9 @@
    "category": "star",
    "magnitude": 0.98,
    "ra": 13.41988,
-   "dec": -11.16132
+   "dec": -11.16132,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   },
   {
    "id": "URANUS",
@@ -5146,7 +5836,9 @@
    "magnitude": 5.7,
    "ra": null,
    "dec": null,
-   "body": "uranus"
+   "body": "uranus",
+   "width_arcmin": 0.06,
+   "height_arcmin": 0.06
   },
   {
    "id": "VENUS",
@@ -5161,7 +5853,9 @@
    "magnitude": -4.0,
    "ra": null,
    "dec": null,
-   "body": "venus"
+   "body": "venus",
+   "width_arcmin": 0.4,
+   "height_arcmin": 0.4
   },
   {
    "id": "Vega",
@@ -5175,7 +5869,9 @@
    "category": "star",
    "magnitude": 0.03,
    "ra": 18.61565,
-   "dec": 38.78369
+   "dec": 38.78369,
+   "width_arcmin": 0.0,
+   "height_arcmin": 0.0
   }
  ]
 }

@@ -111,7 +111,35 @@ aberrante). Réponse : `{"ok": true, "system": {...}}`.
 
 - `POST /api/session` `{"action": "start", "id": "M042", "exposure_s": 10}` →
   `{"ok": true, "session": {...}}`
+- Zone automatique : chaque objet du catalogue porte `width_arcmin` et
+  `height_arcmin` (rectangle qui l'englobe). Sans `zone`, le CM4 centre ce
+  rectangle sur la cible et le découpe seul en champs (20 % de
+  recouvrement). Une étoile de taille nulle donne un seul champ.
+- `zone` reste accepté en option :
+  `"zone": [[ra1, dec1], [ra2, dec2]]`, deux coins opposés en degrés ICRS
+  (AD 0–360, DEC ±89), pour une zone libre. Le plafond
+  `mosaic.max_patches` (1024 par défaut) protège d'une zone démesurée ;
+  au-delà, `BAD_REQUEST`.
+  La cible (`GET /api/state`, `POST /api/target`) donne `plan` :
+  `cols`, `rows`, `patches`, `frames_per_patch`, `seconds_per_patch`, pour
+  afficher le nombre de champs et le temps par champ avant le démarrage.
+  L'état (`GET /api/state`) donne dans `mosaic` : `overlap`, `max_patches`,
+  `fov_width_deg` et `fov_height_deg` pour afficher le nombre de champs.
+  Le CM4 calcule le temps restant avant que la zone passe sous l'horizon
+  (coins et centre) ou que le Soleil se lève, puis le partage également
+  entre les champs : chaque champ reçoit `frames_per_patch` poses. La
+  session s'arrête d'elle-même à l'échéance (`end_reason`).
+  Les poses d'un champ ne sont pas prises d'un seul bloc : la session fait
+  `mosaic.passes` passages (4 par défaut) sur toute la grille. Si la météo
+  change, chaque champ reçoit la même part de bon et de mauvais ciel. Plus
+  de passages lissent mieux, mais chaque passage repointe tous les champs
+  (coût `overhead_s` par passage et par champ).
+  Les fichiers s'appellent `<id>_p<numéro>_<date>_<séquence>.raw10` et le
+  sidecar JSON contient un bloc `patch` (index, ligne, colonne, offsets).
 - `POST /api/session` `{"action": "stop"}` → `{"ok": true, "session": {...}}`
+- Champs utiles de `session` : `zone`, `patch_cols`, `patch_rows`, `patch_total`,
+  `patch_index`, `patch_frames`, `frames_per_patch`,
+  `minutes_left`, `deadline_reason`, `end_reason`.
 - `GET /api/images?limit=20` →
   `{"frames": [{"file": "M042_20261208T210500_000123.raw10", "target": "M042",
     "at": "2026-12-08T21:05:00Z", "exposure_s": 10.0, "bytes": 10096640}]}`

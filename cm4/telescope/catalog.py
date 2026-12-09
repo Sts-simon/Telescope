@@ -56,6 +56,8 @@ class CatalogEntry:
     dec: float | None
     body: str | None
     aliases: tuple[str, ...]
+    width_arcmin: float | None = None
+    height_arcmin: float | None = None
 
     @classmethod
     def from_dict(cls, data: dict) -> "CatalogEntry":
@@ -70,6 +72,8 @@ class CatalogEntry:
             dec=data.get("dec"),
             body=data.get("body"),
             aliases=tuple(data.get("aliases") or ()),
+            width_arcmin=data.get("width_arcmin"),
+            height_arcmin=data.get("height_arcmin"),
         )
 
     @property
@@ -86,6 +90,8 @@ class CatalogEntry:
             "magnitude": self.magnitude,
             "ra": self.ra,
             "dec": self.dec,
+            "width_arcmin": self.width_arcmin,
+            "height_arcmin": self.height_arcmin,
         }
 
 

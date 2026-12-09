@@ -121,6 +121,24 @@
     return h + ' h ' + (m < 10 ? '0' + m : m);
   }
 
+  function fmtSeconds(value) {
+    if (typeof value !== 'number' || !isFinite(value) || value <= 0) return '—';
+    var total = Math.round(value);
+    var m = Math.floor(total / 60);
+    var r = total % 60;
+    if (!m) return r + ' s';
+    return m + ' min' + (r ? ' ' + r + ' s' : '');
+  }
+
+  // Taille sur le ciel en arcmin → « 3,0° », « 42′ » ou « ponctuel ».
+  function fmtSize(arcmin) {
+    if (typeof arcmin !== 'number' || !isFinite(arcmin) || arcmin <= 0) return 'ponctuel';
+    var deg = arcmin / 60;
+    if (deg < 0.01) return fr(arcmin * 60, 0) + '\u2033';
+    if (deg < 1) return fr(arcmin, 0) + '\u2032';
+    return fr(deg, 1) + '\u00b0';
+  }
+
   function fmtBytes(bytes) {
     if (typeof bytes !== 'number' || !isFinite(bytes)) return '';
     return fr(bytes / 1048576, 1) + ' Mo';
@@ -309,6 +327,11 @@
       ? 'mag ' + fr(target.magnitude, 1) : 'mag —');
     setText('objRa', fmtRa(target.ra));
     setText('objDec', fmtDec(target.dec));
+    var wide = typeof target.width_arcmin === 'number' ? target.width_arcmin : 0;
+    var tall = typeof target.height_arcmin === 'number' ? target.height_arcmin : 0;
+    setText('objSize', wide > 0 || tall > 0
+      ? fmtSize(wide) + ' \u00d7 ' + fmtSize(tall)
+      : 'ponctuel');
     setText('objAlt', fmtDeg(target.alt));
     setText('objAz', fmtDeg(target.az));
     setText('objHorizon', fmtDuration(target.minutes_to_horizon));
@@ -324,6 +347,16 @@
     }
     setText('objReason', reason || '');
     setHidden('objReason', !reason);
+
+    var plan = target.plan;
+    if (plan && plan.patches) {
+      setText('planInfo', 'Zone : ' + plan.cols + ' \u00d7 ' + plan.rows + ' = ' +
+        plan.patches + ' champ' + (plan.patches > 1 ? 's' : '') + ' \u00b7 ' +
+        fmtSeconds(plan.seconds_per_patch) + ' par champ.');
+    } else {
+      setText('planInfo', 'Zone trop grande pour une seule session.');
+    }
+    setHidden('planInfo', false);
   }
 
   function renderMount(mount) {
@@ -368,6 +401,27 @@
     setText('sessionExposure', typeof session.exposure_s === 'number'
       ? fr(session.exposure_s, 1) + ' s' : '10 s');
     setText('sessionFrames', session.active ? String(session.frames || 0) : '—');
+    var patchTotal = session.patch_total || 1;
+    if (patchTotal > 1) {
+      var shown = session.patch_index || 0;
+      setText('sessionPatch', shown + '/' + patchTotal + ' · ' +
+        (session.patch_cols || 1) + ' × ' + (session.patch_rows || 1) + ' champs · ' +
+        (session.frames_per_patch || 0) + ' images par champ');
+    } else {
+      setText('sessionPatch', session.zone ? '1 champ' : 'aucune');
+    }
+    if (typeof session.minutes_left === 'number' && session.active) {
+      var mins = Math.round(session.minutes_left);
+      var left = mins >= 60
+        ? Math.floor(mins / 60) + ' h ' + (mins % 60) + ' min'
+        : mins + ' min';
+      setText('sessionDeadline', 'Fin prévue dans ' + left +
+        (session.deadline_reason ? ' (' + session.deadline_reason + ')' : '') + '.');
+    } else if (session.end_reason) {
+      setText('sessionDeadline', 'Dernière session : ' + session.end_reason + '.');
+    } else {
+      setText('sessionDeadline', 'Fin prévue : —');
+    }
 
     var name = frameName(session.last_frame);
     setText('sessionLastFrame', 'Dernière image : ' + (name || '—'));
@@ -567,6 +621,11 @@
       meta.className = 'result-meta';
       var parts = [TYPE_LABELS[obj.type] || obj.type || 'Objet'];
       if (typeof obj.magnitude === 'number') parts.push('mag ' + fr(obj.magnitude, 1));
+      if (typeof obj.width_arcmin === 'number' && obj.width_arcmin > 0) {
+        var wide = obj.width_arcmin;
+        var tall = typeof obj.height_arcmin === 'number' ? obj.height_arcmin : wide;
+        parts.push(fmtSize(wide) + ' × ' + fmtSize(tall));
+      }
       meta.textContent = parts.join(' · ');
 
       button.appendChild(id);

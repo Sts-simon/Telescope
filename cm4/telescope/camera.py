@@ -106,8 +106,10 @@ def fits_work_copy(frame: RawFrame, path: str | Path) -> Path:
     return Path(path)
 
 
-def sidecar_metadata(frame: RawFrame, target_id: str, site: dict | None) -> dict:
-    return {
+def sidecar_metadata(
+    frame: RawFrame, target_id: str, site: dict | None, extra: dict | None = None
+) -> dict:
+    meta = {
         "format": "raw10",
         "width": frame.width,
         "height": frame.height,
@@ -129,21 +131,38 @@ def sidecar_metadata(frame: RawFrame, target_id: str, site: dict | None) -> dict
         "temperature_c": frame.temperature_c,
         "site": site,
     }
+    if extra:
+        meta.update(extra)
+    return meta
 
 
 def write_raw_frame(
-    frame: RawFrame, directory: str | Path, target_id: str, sequence: int, site: dict | None = None
+    frame: RawFrame,
+    directory: str | Path,
+    target_id: str,
+    sequence: int,
+    site: dict | None = None,
+    label: str | None = None,
+    extra: dict | None = None,
 ) -> tuple[Path, Path]:
-    """Écrit l'original `.raw10` et sa métadonnée `.json` (jamais modifiés)."""
+    """Écrit l'original `.raw10` et sa métadonnée `.json` (jamais modifiés).
+
+    `label` remplace le préfixe `target_id` dans le nom de fichier : une
+    session en mosaïque écrit ainsi `<cible>_p2_...` sans ambiguïté.
+    """
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
     stamp = time.strftime("%Y%m%dT%H%M%S", time.gmtime(frame.timestamp))
-    base = f"{target_id or 'SKY'}_{stamp}_{sequence:06d}"
+    base = f"{label or target_id or 'SKY'}_{stamp}_{sequence:06d}"
     raw_path = directory / f"{base}.raw10"
     raw_path.write_bytes(pack_raw10(frame.data))
     meta_path = directory / f"{base}.json"
     meta_path.write_text(
-        json.dumps(sidecar_metadata(frame, target_id, site), indent=2, ensure_ascii=False)
+        json.dumps(
+            sidecar_metadata(frame, target_id, site, extra),
+            indent=2,
+            ensure_ascii=False,
+        )
         + "\n",
         encoding="utf-8",
     )

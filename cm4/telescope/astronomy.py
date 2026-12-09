@@ -370,3 +370,43 @@ def next_horizon_crossing_minutes(
     crossing = math.degrees(math.acos(cos_h))  # passage à l'ouest
     delta = (crossing - ha_deg) % 360.0
     return delta / (SIDEREAL_RATE_DEG_S * 60.0)
+
+
+def next_rising_minutes(
+    ha_deg: float, dec_deg: float, lat_deg: float, threshold_deg: float
+) -> float | None:
+    """Minutes avant que l'altitude repasse au-dessus de `threshold_deg`.
+
+    Même forme fermée que `next_horizon_crossing_minutes`, mais le passage
+    cherché est celui de l'est (lever). `None` si l'objet est déjà au-dessus
+    du seuil ou s'il ne se lève jamais (zone polaire).
+    """
+    d = math.radians(dec_deg)
+    phi = math.radians(lat_deg)
+    denom = math.cos(d) * math.cos(phi)
+    if abs(denom) < 1e-9:
+        return None
+    ha = math.radians(ha_deg)
+    sin_alt = math.sin(d) * math.sin(phi) + math.cos(d) * math.cos(phi) * math.cos(ha)
+    if math.degrees(math.asin(max(-1.0, min(1.0, sin_alt)))) >= threshold_deg:
+        return None
+    cos_h = (math.sin(math.radians(threshold_deg)) - math.sin(d) * math.sin(phi)) / denom
+    if not -1.0 <= cos_h <= 1.0:
+        return None
+    rising = -math.degrees(math.acos(cos_h))  # passage à l'est
+    delta = (rising - ha_deg) % 360.0
+    return delta / (SIDEREAL_RATE_DEG_S * 60.0)
+
+
+def next_sunrise_minutes(
+    t: Time, observer: Observer, threshold_deg: float = 0.0
+) -> float | None:
+    """Minutes avant que le Soleil dépasse `threshold_deg` (0° = lever).
+
+    La déclinaison solaire varie de moins de 0,2° en quelques heures : la
+    forme fermée à déclinaison constante reste exacte à la minute près, ce
+    qui suffit pour borner une session d'acquisition.
+    """
+    pos = sun_pos(t, observer)
+    ha = wrap180(sidereal_time_deg(t, observer) - pos.ra)
+    return next_rising_minutes(ha, pos.dec, observer.lat_deg, threshold_deg)

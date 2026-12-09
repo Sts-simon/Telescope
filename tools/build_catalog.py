@@ -121,6 +121,58 @@ def parse_dec(value: str) -> float:
     return sign * (d + m / 60.0 + s / 3600.0)
 
 
+# Taille par défaut (arcmin) quand OpenNGC ne donne pas MajAx/MinAx.
+DEFAULT_SIZE = {
+    "star": (0.0, 0.0),
+    "galaxy": (2.0, 1.4),
+    "cluster": (5.0, 5.0),
+    "nebula": (6.0, 4.0),
+    "planetary": (1.5, 1.5),
+    "other": (1.5, 1.5),
+    "planet": (0.5, 0.5),
+    "moon": (31.0, 31.0),
+}
+
+# Taille approchée des corps du système solaire (arcmin).
+BODY_SIZE = {
+    "MOON": (31.0, 31.0),
+    "MERCURY": (0.2, 0.2),
+    "VENUS": (0.4, 0.4),
+    "MARS": (0.3, 0.3),
+    "JUPITER": (0.67, 0.63),
+    "SATURN": (0.3, 0.17),
+    "URANUS": (0.06, 0.06),
+    "NEPTUNE": (0.04, 0.04),
+}
+
+# Objets célèbres dont la taille manque dans OpenNGC (arcmin).
+EXTRA_SIZE = {
+    "M045": (110.0, 110.0),
+}
+
+
+def parse_axis(value: str) -> float | None:
+    value = (value or "").strip().replace(",", ".")
+    try:
+        number = float(value)
+    except ValueError:
+        return None
+    return number if number > 0 else None
+
+
+def size_of(oid: str, otype: str, row: dict | None = None) -> tuple[float, float]:
+    if oid in EXTRA_SIZE:
+        return EXTRA_SIZE[oid]
+    if oid in BODY_SIZE:
+        return BODY_SIZE[oid]
+    if row is not None:
+        width = parse_axis(row.get("MajAx", ""))
+        height = parse_axis(row.get("MinAx", ""))
+        if width or height:
+            return (width or height or 0.0, height or width or 0.0)
+    return DEFAULT_SIZE.get(otype, (1.5, 1.5))
+
+
 def parse_mag(value: str) -> float | None:
     value = value.strip()
     if not value:
@@ -187,6 +239,7 @@ def build(source: Path) -> dict:
                 obj_name = f"{label} ({name})" if common and common != name else name
                 category = "ngc"
 
+            width, height = size_of(oid, otype, row)
             objects[oid] = {
                 "id": oid,
                 "name": obj_name,
@@ -197,6 +250,8 @@ def build(source: Path) -> dict:
                 "magnitude": mag,
                 "ra": round(ra, 5),
                 "dec": round(dec, 5),
+                "width_arcmin": round(width, 2),
+                "height_arcmin": round(height, 2),
             }
 
     for sid, label, ra, dec, mag in ALIGN_STARS:
@@ -210,6 +265,8 @@ def build(source: Path) -> dict:
             "magnitude": mag,
             "ra": round(ra, 5),
             "dec": round(dec, 5),
+            "width_arcmin": 0.0,
+            "height_arcmin": 0.0,
         }
 
     for bid, label, kind, mag in BODIES:
@@ -224,6 +281,8 @@ def build(source: Path) -> dict:
             "ra": None,
             "dec": None,
             "body": bid.lower(),
+            "width_arcmin": BODY_SIZE.get(bid, (0.5, 0.5))[0],
+            "height_arcmin": BODY_SIZE.get(bid, (0.5, 0.5))[1],
         }
 
     # Quelques objets Messier célèbres absents du fichier principal.
@@ -234,10 +293,12 @@ def build(source: Path) -> dict:
          "messier", 8.4, 185.5383, 58.0833),
     ]
     for oid, name, aliases, otype, tlabel, cat, mag, ra, dec in extra:
+        width, height = size_of(oid, otype)
         objects.setdefault(oid, {
             "id": oid, "name": name, "aliases": aliases, "type": otype,
             "type_label": tlabel, "category": cat, "magnitude": mag,
             "ra": ra, "dec": dec,
+            "width_arcmin": width, "height_arcmin": height,
         })
 
     ordered = dict(sorted(objects.items()))
@@ -253,7 +314,7 @@ def build(source: Path) -> dict:
         counts[obj["category"]] = counts.get(obj["category"], 0) + 1
 
     return {
-        "version": 1,
+        "version": 2,
         "source": "OpenNGC (CC-BY-SA-4.0) + étoiles d'alignement + corps du système solaire",
         "epoch": "J2000.0",
         "categories": [

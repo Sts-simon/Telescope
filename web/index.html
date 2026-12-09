@@ -50,8 +50,8 @@
 <main class="layout">
   <div class="column">
 
-    <section class="panel" aria-labelledby="title-search">
-      <h2 id="title-search">Catalogue</h2>
+    <section class="panel" aria-labelledby="title-target">
+      <h2 id="title-target">Cible et zone</h2>
       <div class="field">
         <label for="searchInput">Rechercher un objet</label>
         <input id="searchInput" type="search" inputmode="search" autocomplete="off"
@@ -65,11 +65,9 @@
       </div>
       <p id="resultsCount" class="hint" aria-live="polite">—</p>
       <ul id="resultsList" class="results" aria-label="Résultats de recherche"></ul>
-    </section>
 
-    <section class="panel" aria-labelledby="title-object">
-      <h2 id="title-object">Objet sélectionné</h2>
-      <p id="objEmpty" class="empty">Aucun objet sélectionné. Choisissez un objet dans le catalogue.</p>
+      <h3 class="subhead">Objet sélectionné</h3>
+      <p id="objEmpty" class="empty">Aucun objet sélectionné. Choisissez un objet dans la liste.</p>
       <div id="objCard" hidden>
         <div class="object-head">
           <div>
@@ -82,6 +80,7 @@
           <div><dt>Type</dt><dd id="objType">—</dd></div>
           <div><dt>AD</dt><dd id="objRa">—</dd></div>
           <div><dt>Déclinaison</dt><dd id="objDec">—</dd></div>
+          <div><dt>Rectangle</dt><dd id="objSize">—</dd></div>
           <div><dt>Altitude</dt><dd id="objAlt">—</dd></div>
           <div><dt>Azimut</dt><dd id="objAz">—</dd></div>
           <div><dt>Sous l’horizon dans</dt><dd id="objHorizon">—</dd></div>
@@ -89,6 +88,7 @@
         <p id="objVisible" class="avail">—</p>
         <p id="objReason" class="reason" hidden></p>
       </div>
+      <p id="planInfo" class="plan" hidden>—</p>
       <div class="actions">
         <button type="button" id="btnGoto" class="btn btn-primary" disabled>Pointer</button>
         <button type="button" id="btnAbort" class="btn btn-ghost" disabled>Arrêter</button>
@@ -113,8 +113,10 @@
         <div><dt>Cible</dt><dd id="sessionTarget">—</dd></div>
         <div><dt>Pose</dt><dd id="sessionExposure">—</dd></div>
         <div><dt>Images</dt><dd id="sessionFrames">—</dd></div>
+        <div><dt>Zone</dt><dd id="sessionPatch">—</dd></div>
         <div><dt>Stockage libre</dt><dd id="sessionStorage">—</dd></div>
       </dl>
+      <p id="sessionDeadline" class="hint">Fin prévue : —</p>
       <p id="sessionLastFrame" class="hint">Dernière image : —</p>
       <p id="sessionPaused" class="reason" hidden></p>
       <div class="actions">
