@@ -121,8 +121,10 @@ aberrante). Réponse : `{"ok": true, "system": {...}}`.
   `mosaic.max_patches` (1024 par défaut) protège d'une zone démesurée ;
   au-delà, `BAD_REQUEST`.
   La cible (`GET /api/state`, `POST /api/target`) donne `plan` :
-  `cols`, `rows`, `patches`, `frames_per_patch`, `seconds_per_patch`, pour
-  afficher le nombre de champs et le temps par champ avant le démarrage,
+  `cols`, `rows`, `patches`, `frames_per_patch`, `seconds_per_patch` et
+  `seconds_per_frame` (pose plus le coût processeur d'une image,
+  `mosaic.frame_processing_s`, 1,1 s par défaut), pour afficher le nombre de
+  champs et le temps par champ avant le démarrage,
   et `bytes` (volume des images brutes, 10 bits par pixel), `free_bytes`
   (espace libre du disque) et `storage_ok` (faux si la session ne tient pas
   dans l'espace libre moins la réserve `storage.free_space_min_mb`).
@@ -145,7 +147,9 @@ aberrante). Réponse : `{"ok": true, "system": {...}}`.
   `mosaic.passes` passages (4 par défaut) sur toute la grille. Si la météo
   change, chaque champ reçoit la même part de bon et de mauvais ciel. Plus
   de passages lissent mieux, mais chaque passage repointe tous les champs
-  (coût `overhead_s` par passage et par champ).
+  (coût `overhead_s` par passage et par champ). `mosaic.frame_processing_s`
+  (1,1 s par défaut) est le temps processeur d'une image sur le CM4,
+  mesuré par `cm4/tools/bench_steps.py` : il s'ajoute à chaque pose.
   Les fichiers s'appellent `<id>_p<numéro>_<date>_<séquence>.raw10` et le
   sidecar JSON contient un bloc `patch` (index, ligne, colonne, offsets).
 - `POST /api/session` `{"action": "stop"}` → `{"ok": true, "session": {...}}`

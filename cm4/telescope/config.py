@@ -101,6 +101,7 @@ class MosaicConfig:
     max_patches: int = 1024       # garde-fou (grands objets : ~780 champs)
     overhead_s: float = 8.0       # pointage + stabilisation estimés par passage
     passes: int = 4               # passages alternés sur la grille (météo)
+    frame_processing_s: float = 1.1  # processeur par image sur le CM4 (mesuré)
     sun_stop_alt_deg: float = 0.0  # fin de session quand le Soleil atteint cette altitude
 
 

@@ -554,6 +554,7 @@ class TelescopeService:
             return None
         budget_s, _ = self._session_budget(corners, now)
         exposure = max(0.1, float(self.config.camera.exposure_s))
+        frame_s = exposure + self._frame_processing_s()
         frames = self._frames_per_patch(budget_s, len(patches), exposure)
         volume = frames * len(patches) * self._frame_bytes()
         free_bytes, reserve = self._free_space()
@@ -562,7 +563,8 @@ class TelescopeService:
             "rows": rows,
             "patches": len(patches),
             "frames_per_patch": frames,
-            "seconds_per_patch": round(frames * exposure, 1),
+            "seconds_per_patch": round(frames * frame_s, 1),
+            "seconds_per_frame": round(frame_s, 1),
             "bytes": volume,
             "free_bytes": free_bytes,
             "storage_ok": free_bytes - reserve >= volume,
@@ -593,11 +595,23 @@ class TelescopeService:
         """Poses par champ : le temps disponible, partagé à parts égales.
 
         Chaque passage sur la grille repointe tous les champs : le coût de
-        pointage est donc compté une fois par passage.
+        pointage est donc compté une fois par passage. Une pose coûte aussi
+        le processeur d'une image (empaquetage, écriture, mesure) : sur le
+        CM4, ce temps s'ajoute à la pose.
         """
         passes = max(1, self.config.mosaic.passes)
+        frame_s = exposure + self._frame_processing_s()
         room_s = budget_s / count - passes * self.config.mosaic.overhead_s
-        return max(1, int(max(0.0, room_s) // exposure))
+        return max(1, int(max(0.0, room_s) // frame_s))
+
+    def _frame_processing_s(self) -> float:
+        """Temps processeur par image, hors pose : mesure de la campagne.
+
+        Sur le CM4 : empaquetage RAW 10 bits, écriture de l'image et de la
+        métadonnée, mesure de pointage une image sur deux. Valeur mesurée
+        (`cm4/tools/bench_steps.py`, facteur 8) : environ 1,1 s.
+        """
+        return max(0.0, float(self.config.mosaic.frame_processing_s))
 
     def _passes(self, frames: int) -> list[int]:
         """Nombre de poses de chaque passage sur la grille.

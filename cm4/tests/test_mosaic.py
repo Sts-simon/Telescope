@@ -131,10 +131,19 @@ def test_frames_are_spread_over_several_passes(service):
 
 
 def test_frames_per_patch_pays_for_every_pass(service):
+    service.config.mosaic.frame_processing_s = 0.0
     service.config.mosaic.passes = 1
     assert service._frames_per_patch(1000.0, 10, 10.0) == 9
     service.config.mosaic.passes = 4
     assert service._frames_per_patch(1000.0, 10, 10.0) == 6
+
+
+def test_frames_per_patch_pays_for_the_image_processor(service):
+    """Une pose coûte aussi le processeur d'une image sur le CM4."""
+    service.config.mosaic.passes = 1
+    service.config.mosaic.frame_processing_s = 1.0
+    # 100 s de champ moins 8 s de pointage, 20 s par image (pose + processeur).
+    assert service._frames_per_patch(1000.0, 10, 20.0) == 4
 
 
 def test_mosaic_loop_alternates_between_patches(service, monkeypatch):
@@ -417,6 +426,22 @@ def test_plan_preview_matches_the_patches(service):
     assert (plan["cols"], plan["rows"]) == (cols, rows)
     assert plan["seconds_per_patch"] > 0.0
     assert plan["frames_per_patch"] >= 1
+
+
+def test_plan_seconds_include_the_image_processor(service):
+    """Le temps annoncé par champ compte le processeur, pas la pose seule."""
+    entry = service.catalog.get("M031")
+    coord = service.catalog.coord(entry, FIXED_TIME, service.observer)
+    service.config.mosaic.frame_processing_s = 0.0
+    fast = service._plan_preview(entry, coord, FIXED_TIME)
+    service.config.mosaic.frame_processing_s = 2.0
+    slow = service._plan_preview(entry, coord, FIXED_TIME)
+    exposure = max(0.1, float(service.config.camera.exposure_s))
+    assert slow["seconds_per_frame"] == pytest.approx(exposure + 2.0, abs=0.1)
+    assert slow["frames_per_patch"] <= fast["frames_per_patch"]
+    assert slow["seconds_per_patch"] == pytest.approx(
+        slow["frames_per_patch"] * (exposure + 2.0), abs=0.2
+    )
 
 
 def test_plan_gives_the_session_volume(service):
