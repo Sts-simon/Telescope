@@ -42,6 +42,7 @@ from .platesolve import AstapSolver, NullSolver, SimulatedSolver, SolveResult
 
 SIDEREAL_ARCsec_S = 15.041067
 SOLVE_MIN_GAP_S = 15.0  # écart mini entre deux mesures de pointage
+SOLVE_FAILURE_LIMIT = 2  # échecs de plate solving avant de repointer
 
 # Décalage de mise en station « réel » de la simulation : ~0,25° d'erreur
 # polaire et ~0,08° de cone, ce que le plate solving doit corriger.
@@ -126,6 +127,7 @@ class TelescopeService:
         self.pointing: dict | None = None
         self.last_solve: SolveResult | None = None
         self._last_solve_mono = 0.0
+        self._solve_failures = 0
         self.session = SessionState(
             exposure_s=config.camera.exposure_s,
             directory=self._storage_root(storage_root),
@@ -987,11 +989,13 @@ class TelescopeService:
         """Mesure une image déjà prise, sans nouvelle pose."""
         result = self.solver.solve(frame)
         if not result.ok:
+            self._solve_failures += 1
             self._add_error(
                 "PLATESOLVE",
                 f"Plate solving : {result.error or 'échec'}",
             )
         else:
+            self._solve_failures = 0
             self._clear_error("PLATESOLVE")
         if result.stars == 0 and frame.stars_px is not None:
             result.stars = int(len(frame.stars_px))
@@ -1053,13 +1057,15 @@ class TelescopeService:
                 self._add_error("LINK", str(exc))
 
     def _measure_and_correct(
-        self, frame: RawFrame | None = None, recenter: bool = True
+        self, frame: RawFrame | None = None, session: bool = False
     ) -> float | None:
-        """Écart de pointage mesuré, avec correction si `recenter`.
+        """Écart de pointage mesuré, puis correction selon le mode.
 
         `frame` réutilise une image déjà prise (une pose scientifique sur
-        deux) au lieu d'une pose dédiée. Avec `recenter` faux, la mesure est
-        seulement rendue : la session jette l'image et repointera le champ.
+        deux) au lieu d'une pose dédiée. En session, une petite erreur est
+        recadrée après l'image, sans la jeter ; au-delà de
+        `max_center_error_arcsec`, la mesure est seulement rendue : la
+        session jette l'image et repointe le champ.
         """
         solve = (
             self._solve_frame(frame)
@@ -1087,9 +1093,12 @@ class TelescopeService:
             if self.session.paused and self.session.pause_reason == "POINTING":
                 self.session.paused = False
                 self.session.pause_reason = None
+            if session and error > self.config.safety.correct_error_arcsec:
+                # Image gardée : on recadre seulement entre deux poses.
+                self._apply_recenter(solve, ra_app, dec_app, now)
             return error
 
-        if not recenter:
+        if session:
             return error
 
         if self.session.active and not self.session.paused:
@@ -1097,7 +1106,11 @@ class TelescopeService:
             self.session.pause_reason = "POINTING"
             self.message = f"Acquisition suspendue : erreur {error:.0f}\""
 
-        # Correction de recentrage, puis reprise du suivi
+        self._apply_recenter(solve, ra_app, dec_app, now)
+        return error
+
+    def _apply_recenter(self, solve, ra_app: float, dec_app: float, now) -> None:
+        """Déplace la monture de l'écart mesuré, puis reprend le suivi."""
         target_ha = astronomy.wrap180(
             astronomy.sidereal_time_deg(now, self.observer) - ra_app
         )
@@ -1119,7 +1132,6 @@ class TelescopeService:
         self._execute_move(correction)
         self._settle()
         self._start_tracking()
-        return error
 
     # ==================================================================
     # alignement
@@ -1631,13 +1643,21 @@ class TelescopeService:
                             and self._solve_due()
                         ):
                             error = self._measure_and_correct(
-                                frame, recenter=False
+                                frame, session=True
                             )
-                            if (
+                            too_far = (
                                 error is not None
                                 and error
                                 > self.config.safety.max_center_error_arcsec
-                            ):
+                            )
+                            # Un échec répété du plate solving vaut erreur de
+                            # pointage : le champ n'est plus dans le ciel prévu.
+                            blind = (
+                                error is None
+                                and self._solve_failures
+                                >= SOLVE_FAILURE_LIMIT
+                            )
+                            if too_far or blind:
                                 # Image prise à côté : on la jette, on
                                 # recadre le champ et on la reprend.
                                 self._discard_last_frame()
@@ -1651,6 +1671,9 @@ class TelescopeService:
                                 self.message = (
                                     f"Image jetée : erreur de pointage "
                                     f"{error:.0f}\u2033, champ recadré"
+                                    if too_far
+                                    else "Image jetée : plate solving "
+                                    "échoué, champ recadré"
                                 )
                                 continue
                         self.message = (

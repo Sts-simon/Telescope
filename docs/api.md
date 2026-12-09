@@ -133,11 +133,14 @@ aberrante). Réponse : `{"ok": true, "system": {...}}`.
   entre les champs : chaque champ reçoit `frames_per_patch` poses. La
   session s'arrête d'elle-même à l'échéance (`end_reason`).
   Pendant l'acquisition, le pointage est mesuré sur une pose scientifique
-  sur deux, réutilisée pour le plate solving (pas de pose dédiée). Si
-  l'écart dépasse `safety.max_center_error_arcsec`, l'image est jetée
-  (fichier supprimé, compteurs rendus), le champ est repointé et la pose
-  reprise. Une mesure au plus toutes les 15 s. Hors session (`TRACKING`),
-  le fil de fond mesure le pointage toutes les 8 s.
+  sur deux, réutilisée pour le plate solving (pas de pose dédiée). Un petit
+  écart (plus de `safety.correct_error_arcsec`, 5" par défaut) est recadré
+  après l'image, sans la jeter. Si l'écart dépasse
+  `safety.max_center_error_arcsec`, l'image est jetée (fichier supprimé,
+  compteurs rendus), le champ est repointé et la pose reprise. Deux échecs
+  de plate solving de suite comptent comme une erreur de pointage et
+  donnent le même traitement. Une mesure au plus toutes les 15 s. Hors session (`TRACKING`), le fil de fond mesure
+  le pointage toutes les 8 s.
   Les poses d'un champ ne sont pas prises d'un seul bloc : la session fait
   `mosaic.passes` passages (4 par défaut) sur toute la grille. Si la météo
   change, chaque champ reçoit la même part de bon et de mauvais ciel. Plus

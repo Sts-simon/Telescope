@@ -198,8 +198,51 @@ def test_measure_and_correct_uses_the_given_frame(service, monkeypatch):
 
     monkeypatch.setattr(service, "_capture", refuse)
     monkeypatch.setattr(service, "_execute_move", lambda *a, **k: None)
-    error = service._measure_and_correct(frame, recenter=False)
+    error = service._measure_and_correct(frame, session=True)
     assert error is not None
+
+
+def pointing_at_the_mount(service):
+    """Coordonnées du ciel vu par la caméra, pour une mesure sans écart."""
+    mech = service._fresh_mech()
+    true_ha, true_dec = service.truth.mech_to_true(*mech)
+    lst = astronomy.sidereal_time_deg(FIXED_TIME, service.observer)
+    return ((lst - true_ha) % 360.0, true_dec)
+
+
+def test_small_error_is_corrected_without_discarding(service, monkeypatch):
+    entry = highest_target(service)[0]
+    service.selected = entry
+    service.aim = pointing_at_the_mount(service)
+    moves: list[object] = []
+    monkeypatch.setattr(
+        service, "_execute_move", lambda target: moves.append(target)
+    )
+    # Écart de 20" : sous la limite de 60", au-dessus de la bande de 5".
+    service.truth.params[3] += 20.0 / 3600.0
+    frame = service._capture(0.1)
+
+    error = service._measure_and_correct(frame, session=True)
+
+    assert error is not None and 5.0 < error < 60.0
+    assert len(moves) == 1
+
+
+def test_big_error_is_left_to_the_session(service, monkeypatch):
+    entry = highest_target(service)[0]
+    service.selected = entry
+    service.aim = pointing_at_the_mount(service)
+    moves: list[object] = []
+    monkeypatch.setattr(
+        service, "_execute_move", lambda target: moves.append(target)
+    )
+    service.truth.params[3] += 0.25
+    frame = service._capture(0.1)
+
+    error = service._measure_and_correct(frame, session=True)
+
+    assert error is not None and error > 60.0
+    assert moves == []
 
 
 def test_discard_removes_the_frame_and_the_count(service, tmp_path):
@@ -252,8 +295,8 @@ def test_mosaic_discards_a_frame_when_pointing_is_off(service, monkeypatch):
         service.session.last_frame = {"file": "x.raw10", "meta": "x.json"}
         return object()
 
-    def measure(frame=None, recenter=True):
-        assert recenter is False
+    def measure(frame=None, session=False):
+        assert session is True
         return errors.pop(0)
 
     def discard():
@@ -272,6 +315,65 @@ def test_mosaic_discards_a_frame_when_pointing_is_off(service, monkeypatch):
     assert order == ["M031_p1"] * 3
     assert discarded == [1]
     # Un pointage au début du champ, un second après le recadrage.
+    assert moves == [(10.0, 41.0), (10.0, 41.0)]
+
+
+def test_repeated_solve_failure_repoints_the_field(service, monkeypatch):
+    entry = service.catalog.get("M031")
+    service.config.mosaic.passes = 1
+    service.session.frames_per_patch = 2
+    service.session.exposure_s = 0.1
+    service.session.deadline_unix = None
+    service.session.patch_cols = 1
+    service.session.patch_rows = 1
+    service.session.patch_total = 1
+    service._patches = [
+        {
+            "index": 1,
+            "col": 1,
+            "row": 1,
+            "ra": 10.0,
+            "dec": 41.0,
+            "offset_arcsec": [0.0, 0.0],
+        }
+    ]
+    order: list[str] = []
+    moves: list[object] = []
+    discarded: list[int] = []
+    answers = [None, 5.0]
+
+    def record(_entry, label=None, extra=None):
+        order.append(label)
+        service.session.patch_frames += 1
+        service.session.frames += 1
+        service.session.last_frame = {"file": "x.raw10", "meta": "x.json"}
+        return object()
+
+    def measure(frame=None, session=False):
+        assert session is True
+        answer = answers.pop(0)
+        if answer is None:
+            # Deux échecs de plate solving de suite.
+            service._solve_failures = 2
+        else:
+            service._solve_failures = 0
+        return answer
+
+    def discard():
+        discarded.append(1)
+        service.session.patch_frames -= 1
+        service.session.frames -= 1
+
+    monkeypatch.setattr(service, "_goto_task", lambda e, aim=None: moves.append(aim))
+    monkeypatch.setattr(service, "_record_frame", record)
+    monkeypatch.setattr(service, "_measure_and_correct", measure)
+    monkeypatch.setattr(service, "_discard_last_frame", discard)
+    monkeypatch.setattr(service, "_finish_session", lambda reason: None)
+
+    service._mosaic_loop(entry)
+
+    assert order == ["M031_p1"] * 3
+    assert discarded == [1]
     assert moves == [(10.0, 41.0), (10.0, 41.0)]
 
 

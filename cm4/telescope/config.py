@@ -87,6 +87,7 @@ class SafetyConfig:
     min_altitude_deg: float = 5.0
     pointing_uncertainty_deg: float = 0.5
     max_center_error_arcsec: float = 60.0
+    correct_error_arcsec: float = 5.0
     resume_error_arcsec: float = 25.0
     max_slew_samples: int = 24
     site_time_tolerance_s: float = 600.0
